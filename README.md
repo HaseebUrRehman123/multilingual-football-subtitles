@@ -1,5 +1,8 @@
 # Touchline: live English subtitles for football commentary
 
+[![tests](https://github.com/HaseebUrRehman123/multilingual-football-subtitles/actions/workflows/tests.yml/badge.svg)](https://github.com/HaseebUrRehman123/multilingual-football-subtitles/actions/workflows/tests.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 Touchline listens to football commentary in **Arabic, Spanish, French, German or Italian** and shows
 **stable English subtitles** with a delay of a few seconds. It fixes player names and slang from the
 match lineup *before* translating, saves every subtitle, and answers questions such as "who scored first?"
@@ -127,3 +130,16 @@ and `<name>.timing.json`, next to a script `eval/data/scripts/<name>.json` with 
   because on this CPU it takes minutes and slows Whisper down (`TL_LOCAL_LLM_EVENTS=1` turns it on).
 * Touchline never downloads a model by itself. Use `scripts\setup_models.py`, or set `TL_ALLOW_DOWNLOAD=1` to let a
   live session fetch a missing Whisper model.
+
+## Author
+
+**Haseeb Ur Rehman**
+
+## License
+
+The code is released under the [MIT License](LICENSE). The models it downloads are not part of this repository and
+keep their own licences:
+- Whisper weights, run through faster-whisper: MIT.
+- OPUS-MT translation models by Helsinki-NLP (University of Helsinki): CC BY 4.0, which requires attribution.
+- bge-small-en-v1.5 embeddings by BAAI: MIT.
+- The optional local question model through Ollama: see that model's own licence.

@@ -1,9 +1,11 @@
 # Touchline: real-time English subtitles for foreign-language football commentary
 
+**Haseeb Ur Rehman**
+
 **Course final project, Project 3 (Speech Recognition + Subtitles)**
 
-> **Status of the numbers in this report.** Everything that does not need the speech-recognition model has been
-> measured on the development laptop:
+> **Status of the numbers in this report.** Everything was measured on the development laptop (4-core CPU, no GPU).
+> Without the speech-recognition model:
 > - name correction and glossary
 > - translation quality
 > - stage timings of the text path
@@ -17,10 +19,10 @@
 > language and per Arabic dialect, the effect of lineup hotwords, name accuracy on real recognition output, the
 > Whisper speech-translation baseline, and real-time delay on this laptop (§6.5–6.6).
 >
-> Still **pending**: Gemini question answering on the held-out set, because the API key's free-tier quota ran out
-> during the run (§6.3). The held-out questions *were* answered by the local model (qwen3.5 4B through Ollama),
-> which is reported separately and does not stand in for the Gemini number. No pending value has been estimated
-> or invented.
+> **Not measured:** Gemini question answering on the held-out set. The API key's free-tier quota ran out before
+> that run (§6.3). The held-out questions were answered by the local model (qwen3.5 4B through Ollama) and the
+> rule-based answerer instead; those results are reported as such and do not stand in for a Gemini number. No
+> value in this report has been estimated or invented.
 
 ---
 
@@ -508,7 +510,7 @@ offline rule-based answerer are evaluated on the same questions.
 
 | | Questions (unanswerable) | Correct | Answerable correct | Says "not mentioned" when it should | Answers it should not have given |
 |---|---|---|---|---|---|
-| Held-out, Gemini | 31 (10) | *pending: the free-tier quota ran out (HTTP 429) before this run* | | | |
+| Held-out, Gemini | 31 (10) | *not measured: the free-tier quota ran out (HTTP 429) before this run* | | | |
 | Held-out, local LLM (qwen3.5 4B via Ollama, all 31 answered by the model) | 31 (10) | 80.6% | 71.4% (15/21) | 100% (10/10) | 0% |
 | Held-out, offline, first run | 31 (10) | 80.6% | 71.4% | 100% | 0% |
 | Held-out, offline, after error analysis | 31 (10) | 87.1% | 81.0% | 100% | 0% |
@@ -531,7 +533,7 @@ matches. We fixed them and re-measured, and we disclose that this contaminates t
 3. Two goals exactly 30 s apart were merged as one "restatement". The merge window is now 20 s.
 4. "Who equalised for X?" picked X's *later* goal, and returned "not mentioned" when the goal's team was unknown.
 
-The remaining misses all trace back to a misheard scorer (Holland, Belingan, Kein, Wirz). Gemini's answers on dev were more complete than the offline answerer's (e.g. *"The only card reported was a yellow card for Nico Schlotterbeck at 00:37"*), and it never invented a scorer. The held-out Gemini run is the one number in this report we could not complete in time; rerun `python -m eval.run --rag --split test --llm gemini` once the quota resets.
+The remaining misses all trace back to a misheard scorer (Holland, Belingan, Kein, Wirz). Gemini's answers on dev were more complete than the offline answerer's (e.g. *"The only card reported was a yellow card for Nico Schlotterbeck at 00:37"*), and it never invented a scorer. Gemini was not measured on the held-out set, because the free-tier quota ran out; the command to measure it is `python -m eval.run --rag --split test --llm gemini`.
 
 **Error analysis (local model).** The local model never answered a question it should have declined (21 of 21
 "not mentioned" cases right across both sets). Its mistakes are of two kinds:
@@ -860,3 +862,22 @@ python -m eval.run --audio --no-stream      :: §6.5      WER, names, Whisper-tr
 python scripts\latency_sweep.py             :: §6.6      real-time delay per model size
 python -m eval.run --audio --stream-only    :: per-clip real-time streaming (long: 1x audio time)
 ```
+
+## 11. Requirement coverage
+
+| Requirement (brief) | Where in the code | Evidence |
+|---|---|---|
+| Streaming ASR + MT in 5 languages, ASR local | `touchline/asr/streaming.py`, `touchline/mt/`, `touchline/pipeline/session.py` | Whisper on audio in all 5 languages (§6.5–6.6); bounded lag and automatic model fallback (§3.1) |
+| Stable subtitles, at most 2 lines, no flicker | LocalAgreement commits, `touchline/pipeline/segmenter.py`, `web/js/subtitles.js` | Every cue in every language fits in 2 lines (§6.4, §6.7) |
+| Delay from spoken word to subtitle, per stage | stage stamps in `session.py`, browser paint acknowledgements, Delay tab | §6.4, §6.6 |
+| Glossary, slang and lineup applied before translation | `touchline/glossary/` (494 entries, 1,075 forms), corrector, placeholders | §6.1–6.2, held-out set |
+| Setup by typing, pasting or uploading; built-in list optional | `touchline/setup/parse.py`, setup wizard | §3.3 |
+| Recorded file and live source | file, browser tab and microphone sources | §1, §3.1 |
+| Transcript store with timestamps; Q&A from transcript and setup that abstains | `touchline/store/db.py`, `touchline/rag/` | §6.3: Gemini (dev), local model (dev and held-out), rule-based answerer |
+| Evaluation: WER per language, MT score, delay per stage, name accuracy before and after, failures | `eval/run.py`, `scripts/latency_sweep.py` | §6–7 |
+| ASR local, LLM out of the fast path | architecture | §2 |
+| Report with Critical Analysis | this report | §8 |
+
+Possible extensions: per-clip real-time delay with Whisper `small` on a machine at full speed or with a GPU
+(`python -m eval.run --audio --stream-only`), and evaluation on real broadcast clips the author has the rights to
+(`eval/data/audio/`).
