@@ -1,0 +1,38 @@
+# French: positions, match phrases, set pieces, VAR.
+- {terms: [ouvre le score, ouvre la marque], en: opens the scoring, cat: goal}
+- {terms: [prend l'avantage, passe devant], en: takes the lead, cat: general}
+- {terms: [passe décisive], en: assist, cat: general}
+- {terms: [frappe cadrée, tir cadré], en: shot on target, cat: chance}
+- {terms: [non cadrée, hors cadre], en: off target, cat: chance}
+- {terms: [au-dessus de la barre], en: over the bar, cat: chance}
+- {terms: [premier poteau], en: near post, cat: chance}
+- {terms: [second poteau], en: far post, cat: chance}
+- {terms: [coup de pied arrêté, phase arrêtée], en: set piece, cat: general}
+- {terms: [désigne le point de penalty, siffle penalty], en: points to the spot, cat: penalty}
+- {terms: [main dans la surface], en: handball in the box, cat: foul}
+- {terms: [but refusé, but annulé], en: disallowed goal, cat: var}
+- {terms: [prolongation, prolongations], en: extra time, cat: general}
+- {terms: [tirs au but, séance de tirs au but], en: penalty shoot-out, cat: penalty}
+- {terms: [arrière droit, latéral droit], en: right-back, cat: general}
+- {terms: [arrière gauche, latéral gauche], en: left-back, cat: general}
+- {terms: [défenseur central], en: centre-back, cat: general}
+- {terms: [milieu défensif, sentinelle], en: holding midfielder, cat: general}
+- {terms: [meneur de jeu, numéro dix], en: playmaker, cat: general}
+- {terms: [ailier], en: winger, cat: general}
+- {terms: [avant-centre, numéro neuf], en: centre-forward, cat: general}
+- {terms: [contre-pied], en: wrong-footed, cat: general}
+- {terms: [crochet], en: cut inside, cat: general}
+- {terms: [débordement], en: run down the wing, cat: general}
+- {terms: [récupération], en: ball recovery, cat: general}
+- {terms: [l'entraîneur, le technicien], en: the coach, cat: general}
+- {terms: [les supporters, le public, le kop], en: the crowd, cat: general}
+- {terms: [les parisiens], en: the Parisians, cat: general}
+- {terms: [les phocéens, les olympiens], en: Marseille, cat: general}
+- {terms: [rebond, ballon repoussé], en: rebound, cat: chance}
+- {terms: [lucarne opposée], en: far top corner, cat: general}
+- {terms: [élimine], en: gets past, cat: general}
+- {terms: [accroche], en: pulls down, cat: foul}
+- {terms: [s'élance], en: steps up, cat: penalty}
+- {terms: [détourne], en: keeps out, cat: save}
+- {terms: [un partout], en: one-all, cat: general}
+- {terms: [mène], en: leads, cat: general}

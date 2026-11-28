@@ -1,0 +1,33 @@
+{
+  "lang": "ar",
+  "title": "Al Ahly v Zamalek (scripted test match, MSA + Egyptian dialect)",
+  "teams": ["ahly", "zam"],
+  "referee": "Mohamed Adel",
+  "kickoff": 0,
+  "note": "Scripted by the project team. Mix of Modern Standard Arabic (variety=msa) and Egyptian commentator dialect (variety=egy). 'asr' = simulated recognition errors.",
+  "utterances": [
+    {"t": 2, "dur": 5, "variety": "msa", "src": "انطلقت المباراة في استاد القاهرة، ضربة البداية للزمالك.", "asr": "انطلقت المباراة في استاد القاهرة ضربة البداية للزمالك", "en": "The match is under way at Cairo Stadium, Zamalek kick off.", "names": ["Zamalek"]},
+    {"t": 13, "dur": 5, "variety": "egy", "src": "عاشور ماسك الكورة وبيدي لزيزو على اليمين.", "asr": "عاشور ماسك الكوره وبيدي لزيزوو على اليمين", "en": "Ashour has the ball and gives it to Zizo on the right.", "names": ["Ashour", "Zizo"]},
+    {"t": 24, "dur": 6, "variety": "msa", "src": "تسديدة قوية من زيزو، وتصدي رائع من محمد عواد!", "asr": "تسديده قويه من زيزو وتصدي رائع من محمد عوض", "en": "A powerful shot from Zizo, and a brilliant save from Mohamed Awad!", "names": ["Zizo", "Mohamed Awad"]},
+    {"t": 37, "dur": 5, "variety": "msa", "src": "بطاقة صفراء لنبيل عماد بعد التدخل على مروان عطية.", "asr": "بطاقه صفراء لنبيل عماد بعد التدخل على مروان عطيه", "en": "A yellow card for Nabil Emad after the challenge on Marwan Attia.", "names": ["Nabil Emad", "Marwan Attia"]},
+    {"t": 50, "dur": 6, "variety": "egy", "src": "جووول! تريزيجيه حطها في المقص، واحد صفر للأهلي!", "asr": "جول تريزيجيه حطها في المقص واحد صفر للاهلي", "en": "Goal! Trezeguet puts it in the top corner, one-nil to Al Ahly!", "names": ["Trezeguet", "Al Ahly"]},
+    {"t": 64, "dur": 5, "variety": "msa", "src": "التمريرة الحاسمة جاءت من علي معلول بعرضية متقنة.", "asr": "التمريره الحاسمه جاءت من علي معلول بعرضيه متقنه", "en": "The assist came from Ali Maâloul with a precise cross.", "names": ["Ali Maâloul"]},
+    {"t": 80, "dur": 6, "variety": "egy", "src": "بلنتي للزمالك! ياسر إبراهيم وقع منسي جوه منطقة الجزاء.", "asr": "بلنتي للزمالك ياسر ابراهيم وقع منسي جوه منطقه الجزاء", "en": "Penalty to Zamalek! Yasser Ibrahim brought Mansi down inside the box.", "names": ["Zamalek", "Yasser Ibrahim", "Mansi"]},
+    {"t": 94, "dur": 6, "variety": "msa", "src": "الجزيري يسدد ضربة الجزاء ويسجل، التعادل للزمالك.", "asr": "الجزيرى يسدد ضربه الجزاء ويسجل التعادل للزمالك", "en": "Jaziri takes the penalty and scores, Zamalek equalise.", "names": ["Jaziri", "Zamalek"]},
+    {"t": 108, "dur": 5, "variety": "msa", "src": "نهاية الشوط الأول بالتعادل هدف لمثله.", "asr": "نهايه الشوط الاول بالتعادل هدف لمثله", "en": "End of the first half, level at one goal each.", "names": []},
+    {"t": 126, "dur": 5, "variety": "msa", "src": "تبديل في صفوف الأهلي: يدخل أفشة بدلا من مروان عطية.", "asr": "تبديل في صفوف الاهلي يدخل افشه بدلا من مروان عطيه", "en": "Substitution for Al Ahly: Afsha comes on in place of Marwan Attia.", "names": ["Al Ahly", "Afsha", "Marwan Attia"]},
+    {"t": 142, "dur": 6, "variety": "egy", "src": "كارت أحمر! الونش اتطرد بعد العرقلة على إمام عاشور.", "asr": "كارت احمر الونش اتطرد بعد العرقله على امام عاشور", "en": "Red card! El Wensh is sent off after tripping Emam Ashour.", "names": ["Mahmoud Hamdy", "Emam Ashour"]},
+    {"t": 158, "dur": 6, "variety": "egy", "src": "هدددف! أفشة بصاروخ من بره الصندوق، اتنين واحد للأهلي!", "asr": "هدف افشه بصاروخ من بره الصندوق اتنين واحد للاهلي", "en": "Goal! Afsha with a rocket from outside the box, two-one to Al Ahly!", "names": ["Afsha", "Al Ahly"]},
+    {"t": 176, "dur": 5, "variety": "msa", "src": "الشناوي يتصدى لتسديدة الجزيري ويحافظ على تقدم الأهلي.", "asr": "الشناوى يتصدى لتسديده الجزيري ويحافظ على تقدم الاهلي", "en": "El Shenawy saves Jaziri's shot and protects Al Ahly's lead.", "names": ["El Shenawy", "Jaziri", "Al Ahly"]},
+    {"t": 192, "dur": 5, "variety": "msa", "src": "صافرة النهاية، الأهلي يفوز بالقمة بهدفين مقابل هدف.", "asr": "صافره النهايه الاهلي يفوز بالقمه بهدفين مقابل هدف", "en": "The final whistle, Al Ahly win the derby by two goals to one.", "names": ["Al Ahly"]}
+  ],
+  "qa": [
+    {"q": "Who scored first?", "as_of": 205, "expect": "answered", "must_any": ["Trezeguet"]},
+    {"q": "Who scored Zamalek's goal?", "as_of": 205, "expect": "answered", "must_any": ["Jaziri", "Jaziry", "Jaziri"]},
+    {"q": "Who was sent off?", "as_of": 205, "expect": "answered", "must_any": ["Wensh", "Mahmoud Hamdy", "Hamdy"]},
+    {"q": "Has there been a red card?", "as_of": 120, "expect": "not_mentioned"},
+    {"q": "Who scored the winning goal?", "as_of": 205, "expect": "answered", "must_any": ["Afsha"]},
+    {"q": "Who came on for Al Ahly?", "as_of": 205, "expect": "answered", "must_any": ["Afsha"]},
+    {"q": "Did Zizo score?", "as_of": 205, "expect": "not_mentioned"}
+  ]
+}

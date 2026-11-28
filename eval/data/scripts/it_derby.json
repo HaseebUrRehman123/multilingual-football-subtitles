@@ -1,0 +1,32 @@
+{
+  "lang": "it",
+  "title": "Inter v Juventus (scripted test match)",
+  "teams": ["int", "juv"],
+  "referee": "Daniele Orsato",
+  "kickoff": 0,
+  "note": "Scripted by the project team. 'asr' = simulated recognition errors.",
+  "utterances": [
+    {"t": 2, "dur": 5, "src": "Calcio d'inizio a San Siro, comincia il Derby d'Italia.", "asr": "Calcio d'inizio a San Siro, comincia il derby d'Italia.", "en": "Kick-off at San Siro, the Derby d'Italia begins.", "names": []},
+    {"t": 13, "dur": 5, "src": "Barella verticalizza per Thuram, anticipato da Bremer.", "asr": "Barela verticalizza per Turam, anticipato da Bremer.", "en": "Barella plays it forward for Thuram, who is beaten to it by Bremer.", "names": ["Barella", "Thuram", "Bremer"]},
+    {"t": 25, "dur": 6, "src": "Tiro di Yıldız dal limite, palo pieno! Che occasione per la Juve.", "asr": "Tiro di Yildiz dal limite, palo pieno, che occasione per la Juve.", "en": "Shot from Yıldız from the edge of the box, it hits the post! What a chance for Juve.", "names": ["Yıldız"]},
+    {"t": 38, "dur": 5, "src": "Ammonito Locatelli per un fallo su Çalhanoğlu.", "asr": "Ammonito Locatelli per un fallo su Calanoglu.", "en": "Locatelli is booked for a foul on Çalhanoğlu.", "names": ["Locatelli", "Çalhanoğlu"]},
+    {"t": 50, "dur": 6, "src": "Gol! Lautaro Martínez di testa sul cross di Dimarco, uno a zero Inter.", "asr": "Gol, Lautaro Martinez di testa sul cross di Di Marco, uno a zero Inter.", "en": "Goal! Lautaro Martínez with a header from Dimarco's cross, one-nil Inter.", "names": ["Lautaro Martínez", "Dimarco"]},
+    {"t": 66, "dur": 6, "src": "Che parata di Sommer su Vlahović! Miracolo del portiere nerazzurro.", "asr": "Che parata di Somer su Vlaovic, miracolo del portiere nerazzurro.", "en": "What a save from Sommer to deny Vlahović! A miracle from the Inter goalkeeper.", "names": ["Sommer", "Vlahović"]},
+    {"t": 80, "dur": 5, "src": "Fine primo tempo, Inter avanti di un gol.", "asr": "Fine primo tempo, Inter avanti di un gol.", "en": "End of the first half, Inter a goal ahead.", "names": ["Inter"]},
+    {"t": 98, "dur": 5, "src": "Cambio nella Juventus: entra Openda, esce Vlahović.", "asr": "Cambio nella Juventus, entra Openda, esce Vlaovic.", "en": "Substitution for Juventus: Openda comes on, Vlahović goes off.", "names": ["Juventus", "Openda", "Vlahović"]},
+    {"t": 114, "dur": 6, "src": "Rigore per la Juve! Bastoni stende Conceição in area.", "asr": "Rigore per la Juve, Bastoni stende Concesao in area.", "en": "Penalty to Juve! Bastoni brings down Conceição in the box.", "names": ["Bastoni", "Conceição"]},
+    {"t": 128, "dur": 6, "src": "Yıldız dal dischetto... gol! Pareggio della Juventus, uno a uno.", "asr": "Yildiz dal dischetto, gol, pareggio della Juventus, uno a uno.", "en": "Yıldız from the spot... goal! Juventus equalise, one-all.", "names": ["Yıldız", "Juventus"]},
+    {"t": 144, "dur": 6, "src": "Espulso Gatti! Doppia ammonizione per l'intervento su Lautaro.", "asr": "Espulso Gatti, doppia ammonizione per l'intervento su Lautaro.", "en": "Gatti is sent off! A second booking for the challenge on Lautaro.", "names": ["Gatti", "Lautaro"]},
+    {"t": 160, "dur": 6, "src": "Gol dell'Inter! Rovesciata di Thuram, due a uno!", "asr": "Gol dell'Inter, rovesciata di Turam, due a uno.", "en": "Inter goal! A bicycle kick from Thuram, two-one!", "names": ["Inter", "Thuram"]},
+    {"t": 178, "dur": 5, "src": "Triplice fischio, l'Inter vince il derby d'Italia due a uno.", "asr": "Triplice fischio, l'Inter vince il derby d'Italia due a uno.", "en": "Final whistle, Inter win the Derby d'Italia two-one.", "names": ["Inter"]}
+  ],
+  "qa": [
+    {"q": "Who scored first?", "as_of": 190, "expect": "answered", "must_any": ["Lautaro"]},
+    {"q": "Who took the penalty for Juventus?", "as_of": 190, "expect": "answered", "must_any": ["Yıldız", "Yildiz"]},
+    {"q": "Who was sent off?", "as_of": 190, "expect": "answered", "must_any": ["Gatti"]},
+    {"q": "Has anyone been sent off?", "as_of": 90, "expect": "not_mentioned"},
+    {"q": "How did Thuram score?", "as_of": 190, "expect": "answered", "must_any": ["bicycle", "overhead"]},
+    {"q": "Did Juventus hit the woodwork?", "as_of": 190, "expect": "answered", "must_any": ["post", "Yıldız", "Yildiz"]},
+    {"q": "Did Barella score?", "as_of": 190, "expect": "not_mentioned"}
+  ]
+}

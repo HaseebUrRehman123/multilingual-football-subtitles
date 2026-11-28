@@ -1,0 +1,36 @@
+Automatic model fallback, live session, held-out Spanish clip (test_es_madrid_bayern.wav) streamed at 1x
+on the thermally throttled laptop CPU (processor performance 33-118% of rated, see cpu_perf_during_stream.txt).
+Start model: Whisper small, bounded lag 4 s. Verbatim console output (2026-11-28):
+
+ASR falling behind with small; switching to base
+ASR falling behind with base; switching to tiny
+engine at end: tiny
+  44.3s notice: Recognition was falling behind on this computer, so Touchline switched from Whisper small to the faster base model.
+  67.6s notice: Recognition was falling behind on this computer, so Touchline switched from Whisper base to the faster tiny model.
+  spoken    3.0s  e2e 25.76s  | Champions night in the Bernabéu,
+  spoken    5.0s  e2e 25.277s  | Bayern moves the ball,
+  spoken   14.1s  e2e 15.945s  | Kimmich changes orientation towards Olise,
+  spoken   16.4s  e2e 14.775s  | Who orders...
+  spoken   25.9s  e2e 16.453s  | Go where, Courtois!
+  spoken   28.2s  e2e 14.473s  | He's taking Harry's hand!
+  spoken   40.1s  e2e 16.415s  | Yellow card for Upamecano for knocking down Vinícius in counter-attack
+  spoken   42.9s  e2e 23.2s  | Goal,
+  spoken   55.5s  e2e 10.403s  | Bellingham tops off the first...
+  spoken   57.2s  e2e 11.496s  | Ceballos 1 to 0.
+  spoken   70.0s  e2e 6.297s  | The center is burning to Güler from the right,
+  spoken   72.6s  e2e 4.727s  | How accurate.
+  spoken   86.1s  e2e 2.549s  | Muse invents a...
+  spoken   87.3s  e2e 5.146s  | Nutmeg and shoot, but goes wide is leaving.
+  spoken  100.1s  e2e 2.152s  | Truck, Bayern.
+  spoken  101.5s  e2e 4.254s  | Goes into a retreatilyze.
+  spoken  116.0s  e2e 2.318s  | Equaliser to Bayern.
+  spoken  118.2s  e2e 5.169s  | Quina takes advantage of rejection and goal 1 to 1.
+  spoken  132.0s  e2e 1.968s  | In Bayern.
+  spoken  132.3s  e2e 5.99s  | The bar checks a possible Rüdiger hands inside the area.
+  spoken  146.1s  e2e 2.293s  | No.
+  spoken  146.5s  e2e 6.357s  | There's penalty.
+  spoken  147.3s  e2e 7.327s  | The arbitus maintains its decision and continues to play.
+  spoken  160.1s  e2e 2.014s  | Golas!
+  spoken  160.6s  e2e 5.193s  | Valverde from outside the area.
+  spoken  162.8s  e2e 5.081s  | Two to one for Madrid.
+  spoken  176.1s  e2e 2.336s  | Final whistle.

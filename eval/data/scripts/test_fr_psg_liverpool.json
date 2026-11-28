@@ -1,0 +1,30 @@
+{
+  "lang": "fr",
+  "split": "test",
+  "title": "Paris Saint-Germain v Liverpool (held-out test match)",
+  "teams": ["psg", "liv"],
+  "referee": "Danny Makkelie",
+  "kickoff": 0,
+  "note": "Held-out: written after the glossary was frozen and never used for tuning. 'asr' = simulated recognition errors.",
+  "utterances": [
+    {"t": 2, "dur": 5, "src": "Ambiance électrique au Parc, Liverpool donne le coup d'envoi.", "asr": "Ambiance électrique au Parc, Liverpool donne le coup d'envoi.", "en": "Electric atmosphere at the Parc, Liverpool kick off.", "names": ["Liverpool"]},
+    {"t": 13, "dur": 6, "src": "Salah accélère côté droit, Nuno Mendes le suit à la trace.", "asr": "Salah accélère côté droit, Nouno Mendès le suit à la trace.", "en": "Salah speeds up on the right, Nuno Mendes tracks him closely.", "names": ["Salah", "Nuno Mendes"]},
+    {"t": 25, "dur": 6, "src": "Frappe de Szoboszlai, Chevalier capte sans problème.", "asr": "Frappe de Soboslai, Chevalier capte sans problème.", "en": "Shot from Szoboszlai, Chevalier gathers it comfortably.", "names": ["Szoboszlai", "Chevalier"]},
+    {"t": 38, "dur": 6, "src": "Coup franc pour Paris, Vitinha le tire directement, à côté !", "asr": "Coup franc pour Paris, Vitinha le tire directement, à côté.", "en": "Free kick for Paris, Vitinha goes for goal directly, wide!", "names": ["Vitinha"]},
+    {"t": 52, "dur": 6, "src": "But ! Doué crochète Konaté et trompe Alisson, un à zéro.", "asr": "But, Doué crochète Konaté et trompe Alisson, un à zéro.", "en": "Goal! Doué cuts past Konaté and beats Alisson, one-nil.", "names": ["Doué", "Konaté", "Alisson"]},
+    {"t": 68, "dur": 6, "src": "Carton jaune pour Mac Allister, coupable d'un tacle en retard.", "asr": "Carton jaune pour Mac Alister, coupable d'un tacle en retard.", "en": "Yellow card for Mac Allister, guilty of a late tackle.", "names": ["Mac Allister"]},
+    {"t": 82, "dur": 6, "src": "Égalisation des Reds ! Wirtz reprend le centre de Frimpong.", "asr": "Égalisation des Reds, Wirz reprend le centre de Frimpong.", "en": "The Reds equalise! Wirtz finishes Frimpong's cross.", "names": ["Wirtz", "Frimpong"]},
+    {"t": 98, "dur": 6, "src": "Changement à Liverpool : Ekitiké remplace Isak.", "asr": "Changement à Liverpool, Ekitiké remplace Issac.", "en": "Substitution for Liverpool: Ekitiké replaces Isak.", "names": ["Liverpool", "Ekitiké", "Isak"]},
+    {"t": 114, "dur": 6, "src": "Penalty pour Paris ! Van Dijk fauche Kvaratskhelia.", "asr": "Penalty pour Paris, Van Dyke fauche Kvaratskhélia.", "en": "Penalty to Paris! Van Dijk scythes down Kvaratskhelia.", "names": ["Van Dijk", "Kvaratskhelia"]},
+    {"t": 128, "dur": 6, "src": "Dembélé transforme le penalty en force, deux à un pour Paris.", "asr": "Dembélé transforme le penalty en force, deux à un pour Paris.", "en": "Dembélé converts the penalty powerfully, two-one to Paris.", "names": ["Dembélé"]},
+    {"t": 144, "dur": 5, "src": "Fin du match, Paris s'impose deux buts à un.", "asr": "Fin du match, Paris s'impose deux buts à un.", "en": "End of the match, Paris win two goals to one.", "names": []}
+  ],
+  "qa": [
+    {"q": "Who scored first?", "as_of": 155, "expect": "answered", "must_any": ["Doué", "Doue"]},
+    {"q": "Who equalised for Liverpool?", "as_of": 155, "expect": "answered", "must_any": ["Wirtz"]},
+    {"q": "Who took the penalty?", "as_of": 155, "expect": "answered", "must_any": ["Dembélé", "Dembele"]},
+    {"q": "Who was booked?", "as_of": 155, "expect": "answered", "must_any": ["Mac Allister"]},
+    {"q": "Has there been a penalty?", "as_of": 100, "expect": "not_mentioned"},
+    {"q": "Did Salah score?", "as_of": 155, "expect": "not_mentioned"}
+  ]
+}

@@ -1,0 +1,41 @@
+# Spanish: positions, match phrases, set pieces, VAR, Latin-American usage.
+- {terms: [abre el marcador, inaugura el marcador], en: opens the scoring, cat: goal}
+- {terms: [se adelanta, se pone por delante], en: takes the lead, cat: general}
+- {terms: [anota, anotó], en: scores, cat: goal}
+- {terms: [asistencia, pase de gol], en: assist, cat: general}
+- {terms: [tiro a puerta, remate a puerta], en: shot on target, cat: chance}
+- {terms: [se marcha fuera, se va fuera, desviado], en: goes wide, cat: chance}
+- {terms: [por encima del larguero], en: over the bar, cat: chance}
+- {terms: [primer palo, al primer palo], en: near post, cat: chance}
+- {terms: [segundo palo, al segundo palo, palo largo], en: far post, cat: chance}
+- {terms: [balón parado, a balón parado, jugada de estrategia], en: set piece, cat: general}
+- {terms: [señala el punto de penalti, pita penalti, señala penalti], en: points to the spot, cat: penalty}
+- {terms: [por mano, mano dentro del área], en: handball, cat: foul}
+- {terms: [gol anulado, anula el gol], en: disallowed goal, cat: var}
+- {terms: [revisión del var, el var revisa], en: VAR review, cat: var}
+- {terms: [prórroga, tiempo extra], en: extra time, cat: general}
+- {terms: [tanda de penaltis, tanda de penales], en: penalty shoot-out, cat: penalty}
+- {terms: [lateral derecho], en: right-back, cat: general}
+- {terms: [lateral izquierdo], en: left-back, cat: general}
+- {terms: [defensa central], en: centre-back, cat: general}
+- {terms: [pivote, mediocentro defensivo], en: holding midfielder, cat: general}
+- {terms: [mediapunta, enganche], en: attacking midfielder, cat: general}
+- {terms: [extremo], en: winger, cat: general}
+- {terms: [delantero centro, ariete], en: centre-forward, cat: general}
+- {terms: [goleador, artillero], en: goalscorer, cat: general}
+- {terms: [la frontal, frontal del área], en: edge of the box, cat: general}
+- {terms: [recorta], en: cuts inside, cat: general}
+- {terms: [desmarque], en: run in behind, cat: general}
+- {terms: [presión alta], en: high press, cat: general}
+- {terms: [se queda con diez], en: is down to ten men, cat: general}
+- {terms: [cancha], en: pitch, cat: general}
+- {terms: [dt, director técnico, entrenador], en: coach, cat: general}
+- {terms: [blaugranas], en: Barça, cat: general}
+- {terms: [rojiblancos, colchoneros], en: Atlético, cat: general}
+- {terms: [hat trick], en: hat-trick, cat: goal}
+- {terms: [se estrella en el larguero], en: crashes against the crossbar, cat: chance}
+- {terms: [se estrella en el palo], en: hits the post, cat: chance}
+- {terms: [mete el pase], en: plays the pass, cat: general}
+- {terms: [gana el clásico], en: wins the Clásico, cat: general}
+- {terms: [amarilla, cartulina], en: yellow card, cat: yellow}
+- {terms: [roja], en: red card, cat: red}

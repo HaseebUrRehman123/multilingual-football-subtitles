@@ -1,0 +1,51 @@
+# Arabic: MSA match phrases + Egyptian / Gulf / Levantine commentator dialect + club nicknames.
+# Written in normal spelling; matching normalises alef / ya / ta-marbuta / diacritics.
+- {terms: [يفتتح التسجيل, افتتاح التسجيل], en: opens the scoring, cat: goal}
+- {terms: [تمريرة حاسمة, أسيست], en: assist, cat: general}
+- {terms: [تسديدة على المرمى], en: shot on target, cat: chance}
+- {terms: [بجوار القائم, خارج الخشبات], en: just wide, cat: chance}
+- {terms: [فوق العارضة], en: over the bar, cat: chance}
+- {terms: [القائم القريب], en: near post, cat: chance}
+- {terms: [القائم البعيد], en: far post, cat: chance}
+- {terms: [كرة ثابتة], en: set piece, cat: general}
+- {terms: [يشير إلى نقطة الجزاء, يحتسب ضربة جزاء], en: points to the spot, cat: penalty}
+- {terms: [لمسة يد, هاند], en: handball, cat: foul}
+- {terms: [هدف ملغى, إلغاء الهدف], en: disallowed goal, cat: var}
+- {terms: [الأشواط الإضافية, وقت إضافي], en: extra time, cat: general}
+- {terms: [ركلات الترجيح, ضربات الترجيح], en: penalty shoot-out, cat: penalty}
+- {terms: [الظهير الأيمن], en: right-back, cat: general}
+- {terms: [الظهير الأيسر], en: left-back, cat: general}
+- {terms: [قلب الدفاع, قلب دفاع], en: centre-back, cat: general}
+- {terms: [لاعب الارتكاز, محور الارتكاز], en: holding midfielder, cat: general}
+- {terms: [صانع الألعاب], en: playmaker, cat: general}
+- {terms: [الجناح], en: winger, cat: general}
+- {terms: [متابعة], en: follow-up shot, cat: chance}
+- {terms: [يشتت, تشتيت], en: clears, cat: general}
+- {terms: [الجماهير, المدرجات], en: the crowd, cat: general}
+- {terms: [ضربة زاوية, كرنر], en: corner, cat: corner}
+- {terms: [قول], en: goal, note: Gulf spelling, cat: goal}
+- {terms: [جون, في الجون], en: goal, note: Egyptian, cat: goal}
+- {terms: [بينالتي], en: penalty, note: Levantine, cat: penalty}
+- {terms: [الكورة, كورة], en: the ball, note: Egyptian, cat: general}
+- {terms: [الماتش, ماتش], en: the match, note: dialect, cat: general}
+- {terms: [حكم الراية, مساعد الحكم], en: assistant referee, cat: general}
+- {terms: [المارد الأحمر], en: Al Ahly, note: nickname, cat: general}
+- {terms: [الفارس الأبيض, القلعة البيضاء], en: Zamalek, note: nickname, cat: general}
+- {terms: [الزعيم], en: Al Hilal, note: nickname, cat: general}
+- {terms: [العالمي], en: Al Nassr, note: nickname, cat: general}
+- {terms: [الملكي, الميرنغي], en: Real Madrid, note: nickname, cat: general}
+- {terms: [البلوغرانا], en: Barcelona, note: nickname, cat: general}
+- {terms: [بيدي, بيمرر], en: passes it, note: Egyptian, cat: general}
+- {terms: [حطها], en: puts it, note: Egyptian, cat: general}
+- {terms: [ماسك الكورة], en: has the ball, note: Egyptian, cat: general}
+- {terms: [وقع], en: brought down, note: Egyptian, cat: foul}
+- {terms: [اتطرد], en: is sent off, note: Egyptian, cat: red}
+- {terms: [بره الصندوق, من خارج المنطقة], en: from outside the box, cat: chance}
+- {terms: [جوه منطقة الجزاء, داخل منطقة الجزاء], en: inside the box, cat: general}
+- {terms: [واحد صفر], en: one-nil, cat: general}
+- {terms: [اتنين واحد, اثنين واحد], en: two-one, cat: general}
+- {terms: [هدف لمثله], en: one-all, cat: general}
+- {terms: [بالقمة, القمة], en: the derby, cat: general}
+- {terms: [انطلقت المباراة], en: the match is under way, cat: kickoff}
+- {terms: [يحافظ على تقدم], en: protects the lead of, cat: general}
+- {terms: [بهدفين مقابل هدف], en: by two goals to one, cat: general}

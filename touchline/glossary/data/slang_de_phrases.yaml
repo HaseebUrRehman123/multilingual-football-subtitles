@@ -1,0 +1,37 @@
+# German: positions, match phrases, set pieces, VAR.
+- {terms: [in führung, geht in führung], en: takes the lead, cat: general}
+- {terms: [vorlage, torvorlage], en: assist, cat: general}
+- {terms: [aufs tor, torschuss], en: shot on goal, cat: chance}
+- {terms: [am tor vorbei, knapp vorbei], en: wide, cat: chance}
+- {terms: [über das tor], en: over the bar, cat: chance}
+- {terms: [kurzer pfosten, erster pfosten], en: near post, cat: chance}
+- {terms: [langer pfosten, zweiter pfosten], en: far post, cat: chance}
+- {terms: [standardsituation], en: set piece, cat: general}
+- {terms: [zeigt auf den punkt], en: points to the spot, cat: penalty}
+- {terms: [handspiel], en: handball, cat: foul}
+- {terms: [notbremse], en: professional foul, cat: foul}
+- {terms: [tor aberkannt, treffer zurückgenommen], en: disallowed goal, cat: var}
+- {terms: [verlängerung], en: extra time, cat: general}
+- {terms: [elfmeterschießen], en: penalty shoot-out, cat: penalty}
+- {terms: [rechtsverteidiger], en: right-back, cat: general}
+- {terms: [linksverteidiger], en: left-back, cat: general}
+- {terms: [innenverteidiger], en: centre-back, cat: general}
+- {terms: [sechser], en: holding midfielder, cat: general}
+- {terms: [zehner, spielmacher], en: playmaker, cat: general}
+- {terms: [flügelspieler, außenstürmer], en: winger, cat: general}
+- {terms: [mittelstürmer, neuner], en: centre-forward, cat: general}
+- {terms: [abpraller, nachschuss], en: rebound, cat: chance}
+- {terms: [klärt, klärung], en: clears, cat: general}
+- {terms: [hereingabe], en: cross into the box, cat: general}
+- {terms: [abschluss], en: finish, cat: chance}
+- {terms: [trainer], en: coach, cat: general}
+- {terms: [fankurve, südtribüne], en: the fans, cat: general}
+- {terms: [der rekordmeister], en: Bayern, cat: general}
+- {terms: [die borussen, die schwarz-gelben], en: Dortmund, cat: general}
+- {terms: [lässt stehen], en: leaves standing, cat: general}
+- {terms: [bringt zu fall], en: brings down, cat: foul}
+- {terms: [eiskalt], en: coolly, cat: general}
+- {terms: [sieht rot], en: is sent off, cat: red}
+- {terms: [der klassiker], en: Der Klassiker, cat: general}
+- {terms: [hält stark], en: makes a strong save, cat: save}
+- {terms: [steht es], en: the score is, cat: general}

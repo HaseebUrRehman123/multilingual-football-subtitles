@@ -1,0 +1,33 @@
+{
+  "lang": "de",
+  "title": "FC Bayern München v Borussia Dortmund (scripted test match)",
+  "teams": ["bay", "bvb"],
+  "referee": "Felix Zwayer",
+  "kickoff": 0,
+  "note": "Scripted by the project team. 'asr' = simulated recognition errors.",
+  "utterances": [
+    {"t": 2, "dur": 5, "src": "Anpfiff in der Allianz Arena, der Klassiker läuft.", "asr": "Anpfiff in der Allianz Arena, der Klassiker läuft.", "en": "Kick-off at the Allianz Arena, the Klassiker is under way.", "names": []},
+    {"t": 13, "dur": 5, "src": "Kimmich mit dem langen Ball auf Olise, der lässt Ryerson stehen.", "asr": "Kimich mit dem langen Ball auf Olis, der lässt Rierson stehen.", "en": "Kimmich with the long ball to Olise, who leaves Ryerson standing.", "names": ["Kimmich", "Olise", "Ryerson"]},
+    {"t": 24, "dur": 6, "src": "Flanke von Olise, Kopfball Kane, aber Kobel mit einer Glanzparade!", "asr": "Flanke von Olise, Kopfball Kane, aber Kobel mit einer Glanzparade.", "en": "Cross from Olise, header from Kane, but a brilliant save from Kobel!", "names": ["Olise", "Kane", "Kobel"]},
+    {"t": 37, "dur": 5, "src": "Gelbe Karte für Schlotterbeck nach dem Foul an Musiala.", "asr": "Gelbe Karte für Schlotterbek nach dem Foul an Musiala.", "en": "Yellow card for Schlotterbeck after the foul on Musiala.", "names": ["Schlotterbeck", "Musiala"]},
+    {"t": 50, "dur": 6, "src": "Tor für Dortmund! Guirassy schiebt nach dem Konter ein, null zu eins.", "asr": "Tor für Dortmund, Girassi schiebt nach dem Konter ein, null zu eins.", "en": "Goal for Dortmund! Guirassy slots it in after the counter-attack, nil-one.", "names": ["Dortmund", "Guirassy"]},
+    {"t": 64, "dur": 5, "src": "Die Vorlage kam von Adeyemi, der war auf links durch.", "asr": "Die Vorlage kam von Adeyemi, der war auf links durch.", "en": "The assist came from Adeyemi, who was through on the left.", "names": ["Adeyemi"]},
+    {"t": 80, "dur": 6, "src": "Elfmeter für Bayern! Anton bringt Luis Díaz im Strafraum zu Fall.", "asr": "Elfmeter für Bayern, Anton bringt Luis Diaz im Strafraum zu Fall.", "en": "Penalty to Bayern! Anton brings down Luis Díaz in the box.", "names": ["Bayern", "Anton", "Luis Díaz"]},
+    {"t": 94, "dur": 6, "src": "Kane verwandelt eiskalt, eins zu eins.", "asr": "Kein verwandelt eiskalt, eins zu eins.", "en": "Kane converts coolly, one-all.", "names": ["Kane"]},
+    {"t": 108, "dur": 5, "src": "Halbzeit in München, es steht eins zu eins.", "asr": "Halbzeit in München, es steht eins zu eins.", "en": "Half-time in Munich, it's one-all.", "names": []},
+    {"t": 126, "dur": 5, "src": "Wechsel beim BVB: Beier kommt für Adeyemi.", "asr": "Wechsel beim BVB, Baier kommt für Adeyemi.", "en": "Substitution for BVB: Beier comes on for Adeyemi.", "names": ["Beier", "Adeyemi"]},
+    {"t": 142, "dur": 6, "src": "Rote Karte! Emre Can sieht Rot nach der Notbremse gegen Kane.", "asr": "Rote Karte, Emre Can sieht rot nach der Notbremse gegen Kane.", "en": "Red card! Emre Can is sent off for the professional foul on Kane.", "names": ["Emre Can", "Kane"]},
+    {"t": 158, "dur": 6, "src": "Musiala mit dem Lupfer über Kobel, Tor! Zwei zu eins für die Bayern.", "asr": "Musiala mit dem Lupfer über Kobel, Tor, zwei zu eins für die Bayern.", "en": "Musiala chips it over Kobel, goal! Two-one to Bayern.", "names": ["Musiala", "Kobel", "Bayern"]},
+    {"t": 176, "dur": 5, "src": "Neuer hält stark gegen Guirassy, das wäre der Ausgleich gewesen.", "asr": "Noir hält stark gegen Girassi, das wäre der Ausgleich gewesen.", "en": "Neuer makes a strong save from Guirassy, that would have been the equaliser.", "names": ["Neuer", "Guirassy"]},
+    {"t": 192, "dur": 5, "src": "Abpfiff! Bayern gewinnt den Klassiker mit zwei zu eins.", "asr": "Abpfiff, Bayern gewinnt den Klassiker mit zwei zu eins.", "en": "Final whistle! Bayern win the Klassiker two-one.", "names": ["Bayern"]}
+  ],
+  "qa": [
+    {"q": "Who scored first?", "as_of": 205, "expect": "answered", "must_any": ["Guirassy"]},
+    {"q": "Who scored the penalty?", "as_of": 205, "expect": "answered", "must_any": ["Kane"]},
+    {"q": "Why was Emre Can sent off?", "as_of": 205, "expect": "answered", "must_any": ["Kane", "foul"]},
+    {"q": "Has there been a red card?", "as_of": 120, "expect": "not_mentioned"},
+    {"q": "Who scored Bayern's second goal?", "as_of": 205, "expect": "answered", "must_any": ["Musiala"]},
+    {"q": "Did Kimmich get booked?", "as_of": 205, "expect": "not_mentioned"},
+    {"q": "Who came on for Dortmund?", "as_of": 205, "expect": "answered", "must_any": ["Beier"]}
+  ]
+}

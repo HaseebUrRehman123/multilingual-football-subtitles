@@ -1,0 +1,58 @@
+# German football commentary glossary.
+- {terms: [tor, tooor, toooor, tooooor, toooooor], en: goal, cat: goal}
+- {terms: [traumtor, sahnetor, wahnsinnstor, tor des monats], en: stunning goal, cat: goal}
+- {terms: [eigentor], en: own goal, cat: goal}
+- {terms: [verwandelt, versenkt, macht ihn rein, schiebt ein, netzt ein], en: scores, cat: goal}
+- {terms: [ausgleich, gleicht aus, der ausgleich], en: equaliser, cat: goal}
+- {terms: [hattrick, dreierpack], en: hat-trick, cat: goal}
+- {terms: [doppelpack], en: brace, cat: goal}
+- {terms: [die bude, in die bude, kiste, in die kiste, maschen], en: the net, cat: general}
+- {terms: [winkel, torwinkel, kreuzeck, ins kreuzeck, knick, in den knick], en: top corner, cat: general}
+- {terms: [pfosten, innenpfosten, aluminium], en: post, cat: chance}
+- {terms: [latte, querlatte, die latte], en: crossbar, cat: chance}
+- {terms: [ecke, eckball, eckstoß], en: corner, cat: corner}
+- {terms: [elfmeter, strafstoß, elfer, strafstoss], en: penalty, cat: penalty}
+- {terms: [elfmeterpunkt, punkt], en: penalty spot, cat: penalty}
+- {terms: [gelbe karte, gelb, verwarnt, verwarnung], en: yellow card, cat: yellow}
+- {terms: [rote karte, rot, platzverweis, vom platz gestellt, glatt rot], en: red card, cat: red}
+- {terms: [gelb-rot, gelb rot, gelbrot, ampelkarte], en: second yellow card, cat: red}
+- {terms: [abseits, im abseits], en: offside, cat: offside}
+- {terms: [var, videobeweis, videoassistent, kölner keller], en: VAR, cat: var}
+- {terms: [auswechslung, wechsel, einwechslung], en: substitution, cat: sub}
+- {terms: [eingewechselt, kommt rein, kommt für], en: comes on, cat: sub}
+- {terms: [ausgewechselt, geht raus], en: goes off, cat: sub}
+- {terms: [torwart, torhüter, keeper, schlussmann, keeper], en: goalkeeper, cat: general}
+- {terms: [parade, glanzparade, pariert, rettet, hält], en: great save, cat: save}
+- {terms: [fallrückzieher], en: bicycle kick, cat: chance}
+- {terms: [seitfallzieher], en: scissor kick, cat: chance}
+- {terms: [lupfer, heber, chip], en: chip, cat: chance}
+- {terms: [tunnel, beinschuss, durch die beine], en: nutmeg, cat: general}
+- {terms: [hacke, hackentrick, mit der hacke], en: backheel, cat: general}
+- {terms: [kopfball, kopfballtor], en: header, cat: chance}
+- {terms: [volley, direktabnahme, dropkick], en: volley, cat: chance}
+- {terms: [hammer, granate, strahl, kracher, bombe, knaller], en: thunderous strike, cat: chance}
+- {terms: [konter, gegenstoß, gegenstoss], en: counter-attack, cat: general}
+- {terms: [eins gegen eins, allein vor dem tor], en: one-on-one, cat: chance}
+- {terms: [freistoß, freistoss], en: free kick, cat: freekick}
+- {terms: [doppelpass], en: one-two, cat: general}
+- {terms: [flanke], en: cross, cat: general}
+- {terms: [strafraum, sechzehner], en: penalty area, cat: general}
+- {terms: [fünfer, fünfmeterraum], en: six-yard box, cat: general}
+- {terms: [nachspielzeit], en: stoppage time, cat: general}
+- {terms: [halbzeit, halbzeitpause, pause], en: half-time, cat: halftime}
+- {terms: [abpfiff, schlusspfiff], en: final whistle, cat: fulltime}
+- {terms: [anpfiff, anstoß], en: kick-off, cat: kickoff}
+- {terms: [schiri, schiedsrichter, unparteiische, der unparteiische], en: referee, cat: general}
+- {terms: [das leder, die kugel, die pille], en: the ball, cat: general}
+- {terms: [verletzt, verletzung], en: injured, cat: injury}
+- {terms: [einwurf], en: throw-in, cat: general}
+- {terms: [abstoß], en: goal kick, cat: general}
+- {terms: [grätsche], en: sliding tackle, cat: foul}
+- {terms: [schwalbe], en: dive, cat: foul}
+- {terms: [foul, foulspiel], en: foul, cat: foul}
+- {terms: [joker], en: super-sub, cat: general}
+- {terms: [knipser, torjäger, goalgetter], en: prolific striker, cat: general}
+- {terms: [gegenpressing], en: counter-pressing, cat: general}
+- {terms: [chance, großchance, hundertprozentige], en: big chance, cat: chance}
+- {terms: [kasten, gehäuse], en: goal, cat: general}
+- {terms: [bank, ersatzbank], en: bench, cat: general}

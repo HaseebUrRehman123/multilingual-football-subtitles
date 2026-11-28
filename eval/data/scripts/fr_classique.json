@@ -1,0 +1,33 @@
+{
+  "lang": "fr",
+  "title": "Paris Saint-Germain v Olympique de Marseille (scripted test match)",
+  "teams": ["psg", "om"],
+  "referee": "Clément Turpin",
+  "kickoff": 0,
+  "note": "Scripted by the project team. 'asr' = simulated recognition errors.",
+  "utterances": [
+    {"t": 3, "dur": 5, "src": "Coup d'envoi au Parc des Princes, c'est parti pour ce Classique.", "asr": "Coup d'envoi au Parc des Princes, c'est parti pour ce classique.", "en": "Kick-off at the Parc des Princes, this Classique is under way.", "names": []},
+    {"t": 14, "dur": 5, "src": "Vitinha trouve Dembélé sur le côté droit, il élimine Murillo.", "asr": "Vitigna trouve Dembelé sur le côté droit, il élimine Murilo.", "en": "Vitinha finds Dembélé on the right, he gets past Murillo.", "names": ["Vitinha", "Dembélé", "Murillo"]},
+    {"t": 25, "dur": 6, "src": "Centre de Dembélé, tête de Gonçalo Ramos, superbe arrêt de Rulli !", "asr": "Centre de Dembélé, tête de Gonzalo Ramos, superbe arrêt de Ruli.", "en": "Cross from Dembélé, header from Gonçalo Ramos, superb save from Rulli!", "names": ["Dembélé", "Gonçalo Ramos", "Rulli"]},
+    {"t": 38, "dur": 5, "src": "Carton jaune pour Højbjerg après une faute sur João Neves.", "asr": "Carton jaune pour Hoïbierg après une faute sur Joao Nevès.", "en": "Yellow card for Højbjerg after a foul on João Neves.", "names": ["Højbjerg", "João Neves"]},
+    {"t": 52, "dur": 6, "src": "But ! Kvaratskhelia frappe dans la lucarne, un à zéro pour Paris !", "asr": "But, Kvaratskelia frappe dans la lucarne, un à zéro pour Paris.", "en": "Goal! Kvaratskhelia strikes into the top corner, one-nil to Paris!", "names": ["Kvaratskhelia"]},
+    {"t": 66, "dur": 5, "src": "Quel caviar de Hakimi sur cette action, Kvaratskhelia n'avait plus qu'à conclure.", "asr": "Quel caviar d'Hakimi sur cette action, Kvaratskhelia n'avait plus qu'à conclure.", "en": "What a perfect pass from Hakimi in that move, Kvaratskhelia only had to finish.", "names": ["Hakimi", "Kvaratskhelia"]},
+    {"t": 82, "dur": 6, "src": "Penalty pour Marseille ! Pacho accroche Aubameyang dans la surface.", "asr": "Penalty pour Marseille, Pacho accroche Aubamayang dans la surface.", "en": "Penalty to Marseille! Pacho pulls down Aubameyang in the box.", "names": ["Pacho", "Aubameyang"]},
+    {"t": 96, "dur": 6, "src": "Greenwood s'élance... arrêt de Chevalier ! Le gardien parisien détourne le péno.", "asr": "Greenwood s'élance, arrêt de Chevallier, le gardien parisien détourne le péno.", "en": "Greenwood steps up... saved by Chevalier! The Paris goalkeeper keeps out the penalty.", "names": ["Greenwood", "Chevalier"]},
+    {"t": 112, "dur": 5, "src": "C'est la mi-temps, Paris mène un à zéro.", "asr": "C'est la mi-temps, Paris mène un à zéro.", "en": "It's half-time, Paris lead one-nil.", "names": []},
+    {"t": 130, "dur": 5, "src": "Changement côté parisien : Barcola entre à la place de Doué.", "asr": "Changement côté parisien, Barkola entre à la place de Doué.", "en": "Substitution for Paris: Barcola comes on in place of Doué.", "names": ["Barcola", "Doué"]},
+    {"t": 146, "dur": 6, "src": "But de Marseille ! Gouiri égalise d'une reprise de volée, un partout.", "asr": "But de Marseille, Gouiry égalise d'une reprise de volée, un partout.", "en": "Marseille goal! Gouiri equalises with a volley, one-all.", "names": ["Gouiri"]},
+    {"t": 162, "dur": 6, "src": "Carton rouge pour Balerdi, deuxième jaune après un tacle sur Barcola.", "asr": "Carton rouge pour Balerdi, deuxième jaune après un tacle sur Barkola.", "en": "Red card for Balerdi, a second yellow after a tackle on Barcola.", "names": ["Balerdi", "Barcola"]},
+    {"t": 178, "dur": 6, "src": "Dembélé, petit pont, frappe... au fond des filets ! Deux à un pour Paris.", "asr": "Dembélé, petit pont, frappe, au fond des filets, deux à un pour Paris.", "en": "Dembélé, nutmeg, shot... into the back of the net! Two-one to Paris.", "names": ["Dembélé"]},
+    {"t": 196, "dur": 5, "src": "Coup de sifflet final, Paris remporte le Classique deux buts à un.", "asr": "Coup de sifflet final, Paris remporte le classique deux buts à un.", "en": "Final whistle, Paris win the Classique two goals to one.", "names": []}
+  ],
+  "qa": [
+    {"q": "Who opened the scoring?", "as_of": 210, "expect": "answered", "must_any": ["Kvaratskhelia", "Kvara"]},
+    {"q": "Did Marseille score from the penalty?", "as_of": 210, "expect": "answered", "must_any": ["saved", "Chevalier", "no", "No"]},
+    {"q": "Who was sent off?", "as_of": 210, "expect": "answered", "must_any": ["Balerdi"]},
+    {"q": "Who was sent off?", "as_of": 120, "expect": "not_mentioned"},
+    {"q": "Who equalised for Marseille?", "as_of": 210, "expect": "answered", "must_any": ["Gouiri"]},
+    {"q": "Who scored the winner?", "as_of": 210, "expect": "answered", "must_any": ["Dembélé", "Dembele"]},
+    {"q": "Did Mbappé play?", "as_of": 210, "expect": "not_mentioned"}
+  ]
+}

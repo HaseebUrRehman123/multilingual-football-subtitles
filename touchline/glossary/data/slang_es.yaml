@@ -1,0 +1,68 @@
+# Spanish football commentary glossary (Spain + Latin America).
+# terms: surface forms | en: English rendering | norm: optional plain-Spanish paraphrase | cat: event category
+- {terms: [golazo, golazos, golazazo], en: stunning goal, cat: goal}
+- {terms: [gol, goool, gooool, goooool, gooooool, goooooool], en: goal, cat: goal}
+- {terms: [en propia puerta, autogol, gol en contra], en: own goal, cat: goal}
+- {terms: [la clava, la mete, la empuja, la manda a guardar], en: fires it, cat: goal}
+- {terms: [empata, empate, el empate], en: equaliser, cat: goal}
+- {terms: [hat-trick, hat trick, triplete], en: hat-trick, cat: goal}
+- {terms: [doblete], en: brace, cat: goal}
+- {terms: [escuadra, la escuadra, ángulo, el ángulo, la escuadra izquierda, la escuadra derecha], en: top corner, cat: general}
+- {terms: [palo, poste, el palo, el poste], en: post, cat: chance}
+- {terms: [larguero, travesaño, el larguero], en: crossbar, cat: chance}
+- {terms: [las redes, la red], en: the net, cat: general}
+- {terms: [a puerta, a portería, a gol, entre los tres palos], en: on goal, cat: chance}
+- {terms: [la portería, la puerta, el arco, la meta], en: the goal, cat: general}
+- {terms: [córner, corner, saque de esquina, tiro de esquina], en: corner, cat: corner}
+- {terms: [penal, penalti, penalty, pena máxima, la pena máxima, desde los once metros], en: penalty, cat: penalty}
+- {terms: [punto de penalti, punto penal], en: penalty spot, cat: penalty}
+- {terms: [tarjeta amarilla, la amarilla, amonestado, amonestación, cartulina amarilla], en: yellow card, cat: yellow}
+- {terms: [tarjeta roja, la roja, roja directa, expulsado, expulsión, cartulina roja], en: red card, cat: red}
+- {terms: [doble amarilla, segunda amarilla], en: second yellow card, cat: red}
+- {terms: [fuera de juego, orsay, offside, posición adelantada], en: offside, cat: offside}
+- {terms: [var, el var, videoarbitraje], en: VAR, cat: var}
+- {terms: [cambio, sustitución], en: substitution, cat: sub}
+- {terms: [portero, guardameta, arquero, cancerbero, guardavallas, golero], en: goalkeeper, cat: general}
+- {terms: [parada, paradón, atajada, atajadón, tapada, tapadón], en: great save, cat: save}
+- {terms: [chilena, chalaca], en: bicycle kick, cat: chance}
+- {terms: [tijera, tijereta], en: scissor kick, cat: chance}
+- {terms: [vaselina, globito, picadita, sombrerito], en: chip, cat: chance}
+- {terms: [caño, túnel, huevito], en: nutmeg, cat: general}
+- {terms: [taconazo, tacón, de tacón], en: backheel, cat: general}
+- {terms: [cabezazo, remate de cabeza, testarazo], en: header, cat: chance}
+- {terms: [volea, de volea], en: volley, cat: chance}
+- {terms: [zurdazo], en: left-footed strike, cat: chance}
+- {terms: [derechazo], en: right-footed strike, cat: chance}
+- {terms: [trallazo, cañonazo, misil, latigazo, bombazo, zapatazo], en: thunderous strike, cat: chance}
+- {terms: [contragolpe, contraataque, la contra], en: counter-attack, cat: general}
+- {terms: [mano a mano], en: one-on-one, cat: chance}
+- {terms: [a bocajarro, a quemarropa], en: point-blank, cat: chance}
+- {terms: [tiro libre, golpe franco, tiro de falta], en: free kick, cat: freekick}
+- {terms: [pared], en: one-two, cat: general}
+- {terms: [pase de la muerte], en: cutback, cat: chance}
+- {terms: [centro del campo, medio campo, mediocampo], en: midfield, cat: general}
+- {terms: [área chica], en: six-yard box, cat: general}
+- {terms: [área grande, área de castigo, el área], en: penalty area, cat: general}
+- {terms: [tiempo añadido, tiempo de descuento, descuento], en: stoppage time, cat: general}
+- {terms: [descanso, entretiempo, medio tiempo], en: half-time, cat: halftime}
+- {terms: [pitazo final, silbatazo final, final del partido], en: final whistle, cat: fulltime}
+- {terms: [saque inicial, saque de centro], en: kick-off, cat: kickoff}
+- {terms: [colegiado, trencilla, árbitro, juez], en: referee, cat: general}
+- {terms: [el esférico, el balón, el cuero, la pelota, la redonda], en: the ball, cat: general}
+- {terms: [remontada], en: comeback, cat: general}
+- {terms: [lesionado, lesión], en: injured, cat: injury}
+- {terms: [saque de banda], en: throw-in, cat: general}
+- {terms: [saque de puerta, saque de meta], en: goal kick, cat: general}
+- {terms: [la grada, la afición, la hinchada], en: the crowd, cat: general}
+- {terms: [pichichi], en: top scorer, cat: general}
+- {terms: [crack, fenómeno], en: superstar, cat: general}
+- {terms: [rechace, rebote], en: rebound, cat: chance}
+- {terms: [despeje], en: clearance, cat: general}
+- {terms: [entrada, plancha], en: tackle, cat: foul}
+- {terms: [falta], en: foul, cat: foul}
+- {terms: [banquillo], en: bench, cat: general}
+- {terms: [míster], en: coach, cat: general}
+- {terms: [abre a la banda, a la banda], en: out wide, cat: general}
+- {terms: [desde los once metros], en: from the spot, cat: penalty}
+- {terms: [los blancos, los merengues], en: the Whites, cat: general}
+- {terms: [los culés, los azulgranas], en: Barça, cat: general}

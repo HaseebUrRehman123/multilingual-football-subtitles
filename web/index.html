@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Touchline · live football subtitles</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230F1B2D'/%3E%3Cpath d='M6 22h20' stroke='%23FFE29A' stroke-width='3' stroke-linecap='round'/%3E%3Cpath d='M6 15h13' stroke='%23EEF2EA' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/static/css/app.css">
+</head>
+<body>
+  <a class="skip" href="#view">Skip to content</a>
+  <header class="topbar">
+    <a class="brand" href="#/" aria-label="Touchline home">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span class="brand-word">Touchline</span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="#/" data-nav="home">Matches</a>
+      <a href="#/glossary" data-nav="glossary">Glossary</a>
+      <a href="#/evaluation" data-nav="evaluation">Evaluation</a>
+    </nav>
+    <button class="sys" id="sysBtn" type="button" aria-haspopup="dialog">
+      <span class="sys-dot" id="sysDot" aria-hidden="true"></span>
+      <span id="sysLabel">Checking models…</span>
+    </button>
+  </header>
+  <main id="view" tabindex="-1"></main>
+  <dialog id="sysDialog" class="dialog" aria-labelledby="sysTitle"></dialog>
+  <div id="toasts" class="toasts" role="status" aria-live="polite"></div>
+  <script type="module" src="/static/js/app.js"></script>
+</body>
+</html>

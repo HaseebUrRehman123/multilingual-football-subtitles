@@ -1,0 +1,33 @@
+{
+  "lang": "es",
+  "split": "test",
+  "title": "Real Madrid v FC Bayern München (held-out test match)",
+  "teams": ["rma", "bay"],
+  "referee": "Szymon Marciniak",
+  "kickoff": 0,
+  "note": "Held-out: written after the glossary was frozen and never used for tuning. 'asr' = simulated recognition errors.",
+  "utterances": [
+    {"t": 3, "dur": 5, "src": "Noche de Champions en el Bernabéu, el Bayern mueve el balón.", "asr": "Noche de Champions en el Bernabeu, el Bayern mueve el balón.", "en": "Champions League night at the Bernabéu, Bayern move the ball around.", "names": ["Bayern"]},
+    {"t": 14, "dur": 6, "src": "Kimmich cambia de orientación hacia Olise, que encara a Mendy.", "asr": "Kimich cambia de orientación hacia Olís, que encara a Mendi.", "en": "Kimmich switches play to Olise, who takes on Mendy.", "names": ["Kimmich", "Olise", "Mendy"]},
+    {"t": 26, "dur": 6, "src": "¡Qué paradón de Courtois! Le saca la mano a Harry Kane.", "asr": "Qué paradón de Courtoa, le saca la mano a Harry Kein.", "en": "What a save from Courtois! He gets a hand to Harry Kane's effort.", "names": ["Courtois", "Harry Kane"]},
+    {"t": 40, "dur": 6, "src": "Amarilla para Upamecano por derribar a Vinícius en la contra.", "asr": "Amarilla para Upamekano por derribar a Vinicius en la contra.", "en": "Yellow card for Upamecano for bringing down Vinícius on the counter.", "names": ["Upamecano", "Vinícius"]},
+    {"t": 54, "dur": 6, "src": "¡Gooool! Bellingham remata de cabeza al primer palo, uno a cero.", "asr": "Goool, Belingan remata de cabeza al primer palo, uno a cero.", "en": "Goooal! Bellingham heads it in at the near post, one-nil.", "names": ["Bellingham"]},
+    {"t": 70, "dur": 6, "src": "El centro lo puso Arda Güler desde la derecha, qué precisión.", "asr": "El centro lo puso Arda Guler desde la derecha, qué precisión.", "en": "The cross came from Arda Güler on the right, what precision.", "names": ["Arda Güler"]},
+    {"t": 86, "dur": 6, "src": "Musiala se inventa un caño y dispara, pero se va desviado.", "asr": "Musiala se inventa un caño y dispara, pero se va desviado.", "en": "Musiala pulls off a nutmeg and shoots, but it goes wide.", "names": ["Musiala"]},
+    {"t": 100, "dur": 6, "src": "Cambio en el Bayern: entra Gnabry y se retira Olise.", "asr": "Cambio en el Bayern, entra Nabri y se retira Olise.", "en": "Substitution for Bayern: Gnabry comes on and Olise goes off.", "names": ["Bayern", "Gnabry", "Olise"]},
+    {"t": 116, "dur": 6, "src": "¡Empata el Bayern! Kane aprovecha el rechace y la mete, uno a uno.", "asr": "Empata el Bayern, Kein aprovecha el rechace y la mete, uno a uno.", "en": "Bayern equalise! Kane pounces on the rebound and puts it away, one-all.", "names": ["Bayern", "Kane"]},
+    {"t": 132, "dur": 6, "src": "El VAR revisa una posible mano de Rüdiger dentro del área.", "asr": "El VAR revisa una posible mano de Rudiger dentro del área.", "en": "VAR is checking a possible handball by Rüdiger inside the box.", "names": ["Rüdiger"]},
+    {"t": 146, "dur": 6, "src": "No hay penalti, el árbitro mantiene su decisión y se sigue jugando.", "asr": "No hay penalti, el árbitro mantiene su decisión y se sigue jugando.", "en": "No penalty, the referee sticks with his decision and play goes on.", "names": []},
+    {"t": 160, "dur": 6, "src": "¡Golazo de Valverde desde fuera del área! Dos a uno para el Madrid.", "asr": "Golazo de Balverde desde fuera del área, dos a uno para el Madrid.", "en": "A stunning goal from Valverde from outside the box! Two-one to Madrid.", "names": ["Valverde"]},
+    {"t": 176, "dur": 5, "src": "Final del partido, el Real Madrid se lleva la ida.", "asr": "Final del partido, el Real Madrid se lleva la ida.", "en": "Full-time, Real Madrid win the first leg.", "names": ["Real Madrid"]}
+  ],
+  "qa": [
+    {"q": "Who scored first?", "as_of": 190, "expect": "answered", "must_any": ["Bellingham"]},
+    {"q": "Who equalised for Bayern?", "as_of": 190, "expect": "answered", "must_any": ["Kane"]},
+    {"q": "Was there a penalty?", "as_of": 190, "expect": "answered", "must_any": ["No", "no penalty", "not"]},
+    {"q": "Who got a yellow card?", "as_of": 190, "expect": "answered", "must_any": ["Upamecano"]},
+    {"q": "Who scored the winner?", "as_of": 190, "expect": "answered", "must_any": ["Valverde"]},
+    {"q": "Has anyone scored?", "as_of": 45, "expect": "not_mentioned"},
+    {"q": "Did Mbappé score?", "as_of": 190, "expect": "not_mentioned"}
+  ]
+}

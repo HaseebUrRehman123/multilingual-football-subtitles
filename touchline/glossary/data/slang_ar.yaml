@@ -1,0 +1,58 @@
+# Arabic football commentary glossary: Modern Standard Arabic + Egyptian / Gulf / Maghrebi
+# commentator dialect. Terms are matched after Arabic normalisation (alef/ya/ta-marbuta, no diacritics).
+- {terms: [هدف, هدددف, هدففف, الهدف, هدفففف], en: goal, cat: goal}
+- {terms: [جول, جووول, جوووول, قون, قوون, گول, غول], en: goal, note: dialect, cat: goal}
+- {terms: [هدف عالمي, هدف خرافي, هدف رائع, هدف ولا اروع], en: stunning goal, cat: goal}
+- {terms: [هدف عكسي, في مرماه, هدف في مرماه], en: own goal, cat: goal}
+- {terms: [التعادل, هدف التعادل, يعادل], en: equaliser, cat: goal}
+- {terms: [هاتريك, هاتريك, ثلاثيه], en: hat-trick, cat: goal}
+- {terms: [في الشباك, الشباك, داخل الشباك], en: into the net, cat: goal}
+- {terms: [المقص, في المقص, التسعين, في التسعين, الزاويه, الزاويه البعيده], en: top corner, note: "مقص/تسعين are Egyptian slang", cat: general}
+- {terms: [القائم, العمود, القايم], en: post, cat: chance}
+- {terms: [العارضه, الخشبه, العارضه الافقيه], en: crossbar, cat: chance}
+- {terms: [ركنيه, ضربه ركنيه, ركله ركنيه, كورنر, الكورنر], en: corner, cat: corner}
+- {terms: [ضربه جزاء, ركله جزاء, بلنتي, بلانتي, البلنتي, ضربه الجزاء, ركله الجزاء, بنالتي], en: penalty, cat: penalty}
+- {terms: [نقطه الجزاء], en: penalty spot, cat: penalty}
+- {terms: [بطاقه صفراء, البطاقه الصفراء, انذار, كارت اصفر, الكارت الاصفر], en: yellow card, cat: yellow}
+- {terms: [بطاقه حمراء, البطاقه الحمراء, طرد, كارت احمر, الكارت الاحمر, يطرد], en: red card, cat: red}
+- {terms: [الانذار الثاني, البطاقه الصفراء الثانيه], en: second yellow card, cat: red}
+- {terms: [تسلل, التسلل, اوفسايد, حاله تسلل], en: offside, cat: offside}
+- {terms: [الفار, فار, تقنيه الفيديو, حكم الفيديو], en: VAR, cat: var}
+- {terms: [تبديل, التبديل, تغيير, تبديل اول, تبديل ثاني], en: substitution, cat: sub}
+- {terms: [يدخل بدلا من, بدلا من], en: comes on for, cat: sub}
+- {terms: [حارس المرمي, الحارس, حارس مرمي, الجول كيبر, جولر], en: goalkeeper, cat: general}
+- {terms: [تصدي, تصدي رائع, انقاذ, ينقذ, يتصدي, صد, تصدي خرافي], en: great save, cat: save}
+- {terms: [مقصيه, دبل كيك, ضربه مقصيه], en: bicycle kick, cat: chance}
+- {terms: [لوب, كره ساقطه, ساقطه], en: chip, cat: chance}
+- {terms: [كوبري, قنطره], en: nutmeg, note: Egyptian slang, cat: general}
+- {terms: [بالكعب, كعب, لمسه بالكعب], en: backheel, cat: general}
+- {terms: [راسيه, ضربه راس, براسه], en: header, cat: chance}
+- {terms: [طائره, كره طائره, على الطائر], en: volley, cat: chance}
+- {terms: [صاروخ, قذيفه, صاروخيه, بومبه], en: thunderous strike, cat: chance}
+- {terms: [هجمه مرتده, مرتده, المرتده], en: counter-attack, cat: general}
+- {terms: [انفراد, انفراد تام, وجها لوجه], en: one-on-one, cat: chance}
+- {terms: [ضربه حره, ركله حره, فري كيك], en: free kick, cat: freekick}
+- {terms: [عرضيه, كره عرضيه], en: cross, cat: general}
+- {terms: [منطقه الجزاء, الصندوق, منطقه الست ياردات], en: penalty area, cat: general}
+- {terms: [الوقت بدل الضائع, الوقت المحتسب بدل الضائع, بدل الضائع], en: stoppage time, cat: general}
+- {terms: [نهايه الشوط الاول, بين الشوطين, الاستراحه], en: half-time, cat: halftime}
+- {terms: [صافره النهايه, نهايه المباراه, يطلق صافره النهايه], en: final whistle, cat: fulltime}
+- {terms: [ضربه البدايه, صافره البدايه], en: kick-off, cat: kickoff}
+- {terms: [الشوط الاول], en: first half, cat: general}
+- {terms: [الشوط الثاني], en: second half, cat: general}
+- {terms: [الحكم, حكم الساحه, حكم المباراه], en: referee, cat: general}
+- {terms: [الساحره المستديره, المستديره], en: the ball, cat: general}
+- {terms: [ريمونتادا], en: comeback, cat: general}
+- {terms: [اصابه, مصاب], en: injured, cat: injury}
+- {terms: [رميه تماس], en: throw-in, cat: general}
+- {terms: [ضربه مرمي], en: goal kick, cat: general}
+- {terms: [تدخل, عرقله, خطا, فاول], en: foul, cat: foul}
+- {terms: [دكه البدلاء, الدكه], en: bench, cat: general}
+- {terms: [المدير الفني, المدرب], en: coach, cat: general}
+- {terms: [الهداف, راس الحربه, المهاجم], en: striker, cat: general}
+- {terms: [يا سلام, ياسلام], en: wow, cat: general}
+- {terms: [فرصه ضائعه, فرصه محققه], en: big chance, cat: chance}
+- {terms: [تسديده], en: shot, cat: chance}
+- {terms: [يسجل, سجل, يحرز, احرز, يضع الكره في الشباك], en: scores, cat: goal}
+- {terms: [يتقدم, تقدم], en: takes the lead, cat: general}
+- {terms: [متاخر, متاخرا], en: trailing, cat: general}

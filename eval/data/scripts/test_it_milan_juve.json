@@ -1,0 +1,30 @@
+{
+  "lang": "it",
+  "split": "test",
+  "title": "AC Milan v Juventus (held-out test match)",
+  "teams": ["acm", "juv"],
+  "referee": "Marco Guida",
+  "kickoff": 0,
+  "note": "Held-out: written after the glossary was frozen and never used for tuning. 'asr' = simulated recognition errors.",
+  "utterances": [
+    {"t": 2, "dur": 5, "src": "Si parte a San Siro, primo pallone per i rossoneri.", "asr": "Si parte a San Siro, primo pallone per i rossoneri.", "en": "We're under way at San Siro, first touch for the Rossoneri.", "names": []},
+    {"t": 13, "dur": 6, "src": "Modrić illumina per Leão, che punta Kalulu sulla fascia.", "asr": "Modric illumina per Leao, che punta Calulu sulla fascia.", "en": "Modrić finds Leão, who runs at Kalulu down the wing.", "names": ["Modrić", "Leão", "Kalulu"]},
+    {"t": 25, "dur": 6, "src": "Cross di Leão, colpo di testa di Giménez, para Di Gregorio!", "asr": "Cross di Leao, colpo di testa di Gimenez, para Di Gregorio.", "en": "Cross from Leão, header from Giménez, saved by Di Gregorio!", "names": ["Leão", "Giménez", "Di Gregorio"]},
+    {"t": 38, "dur": 6, "src": "Giallo per Tomori, intervento in ritardo su Yıldız.", "asr": "Giallo per Tomori, intervento in ritardo su Yildiz.", "en": "Yellow card for Tomori, a late challenge on Yıldız.", "names": ["Tomori", "Yıldız"]},
+    {"t": 52, "dur": 6, "src": "Gol della Juventus! Vlahović di sinistro sotto la traversa, zero a uno.", "asr": "Gol della Juventus, Vlaovic di sinistro sotto la traversa, zero a uno.", "en": "Juventus goal! Vlahović with his left foot under the crossbar, nil-one.", "names": ["Juventus", "Vlahović"]},
+    {"t": 68, "dur": 6, "src": "Pulisic si accentra e calcia, palla di poco a lato.", "asr": "Pulisic si accentra e calcia, palla di poco a lato.", "en": "Pulisic cuts inside and shoots, just wide.", "names": ["Pulisic"]},
+    {"t": 82, "dur": 6, "src": "Pareggio del Milan! Rabiot inserisce e batte Di Gregorio, uno a uno.", "asr": "Pareggio del Milan, Rabio inserisce e batte Di Gregorio, uno a uno.", "en": "Milan equalise! Rabiot arrives late and beats Di Gregorio, one-all.", "names": ["Rabiot", "Di Gregorio"]},
+    {"t": 98, "dur": 6, "src": "Sostituzione per la Juve: entra Openda al posto di Vlahović.", "asr": "Sostituzione per la Juve, entra Openda al posto di Vlaovic.", "en": "Substitution for Juve: Openda comes on in place of Vlahović.", "names": ["Openda", "Vlahović"]},
+    {"t": 114, "dur": 6, "src": "Rigore per il Milan! Gatti trattiene Leão in area.", "asr": "Rigore per il Milan, Gatti trattiene Leao in area.", "en": "Penalty to Milan! Gatti holds back Leão in the box.", "names": ["Gatti", "Leão"]},
+    {"t": 128, "dur": 6, "src": "Pulisic dal dischetto... gol! Milan in vantaggio due a uno.", "asr": "Pulisic dal dischetto, gol, Milan in vantaggio due a uno.", "en": "Pulisic from the spot... goal! Milan lead two-one.", "names": ["Pulisic"]},
+    {"t": 144, "dur": 5, "src": "Triplice fischio, il Milan vince la sfida contro la Juventus.", "asr": "Triplice fischio, il Milan vince la sfida contro la Juventus.", "en": "Final whistle, Milan win the clash against Juventus.", "names": ["Juventus"]}
+  ],
+  "qa": [
+    {"q": "Who scored first?", "as_of": 155, "expect": "answered", "must_any": ["Vlahović", "Vlahovic"]},
+    {"q": "Who equalised for Milan?", "as_of": 155, "expect": "answered", "must_any": ["Rabiot"]},
+    {"q": "Who took the penalty?", "as_of": 155, "expect": "answered", "must_any": ["Pulisic"]},
+    {"q": "Who got a yellow card?", "as_of": 155, "expect": "answered", "must_any": ["Tomori"]},
+    {"q": "Was there a penalty?", "as_of": 100, "expect": "not_mentioned"},
+    {"q": "Did Leão score?", "as_of": 155, "expect": "not_mentioned"}
+  ]
+}

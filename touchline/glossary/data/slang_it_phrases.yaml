@@ -1,0 +1,36 @@
+# Italian: positions, match phrases, set pieces, VAR, club nicknames.
+- {terms: [va in vantaggio], en: takes the lead, cat: general}
+- {terms: [apre le marcature, sblocca il risultato, sblocca la partita], en: opens the scoring, cat: goal}
+- {terms: [tiro in porta, conclusione in porta], en: shot on target, cat: chance}
+- {terms: [tiro a lato, di poco a lato], en: shot wide, cat: chance}
+- {terms: [sopra la traversa], en: over the bar, cat: chance}
+- {terms: [primo palo], en: near post, cat: chance}
+- {terms: [secondo palo], en: far post, cat: chance}
+- {terms: [palla inattiva, calcio da fermo], en: set piece, cat: general}
+- {terms: [indica il dischetto], en: points to the spot, cat: penalty}
+- {terms: [fallo di mano, tocco di mano], en: handball, cat: foul}
+- {terms: [gol annullato, rete annullata], en: disallowed goal, cat: var}
+- {terms: [tempi supplementari, supplementari], en: extra time, cat: general}
+- {terms: [calci di rigore, lotteria dei rigori], en: penalty shoot-out, cat: penalty}
+- {terms: [terzino destro], en: right-back, cat: general}
+- {terms: [terzino sinistro], en: left-back, cat: general}
+- {terms: [difensore centrale], en: centre-back, cat: general}
+- {terms: [mediano], en: holding midfielder, cat: general}
+- {terms: [esterno offensivo], en: winger, cat: general}
+- {terms: [prima punta], en: centre-forward, cat: general}
+- {terms: [ribattuta], en: rebound, cat: chance}
+- {terms: [spazza, spazzata], en: clears, cat: general}
+- {terms: [i tifosi, la curva], en: the fans, cat: general}
+- {terms: [la vecchia signora], en: Juventus, cat: general}
+- {terms: [rossoneri, il diavolo], en: AC Milan, cat: general}
+- {terms: [giallorossi], en: Roma, cat: general}
+- {terms: [biscione], en: Inter, cat: general}
+- {terms: [conclusione], en: shot, cat: chance}
+- {terms: [anticipato], en: beaten to the ball, cat: general}
+- {terms: [stende, atterra], en: brings down, cat: foul}
+- {terms: [dal limite], en: from the edge of the box, cat: chance}
+- {terms: [palo pieno], en: hits the post, cat: chance}
+- {terms: [uno a uno], en: one-all, cat: general}
+- {terms: [due a uno], en: two-one, cat: general}
+- {terms: [uno a zero], en: one-nil, cat: general}
+- {terms: [l'intervento], en: the challenge, cat: foul}

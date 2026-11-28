@@ -1,0 +1,30 @@
+{
+  "lang": "de",
+  "split": "test",
+  "title": "Borussia Dortmund v Manchester City (held-out test match)",
+  "teams": ["bvb", "mci"],
+  "referee": "Slavko Vinčić",
+  "kickoff": 0,
+  "note": "Held-out: written after the glossary was frozen and never used for tuning. 'asr' = simulated recognition errors.",
+  "utterances": [
+    {"t": 2, "dur": 5, "src": "Die gelbe Wand bebt, City hat den ersten Ballbesitz.", "asr": "Die gelbe Wand bebt, City hat den ersten Ballbesitz.", "en": "The Yellow Wall is shaking, City have the first possession.", "names": []},
+    {"t": 13, "dur": 6, "src": "Rodri verteilt die Bälle, Foden mit dem Steckpass auf Haaland.", "asr": "Rodri verteilt die Bälle, Foden mit dem Steckpass auf Holland.", "en": "Rodri dictates play, Foden with the through ball to Haaland.", "names": ["Rodri", "Foden", "Haaland"]},
+    {"t": 25, "dur": 6, "src": "Haaland zieht ab, aber Kobel pariert mit dem Fuß!", "asr": "Holland zieht ab, aber Kobel pariert mit dem Fuß.", "en": "Haaland shoots, but Kobel saves with his foot!", "names": ["Haaland", "Kobel"]},
+    {"t": 38, "dur": 6, "src": "Gelbe Karte für Gvardiol, er hält Adeyemi am Trikot fest.", "asr": "Gelbe Karte für Gwardiol, er hält Adejemi am Trikot fest.", "en": "Yellow card for Gvardiol, he holds Adeyemi by the shirt.", "names": ["Gvardiol", "Adeyemi"]},
+    {"t": 52, "dur": 6, "src": "Tor! Guirassy köpft nach der Ecke von Brandt ein, eins zu null.", "asr": "Tor, Girassi köpft nach der Ecke von Brandt ein, eins zu null.", "en": "Goal! Guirassy heads in from Brandt's corner, one-nil.", "names": ["Guirassy", "Brandt"]},
+    {"t": 68, "dur": 6, "src": "Doku tanzt Ryerson aus und flankt, Schlotterbeck klärt zur Ecke.", "asr": "Doku tanzt Rierson aus und flankt, Schlotterbek klärt zur Ecke.", "en": "Doku dances past Ryerson and crosses, Schlotterbeck clears for a corner.", "names": ["Doku", "Ryerson", "Schlotterbeck"]},
+    {"t": 84, "dur": 6, "src": "Ausgleich für City! Haaland trifft aus kurzer Distanz, eins zu eins.", "asr": "Ausgleich für City, Holland trifft aus kurzer Distanz, eins zu eins.", "en": "City equalise! Haaland scores from close range, one-all.", "names": ["Haaland"]},
+    {"t": 100, "dur": 6, "src": "Wechsel bei Dortmund: Beier kommt für Guirassy.", "asr": "Wechsel bei Dortmund, Bayer kommt für Girassi.", "en": "Substitution for Dortmund: Beier comes on for Guirassy.", "names": ["Dortmund", "Beier", "Guirassy"]},
+    {"t": 116, "dur": 6, "src": "Gelb-Rot für Rúben Dias nach dem zweiten Foul, City nur noch zu zehnt.", "asr": "Gelb-Rot für Ruben Dias nach dem zweiten Foul, City nur noch zu zehnt.", "en": "Second yellow for Rúben Dias after his second foul, City down to ten.", "names": ["Rúben Dias"]},
+    {"t": 132, "dur": 6, "src": "Tor für den BVB! Sabitzer mit einem Hammer in den Winkel, zwei zu eins.", "asr": "Tor für den BVB, Sabitzer mit einem Hammer in den Winkel, zwei zu eins.", "en": "Goal for BVB! Sabitzer with a thunderbolt into the top corner, two-one.", "names": ["Sabitzer"]},
+    {"t": 148, "dur": 5, "src": "Schlusspfiff, Dortmund schlägt City mit zwei zu eins.", "asr": "Schlusspfiff, Dortmund schlägt City mit zwei zu eins.", "en": "Final whistle, Dortmund beat City two-one.", "names": ["Dortmund"]}
+  ],
+  "qa": [
+    {"q": "Who scored first?", "as_of": 160, "expect": "answered", "must_any": ["Guirassy"]},
+    {"q": "Who equalised for City?", "as_of": 160, "expect": "answered", "must_any": ["Haaland"]},
+    {"q": "Who was sent off?", "as_of": 160, "expect": "answered", "must_any": ["Dias"]},
+    {"q": "Who scored the winning goal?", "as_of": 160, "expect": "answered", "must_any": ["Sabitzer"]},
+    {"q": "Has anyone been sent off?", "as_of": 100, "expect": "not_mentioned"},
+    {"q": "Did Foden score?", "as_of": 160, "expect": "not_mentioned"}
+  ]
+}

@@ -1,0 +1,26 @@
+# environment and secrets
+.venv/
+.env
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# downloaded models and local runtime data (re-created by scripts/setup_models.py and the app)
+/models/
+/data/
+
+# rendered evaluation audio (re-created by eval/make_tts.py)
+eval/data/audio/
+
+# raw run logs and intermediate result snapshots
+eval/results/last_run*.txt
+eval/results/summary_before_*.json
+eval/results/summary_audio_offline.json
+
+# editor / OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store

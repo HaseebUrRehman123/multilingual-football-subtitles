@@ -1,0 +1,5413 @@
+{
+ "splits": {
+  "dev": {
+   "languages": {
+    "ar": {
+     "lang": "ar",
+     "utterances": 14,
+     "sim_asr_wer": 0.034782608695652174,
+     "chrf_gold_plain": 34.18189228256165,
+     "chrf_gold_gloss": 63.40052333274855,
+     "chrf_asr_plain": 28.958324983252947,
+     "chrf_system": 56.64018251535702,
+     "bleu_gold_plain": 9.537658036389477,
+     "bleu_gold_gloss": 39.995276875648386,
+     "bleu_asr_plain": 7.4398441938081055,
+     "bleu_system": 25.56543739435151,
+     "names_total": 26,
+     "names_raw": 0.9615384615384616,
+     "names_fixed": 1.0,
+     "names_en_plain": 0.07692307692307693,
+     "names_en": 1.0,
+     "true_fixes": 15,
+     "false_fixes": 0,
+     "mt_fallbacks": 0,
+     "strategies": {
+      "none": {
+       "chrf": 35.105372168145635,
+       "names_en": 0.3076923076923077
+      },
+      "latin": {
+       "chrf": 55.87695647812072,
+       "names_en": 1.0
+      },
+      "placeholder": {
+       "chrf": 56.64018251535702,
+       "names_en": 1.0
+      }
+     },
+     "t_correct_ms": 2.0879507064819336,
+     "t_mt_ms": 222.28527069091797,
+     "examples": [
+      {
+       "asr": "عاشور ماسك الكوره وبيدي لزيزوو على اليمين",
+       "corrected": "عاشور ماسك الكوره وبيدي لزيزو على اليمين",
+       "plain_mt": "Ashur the ball catcher and Beddy Lizuo on the right.",
+       "system": "Ashour has the ball passes it for Zizo on the right",
+       "ref": "Ashour has the ball and gives it to Zizo on the right."
+      },
+      {
+       "asr": "تسديده قويه من زيزو وتصدي رائع من محمد عوض",
+       "corrected": "تسديده قويه من زيزو وتصدي رائع من محمد عواد",
+       "plain_mt": "A strong shot of Zizu and a great response from Muhammad Awad.",
+       "system": "Shot is strong from Zizo great save of Mohamed Awad",
+       "ref": "A powerful shot from Zizo, and a brilliant save from Mohamed Awad!"
+      },
+      {
+       "asr": "بطاقه صفراء لنبيل عماد بعد التدخل على مروان عطيه",
+       "corrected": "بطاقه صفراء لنبيل عماد بعد التدخل على مروان عطية",
+       "plain_mt": "Yellow card for Imad's noble, after interfering with Marwan Attiya.",
+       "system": "Yellow card for Nabil Emad after foul on Marwan Attia",
+       "ref": "A yellow card for Nabil Emad after the challenge on Marwan Attia."
+      },
+      {
+       "asr": "جول تريزيجيه حطها في المقص واحد صفر للاهلي",
+       "corrected": "جول تريزيجيه حطها في المقص واحد صفر للأهلي",
+       "plain_mt": "Jules Trixie dropped it in the scissors, one zero for my family.",
+       "system": "Goal Trezeguet puts it top corner one-nil for Al Ahly",
+       "ref": "Goal! Trezeguet puts it in the top corner, one-nil to Al Ahly!"
+      }
+     ],
+     "false_fix_examples": [],
+     "chrf_system_msa": 52.641146154985364,
+     "chrf_system_egy": 63.35042031290594,
+     "pipeline_chrf_system": 54.32711342429029,
+     "pipeline_bleu_system": 24.350621646442093,
+     "pipeline_cues": 23,
+     "pipeline_max_two_lines": true,
+     "pipeline_speed": 4.0,
+     "pipeline_correct_ms": 1.0,
+     "pipeline_mt_ms": 150.0,
+     "pipeline_mt_p95_ms": 436.0,
+     "audio_seconds": 199.111,
+     "wer_plain": 0.30434782608695654,
+     "cer_plain": 0.076103500761035,
+     "rtf_plain": 0.2512960142604844,
+     "hyps_plain": [
+      "انطلقت المبارات في استعد القاهرة ضربة البداية للسمالة",
+      "عشور ماسك الكورة وبيدايل زيزه على اليم",
+      "تسديدة قوية من زيزو وتصدرائع من محمد عوان",
+      "بطاقة صفراء لنبيل عماد بعد التدخل على مروان عطية",
+      "بول تريز يجي حطها في المقص واحد صفر للأهلي",
+      "التمريرة الحاسمة جاءت من علي معلول بعرضية مدقنا",
+      "بلانتي للزمالك ياسر براهيم وقع منسي جوه منطقة الجزاء",
+      "الجزير يسدد ضربة الجزائي ويسجل التعادل للسمالك",
+      "نهاية سوق الأول بالتعادل هدف لمفله",
+      "تبدير في صفوف الأهلي يدخل أفشة بدلا من مرغان عطية",
+      "كارت أحمر الوينش أطرت بعد العرقنت على إمامي عشوه",
+      "هدف أفشة بصروخ من بوره الصندوق اتنين واحد للأهلي",
+      "الشنوي يتصد لتسليدة الجزيري ويحافظ على تقدم الأهلي",
+      "صافرة النهاية الأهل يفوز بالقمة بهدفين مقابل هدف"
+     ],
+     "wer_plain_msa": 0.2465753424657534,
+     "wer_plain_egy": 0.40476190476190477,
+     "wer_bias": 0.22608695652173913,
+     "cer_bias": 0.060882800608828,
+     "rtf_bias": 0.2822592404645816,
+     "hyps_bias": [
+      "انطلقت المبارات في استعد القاهرة ضربة البداية للزمالة",
+      "عاشور ماسك الكورة وبيدا يلزيزو على الياني",
+      "تسديدة قوية من زيزو وتصدرائع من محمد عوان",
+      "بطاقة صفراء لنبي العماد بعد التدخل على مروان عطية",
+      "بول تريزيجيه حطها في المقص واحد صفر للأهلي",
+      "التمريرة الحاسمة جاءت من علي معلول بعرضية مدقمة",
+      "بلانتي للزمالك ياسر إبراهيم وقع منسي جوه منطقة الجزاء",
+      "الجزير يسدد ضربة الجزائي ويسجل التعادل للزمالك",
+      "نهاية سوق الأول بالتعادل هدف لمفله",
+      "تبدير في صفوف الأهلي يدخل أفشة بدلا من مروان عطية",
+      "كارت أحمر, الونش أطرت بعد العرقنت على إمام عاشور",
+      "هدف, أفشة بصروخ من بوره الصندوق اتنين واحد للأهلي",
+      "الشناوي يتصد لتزليدة الجزيري ويحافظ على تقدم الأهلي",
+      "صافرة النهاية الأهلي يفوز بالقمة بهدفين مقابل هدف"
+     ],
+     "wer_bias_msa": 0.2191780821917808,
+     "wer_bias_egy": 0.23809523809523808,
+     "audio_names_raw": 0.5,
+     "audio_names_bias": 0.8461538461538461,
+     "audio_names_fixed": 0.9230769230769231,
+     "audio_names_en": 0.8846153846153846,
+     "audio_chrf_offline": 47.01515707854583,
+     "audio_bleu_offline": 17.912616865918018,
+     "chrf_whisper": 20.20341311696998,
+     "bleu_whisper": 2.5154947376878427,
+     "whisper_examples": [
+      {
+       "ref": "The match is under way at Cairo Stadium, Zamalek kick off.",
+       "whisper": "The competition in the Cairo stadium was launched in the beginning of the year",
+       "touchline": "The game started at Cairo kick-off for the fellowship."
+      },
+      {
+       "ref": "Ashour has the ball and gives it to Zizo on the right.",
+       "whisper": "The ball is held by hand to reach the right",
+       "touchline": "Ashour has the ball and Beda Yitzzo on the yanny."
+      },
+      {
+       "ref": "A powerful shot from Zizo, and a brilliant save from Mohamed Awad!",
+       "whisper": "A strong and strong",
+       "touchline": "Shot is strong from Zizo and Mohamed Hany exports."
+      }
+     ],
+     "asr_examples": [
+      {
+       "ref": "انطلقت المباراة في استاد القاهرة، ضربة البداية للزمالك.",
+       "asr": "انطلقت المبارات في استعد القاهرة ضربة البداية للزمالة"
+      },
+      {
+       "ref": "عاشور ماسك الكورة وبيدي لزيزو على اليمين.",
+       "asr": "عاشور ماسك الكورة وبيدا يلزيزو على الياني"
+      },
+      {
+       "ref": "تسديدة قوية من زيزو، وتصدي رائع من محمد عواد!",
+       "asr": "تسديدة قوية من زيزو وتصدرائع من محمد عوان"
+      },
+      {
+       "ref": "بطاقة صفراء لنبيل عماد بعد التدخل على مروان عطية.",
+       "asr": "بطاقة صفراء لنبي العماد بعد التدخل على مروان عطية"
+      }
+     ]
+    },
+    "de": {
+     "lang": "de",
+     "utterances": 14,
+     "sim_asr_wer": 0.07407407407407407,
+     "chrf_gold_plain": 51.246189056269664,
+     "chrf_gold_gloss": 68.5493449986631,
+     "chrf_asr_plain": 46.46507832774332,
+     "chrf_system": 63.04711369718845,
+     "bleu_gold_plain": 30.28506948279879,
+     "bleu_gold_gloss": 42.417195302361996,
+     "bleu_asr_plain": 21.557249013193502,
+     "bleu_system": 33.410842240923486,
+     "names_total": 25,
+     "names_raw": 0.6,
+     "names_fixed": 0.92,
+     "names_en_plain": 0.48,
+     "names_en": 0.92,
+     "true_fixes": 8,
+     "false_fixes": 0,
+     "mt_fallbacks": 0,
+     "strategies": {
+      "none": {
+       "chrf": 50.02961100341432,
+       "names_en": 0.84
+      },
+      "latin": {
+       "chrf": 64.36285583857473,
+       "names_en": 0.84
+      },
+      "placeholder": {
+       "chrf": 63.04711369718845,
+       "names_en": 0.92
+      }
+     },
+     "t_correct_ms": 2.1120309829711914,
+     "t_mt_ms": 258.83615016937256,
+     "examples": [
+      {
+       "asr": "Kimich mit dem langen Ball auf Olis, der lässt Rierson stehen.",
+       "corrected": "Kimmich mit dem langen Ball auf Olise, der lässt Ryerson stehen.",
+       "plain_mt": "Kimich with the long ball on Olis, he leaves Rierson standing.",
+       "system": "Kimmich with the long ball on Olise, which leaves Ryerson standing.",
+       "ref": "Kimmich with the long ball to Olise, who leaves Ryerson standing."
+      },
+      {
+       "asr": "Gelbe Karte für Schlotterbek nach dem Foul an Musiala.",
+       "corrected": "Gelbe Karte für Schlotterbeck nach dem Foul an Musiala.",
+       "plain_mt": "Yellow card for Schlotterbek after the foul at Musiala.",
+       "system": "Yellow card for Schlotterbeck after the foul at Musiala.",
+       "ref": "Yellow card for Schlotterbeck after the foul on Musiala."
+      },
+      {
+       "asr": "Tor für Dortmund, Girassi schiebt nach dem Konter ein, null zu eins.",
+       "corrected": "Tor für Dortmund, Guirassy schiebt nach dem Konter ein, null zu eins.",
+       "plain_mt": "Gate for Dortmund, Girassi pushes in after the counter, zero to one.",
+       "system": "Goal for Dortmund, Guirassy pushes in after the counter-attack, zero to one.",
+       "ref": "Goal for Dortmund! Guirassy slots it in after the counter-attack, nil-one."
+      },
+      {
+       "asr": "Elfmeter für Bayern, Anton bringt Luis Diaz im Strafraum zu Fall.",
+       "corrected": "Elfmeter für Bayern, Anton bringt Luis Díaz im Strafraum zu Fall.",
+       "plain_mt": "Penalty for Bavaria, Anton brings Luis Diaz down in the penalty room.",
+       "system": "Penalty for Bayern, Anton will bring Luis Díaz down in penalty area.",
+       "ref": "Penalty to Bayern! Anton brings down Luis Díaz in the box."
+      }
+     ],
+     "false_fix_examples": [],
+     "pipeline_chrf_system": 60.3470002339527,
+     "pipeline_bleu_system": 30.868740734325304,
+     "pipeline_cues": 31,
+     "pipeline_max_two_lines": true,
+     "pipeline_speed": 4.0,
+     "pipeline_correct_ms": 1.0,
+     "pipeline_mt_ms": 89.0,
+     "pipeline_mt_p95_ms": 303.0,
+     "audio_seconds": 198.487,
+     "wer_plain": 0.24444444444444444,
+     "cer_plain": 0.09436435124508519,
+     "rtf_plain": 0.2536544208247649,
+     "hyps_plain": [
+      "Anpfiff in der Allianz Arena, der Klassiker läuft.",
+      "Kimmich mit dem langen Ball auf Olyse, der lässt Reiheysen stehen.",
+      "Flanke von Ulise, Kopfbalking, aber Kuppel mit einer Glanzparade.",
+      "Gelbe Karte für Schlotterbeck nach dem Faul an Museala.",
+      "Tor für Dortmund. Die Rassi schickt nach dem Konter ein. 0 zu 1.",
+      "Die Vorlage kam von Adejemi, der war auf links durch.",
+      "11 Meter für Bayern. Anton Dring -Luis -Dias im Strafraum zu fallen.",
+      "Keen verwandelt Eiskalt 1 zu 1.",
+      "Halbzeit in München. Es steht 1 zu 1.",
+      "Wechsel beim BVB, bei Erkund für Adi Yemi.",
+      "Rote Karte. Emre kennen sie droht nach der Notprenzigen Key.",
+      "Musiala mit den Lupfer über Kugel, Tor. 2 -1 für die Bayern.",
+      "Neuer Heldstab gegen Girassis. Das wäre der Ausgleich gewesen.",
+      "Abpfiff! Bayern gewinnt den Klassiker mit 2 -1."
+     ],
+     "wer_bias": 0.11851851851851852,
+     "cer_bias": 0.05242463958060288,
+     "rtf_bias": 0.2973164100314294,
+     "hyps_bias": [
+      "Anpfiff in der Allianz Arena, der Klassiker läuft.",
+      "Kimmich mit dem langen Ball auf Olise, der lässt Ryerson stehen.",
+      "Flanke von Olise, Kopfball King, aber Kuppel mit einer Glanzparade",
+      "Gelbe Karte für Schlotterbeck nach dem Faul an Musiala.",
+      "Tor für Dortmund, Guirassy schickt nach dem Konter ein, 0 zu 1.",
+      "Die Vorlage kam von Adeyemi, der war auf links durch.",
+      "Elfmeter für Bayern. Anton Dring -Luis -Díaz im Strafraum zu Fall.",
+      "Keen verwandelt Eiskalt 1 zu 1.",
+      "Halbzeit in München, es steht 1 zu 1.",
+      "Wechsel beim BVB, Bayern kommt für Adeyemi.",
+      "Rote Karte Emre Kensied rot nach der Moprensiedigen Kien",
+      "Musiala mit den Lupfer über Kugel, Tor, 2 -1 für die Bayern.",
+      "Neuer Heldstab gegen Guirassy, das wäre der Ausgleich gewesen.",
+      "Abpfiff! Bayern gewinnt den Klassiker mit 2 -1."
+     ],
+     "audio_names_raw": 0.36,
+     "audio_names_bias": 0.72,
+     "audio_names_fixed": 0.72,
+     "audio_names_en": 0.72,
+     "audio_chrf_offline": 54.89691059970057,
+     "audio_bleu_offline": 30.625081087248194,
+     "chrf_whisper": 31.623492425724354,
+     "bleu_whisper": 11.526647509725153,
+     "whisper_examples": [
+      {
+       "ref": "Kick-off at the Allianz Arena, the Klassiker is under way.",
+       "whisper": "Anfif in the Alliance Arena, the classic runs.",
+       "touchline": "Kick-off in the Allianz Arena, Der Klassiker is running."
+      },
+      {
+       "ref": "Kimmich with the long ball to Olise, who leaves Ryerson standing.",
+       "whisper": "I'm coming with the ball to Olyse, who is going to play for the 3rd game.",
+       "touchline": "Kimmich with the long ball on Olise, which leaves Ryerson standing."
+      },
+      {
+       "ref": "Cross from Olise, header from Kane, but a brilliant save from Kobel!",
+       "whisper": "Olysees' flank, Cogbalking, but a couple with a glancing parade.",
+       "touchline": "Cross of Olise, header King, but dome with a great save"
+      }
+     ],
+     "asr_examples": [
+      {
+       "ref": "Anpfiff in der Allianz Arena, der Klassiker läuft.",
+       "asr": "Anpfiff in der Allianz Arena, der Klassiker läuft."
+      },
+      {
+       "ref": "Kimmich mit dem langen Ball auf Olise, der lässt Ryerson stehen.",
+       "asr": "Kimmich mit dem langen Ball auf Olise, der lässt Ryerson stehen."
+      },
+      {
+       "ref": "Flanke von Olise, Kopfball Kane, aber Kobel mit einer Glanzparade!",
+       "asr": "Flanke von Olise, Kopfball King, aber Kuppel mit einer Glanzparade"
+      },
+      {
+       "ref": "Gelbe Karte für Schlotterbeck nach dem Foul an Musiala.",
+       "asr": "Gelbe Karte für Schlotterbeck nach dem Faul an Musiala."
+      }
+     ]
+    },
+    "es": {
+     "lang": "es",
+     "utterances": 18,
+     "sim_asr_wer": 0.12041884816753927,
+     "chrf_gold_plain": 47.50216696595376,
+     "chrf_gold_gloss": 61.926584489587434,
+     "chrf_asr_plain": 38.44804027356729,
+     "chrf_system": 58.28814636039409,
+     "bleu_gold_plain": 20.156493369475296,
+     "bleu_gold_gloss": 36.53605174823974,
+     "bleu_asr_plain": 9.686643637940731,
+     "bleu_system": 28.973592532468807,
+     "names_total": 27,
+     "names_raw": 0.37037037037037035,
+     "names_fixed": 1.0,
+     "names_en_plain": 0.3333333333333333,
+     "names_en": 1.0,
+     "true_fixes": 21,
+     "false_fixes": 0,
+     "mt_fallbacks": 0,
+     "strategies": {
+      "none": {
+       "chrf": 47.11653250284721,
+       "names_en": 1.0
+      },
+      "latin": {
+       "chrf": 58.9884083691284,
+       "names_en": 1.0
+      },
+      "placeholder": {
+       "chrf": 58.28814636039409,
+       "names_en": 1.0
+      }
+     },
+     "t_correct_ms": 3.553628921508789,
+     "t_mt_ms": 239.67015743255615,
+     "examples": [
+      {
+       "asr": "Pedri abre a la banda para Rafinha, que se va de Carbajal.",
+       "corrected": "Pedri abre a la banda para Raphinha, que se va de Carvajal.",
+       "plain_mt": "Pedri opens the band for Rafinha, who leaves Carbajal.",
+       "system": "Pedri out wide for Raphinha, which is leaving Carvajal.",
+       "ref": "Pedri opens it out wide for Raphinha, who goes past Carvajal."
+      },
+      {
+       "asr": "Centro de Rafiña y cabezazo de Levandoski, qué parada de Curtois.",
+       "corrected": "Centro de Raphinha y cabezazo de Lewandowski, qué parada de Courtois.",
+       "plain_mt": "Center of Rafiña and head of Levandoski, what stop of Curtois.",
+       "system": "Raphinha and header Center of Lewandowski, what great save of Courtois.",
+       "ref": "Cross from Raphinha and a header from Lewandowski, what a save from Courtois!"
+      },
+      {
+       "asr": "Falta dura de Chuameni sobre Lamin Yamal, tarjeta amarilla.",
+       "corrected": "Falta dura de Tchouaméni sobre Lamine Yamal, tarjeta amarilla.",
+       "plain_mt": "Chuameni's hard on Lamin Yamal, yellow card.",
+       "system": "Foul hard Tchouaméni over Lamine Yamal, yellow card.",
+       "ref": "A hard foul by Tchouaméni on Lamine Yamal, yellow card."
+      },
+      {
+       "asr": "Contragolpe del Madrid, Vinicius conduce y mete el pase de la muerte.",
+       "corrected": "Contragolpe del Madrid, Vinícius conduce y mete el pase de la muerte.",
+       "plain_mt": "Backlash of Madrid, Vinicius drives and puts in the pass of death.",
+       "system": "Counter-attack of Madrid, Vinícius drives and plays the pass of death.",
+       "ref": "Madrid counter-attack, Vinícius drives forward and plays the cutback."
+      }
+     ],
+     "false_fix_examples": [],
+     "pipeline_chrf_system": 55.12436770908751,
+     "pipeline_bleu_system": 23.714600359145443,
+     "pipeline_cues": 33,
+     "pipeline_max_two_lines": true,
+     "pipeline_speed": 4.0,
+     "pipeline_correct_ms": 1.0,
+     "pipeline_mt_ms": 86.0,
+     "pipeline_mt_p95_ms": 191.0,
+     "audio_seconds": 232.991,
+     "wer_plain": 0.1518324607329843,
+     "cer_plain": 0.051233396584440226,
+     "rtf_plain": 0.2994812906455354,
+     "hyps_plain": [
+      "Arranca el partido en el Bernabéu, saca el Barcelona.",
+      "Pedri abre a la banda para Rápida, que se va de Carvajal.",
+      "Centro de Rappina y cabezazo de Lewandowski, que parada de Courtois.",
+      "Falta dura de Chowameni sobre la Mine Yamal, tarjeta amarilla.",
+      "Contragolpe del Madrid, Vinicius conduce y mete el pase de la muerte.",
+      "Col. Colazo de Mappel. La clava en la escuadra, 1 a 0.",
+      "Vape abre el marcador en el minuto 20, asistencia de Vinicius.",
+      "Reacciona al Barça, disparo de Fermín López que se estrella en el larguero.",
+      "Penalti a favor del Barcelona, Rudiger de Riva al Wendauski dentro del área.",
+      "Lewandowski desde los 11 metros, Colt, en Pata del Barcelona.",
+      "Descanso en el Bernabéu 1 a 1.",
+      "Cambio en el Madrid, entra Rodrigo y sale Arda Guler.",
+      "Tarjeta roja directa para Araujo por una entrada a Vinicios.",
+      "El Barça se queda con 10 y Flick mueve el banquillo.",
+      "Villinán recibe en la frontal. Recorte y dispara, gol del Madrid.",
+      "2 -1, Bellingham pone por delante a los blancos.",
+      "Joan García evita el tercero con un paradón ante Valverde.",
+      "Final del partido, el Real Madrid gana el clásico 2 -1."
+     ],
+     "wer_bias": 0.10471204188481675,
+     "cer_bias": 0.04269449715370019,
+     "rtf_bias": 0.32351062033514116,
+     "hyps_bias": [
+      "Arranca el partido en el Bernabéu, saca el Barcelona.",
+      "Pedri abre a la banda para Rápida, que se va de Carvajal.",
+      "Centro de Rápida y Cabezazo de Luendauski, que parada de Courtois.",
+      "Falta dura de Tchouaméni sobre la Mine Yamal, Tarjeta Amarilla.",
+      "Contragolpe del Madrid, Vinícius conduce y mete el pase de la muerte.",
+      "Col, Colazo de Mbappé, La clava en la escuadra, 1 a 0.",
+      "Mbappé abre el marcador en el minuto 20, asistencia de Vinícius.",
+      "Reacción al Barça, disparo de Fermín López que se estrella en el larguero.",
+      "Penalti a favor del Barcelona, Rüdiger de Riva al Wendauski dentro del área.",
+      "Lewandowski desde los 11 metros, Colt, en Pátal, Barcelona.",
+      "Descanso en el Bernabéu, 1 a 1.",
+      "Cambio en el Madrid, entra Rodríguez y sale Arda Guler.",
+      "Tarjeta Roja directa para Araújo por una entrada a Vinícius.",
+      "El Barça se queda con 10 y Flick mueve el banquillo.",
+      "Bellingham recibe en la frontal, recorta y dispara, gol del Madrid.",
+      "Dos a uno, Bellingham pone por delante a los blancos.",
+      "Joan García evita el tercero con un paradón ante Valverde.",
+      "Final del partido, el Real Madrid gana el clásico 2 -1."
+     ],
+     "audio_names_raw": 0.5925925925925926,
+     "audio_names_bias": 0.7777777777777778,
+     "audio_names_fixed": 0.8148148148148148,
+     "audio_names_en": 0.8148148148148148,
+     "audio_chrf_offline": 49.88497866612765,
+     "audio_bleu_offline": 22.14684717905993,
+     "chrf_whisper": 31.384164451584915,
+     "bleu_whisper": 7.73493122680489,
+     "whisper_examples": [
+      {
+       "ref": "The match is under way at the Bernabéu, Barcelona kick off.",
+       "whisper": "The game starts in Bernabéu, and Barcelona takes off.",
+       "touchline": "Start the match in Bernabéu, take out Barcelona."
+      },
+      {
+       "ref": "Pedri opens it out wide for Raphinha, who goes past Carvajal.",
+       "whisper": "Pedri opens the flag for Rápida, who leaves Carvajal.",
+       "touchline": "Pedri out wide for Quick, which is leaving Carvajal."
+      },
+      {
+       "ref": "Cross from Raphinha and a header from Lewandowski, what a save from Courtois!",
+       "whisper": "Rapid center and head of Lewandowski, what a short -distance shot.",
+       "touchline": "Luendauski Quick and header Center, which great save from Courtois."
+      }
+     ],
+     "asr_examples": [
+      {
+       "ref": "Arranca el partido en el Bernabéu, saca el Barcelona.",
+       "asr": "Arranca el partido en el Bernabéu, saca el Barcelona."
+      },
+      {
+       "ref": "Pedri abre a la banda para Raphinha, que se va de Carvajal.",
+       "asr": "Pedri abre a la banda para Rápida, que se va de Carvajal."
+      },
+      {
+       "ref": "Centro de Raphinha y cabezazo de Lewandowski, ¡qué parada de Courtois!",
+       "asr": "Centro de Rápida y Cabezazo de Luendauski, que parada de Courtois."
+      },
+      {
+       "ref": "Falta dura de Tchouaméni sobre Lamine Yamal, tarjeta amarilla.",
+       "asr": "Falta dura de Tchouaméni sobre la Mine Yamal, Tarjeta Amarilla."
+      }
+     ]
+    },
+    "fr": {
+     "lang": "fr",
+     "utterances": 14,
+     "sim_asr_wer": 0.10596026490066225,
+     "chrf_gold_plain": 53.8069177171073,
+     "chrf_gold_gloss": 65.21186146317433,
+     "chrf_asr_plain": 42.86542924283478,
+     "chrf_system": 61.290928744152616,
+     "bleu_gold_plain": 25.878093263541416,
+     "bleu_gold_gloss": 39.338640605527296,
+     "bleu_asr_plain": 13.513848307054797,
+     "bleu_system": 34.65246830421906,
+     "names_total": 21,
+     "names_raw": 0.47619047619047616,
+     "names_fixed": 1.0,
+     "names_en_plain": 0.5238095238095238,
+     "names_en": 1.0,
+     "true_fixes": 13,
+     "false_fixes": 0,
+     "mt_fallbacks": 0,
+     "strategies": {
+      "none": {
+       "chrf": 48.95467702168666,
+       "names_en": 1.0
+      },
+      "latin": {
+       "chrf": 60.45906690418742,
+       "names_en": 0.9523809523809523
+      },
+      "placeholder": {
+       "chrf": 61.290928744152616,
+       "names_en": 1.0
+      }
+     },
+     "t_correct_ms": 3.015279769897461,
+     "t_mt_ms": 231.04000091552734,
+     "examples": [
+      {
+       "asr": "Vitigna trouve Dembelé sur le côté droit, il élimine Murilo.",
+       "corrected": "Vitinha trouve Dembélé sur le côté droit, il élimine Murillo.",
+       "plain_mt": "Vitigna finds Dembelé on the right side, it eliminates Murilo.",
+       "system": "Vitinha finds Dembélé on the right side, it gets past Murillo.",
+       "ref": "Vitinha finds Dembélé on the right, he gets past Murillo."
+      },
+      {
+       "asr": "Centre de Dembélé, tête de Gonzalo Ramos, superbe arrêt de Ruli.",
+       "corrected": "Centre de Dembélé, tête de Gonçalo Ramos, superbe arrêt de Rulli.",
+       "plain_mt": "Centre de Dembélé, head of Gonzalo Ramos, superb stop in Ruli.",
+       "system": "Cross of Dembélé, head of Gonçalo Ramos, great save of Rulli.",
+       "ref": "Cross from Dembélé, header from Gonçalo Ramos, superb save from Rulli!"
+      },
+      {
+       "asr": "Carton jaune pour Hoïbierg après une faute sur Joao Nevès.",
+       "corrected": "Carton jaune pour Højbjerg après une faute sur João Neves.",
+       "plain_mt": "Yellow card for Hoïbierg after a mistake on Joao Neves.",
+       "system": "Yellow card for Højbjerg after a foul on João Neves.",
+       "ref": "Yellow card for Højbjerg after a foul on João Neves."
+      },
+      {
+       "asr": "But, Kvaratskelia frappe dans la lucarne, un à zéro pour Paris.",
+       "corrected": "But, Kvaratskhelia frappe dans la lucarne, un à zéro pour Paris.",
+       "plain_mt": "But, Kvaratskelia knocks in the skylight, one to zero for Paris.",
+       "system": "Goal, Kvaratskhelia hits in the top corner, one to zero for Paris.",
+       "ref": "Goal! Kvaratskhelia strikes into the top corner, one-nil to Paris!"
+      }
+     ],
+     "false_fix_examples": [],
+     "pipeline_chrf_system": 60.75919669857846,
+     "pipeline_bleu_system": 32.22993255387481,
+     "pipeline_cues": 30,
+     "pipeline_max_two_lines": true,
+     "pipeline_speed": 4.0,
+     "pipeline_correct_ms": 1.0,
+     "pipeline_mt_ms": 60.0,
+     "pipeline_mt_p95_ms": 191.0,
+     "audio_seconds": 201.527,
+     "wer_plain": 0.2913907284768212,
+     "cer_plain": 0.09496567505720824,
+     "rtf_plain": 0.27014333295695087,
+     "hyps_plain": [
+      "Coup d 'envoi au parc des Princes, c 'est parti pour ce classique.",
+      "Vitina trouve d 'embellée sur le côté droit, il élimine Murillo.",
+      "Centre de Démbellé, tête de Gonçaloramos, super barré de Roulis.",
+      "Carton jaune pourra chergue après une faute sur Joao Neves.",
+      "but, Quaratskelia frappe dans la lucarne 1 -0 pour Paris.",
+      "Quel caviar de Hakimi sur cette action, Kvaratskylian avait plus qu 'à conclure.",
+      "Penalti pour Marseille. Pacho accroche Obaméyang dans la surface.",
+      "Greenwood Célance, arrêt de chevalier. Le gardien parisien détourne le pênneau.",
+      "C 'est la mi -temps, Paris mène à un 0.",
+      "Changement côté parisien, Barcola entre à la place de Douay.",
+      "Guitte de Marseille. Willy égalise d 'une reprise de volet, un partout.",
+      "Carton rouge pour Balerdy, deuxième jaune après un tackle sur Barcola.",
+      "Dembellé, petit pont, frappe au fond des filets. Deux à un pour Paris.",
+      "Coup de sifflets finales, Paris remporte le classique de Buin."
+     ],
+     "wer_bias": 0.2582781456953642,
+     "cer_bias": 0.07551487414187644,
+     "rtf_bias": 0.3001099883259842,
+     "hyps_bias": [
+      "Coup d 'envoi au Parc des Princes, c 'est parti pour ce classique.",
+      "Vitinha trouve Dembélé sur le côté droit, il élimine Murillo.",
+      "Centre de Dembélé, Tête de Gonçalo -Ramos, Superbaray de Rulli",
+      "Carton jaune pour Asherg après une faute sur Joao Neves",
+      "Guth, Kvaratskhelia frappe dans la lucarne, 1 -0 pour Paris",
+      "Quelqu 'aviar de Hakimi sur cette action, Kvaratskhelia n 'avait plus qu 'à conclure.",
+      "Penalti pour Marseille. Pacho accroche Aubameyang dans la surface.",
+      "Greenwood Célance, Arès de Chevalier. Le gardien parisien détourne le pênot.",
+      "Célamitan, Paris -Mène 1 -0.",
+      "Changement côté parisien, Barcola entre à la place de Doué.",
+      "Gute de Marseille, Wily et Galise d 'une reprise de volet, un partout",
+      "Carton rouge pour Balerdi, deuxième jaune après un tackle sur Barcola.",
+      "Dembélé, Petit Pont, Frappe, Au Fonds des filets, 2 à 1 pour Paris.",
+      "Cou de sifflets finales, Paris remporte le classique de Buin"
+     ],
+     "audio_names_raw": 0.47619047619047616,
+     "audio_names_bias": 0.9047619047619048,
+     "audio_names_fixed": 0.9047619047619048,
+     "audio_names_en": 0.9047619047619048,
+     "audio_chrf_offline": 52.05972098640984,
+     "audio_bleu_offline": 27.585501054946167,
+     "chrf_whisper": 35.05243545581722,
+     "bleu_whisper": 12.636923055564392,
+     "whisper_examples": [
+      {
+       "ref": "Kick-off at the Parc des Princes, this Classique is under way.",
+       "whisper": "See you soon at the Parc des Princes, let's go for the classic.",
+       "touchline": "A kick-off at the Parc des Princes, we're off for this classic."
+      },
+      {
+       "ref": "Vitinha finds Dembélé on the right, he gets past Murillo.",
+       "whisper": "Vitina finds MbL on the right side, he eliminates Murillo.",
+       "touchline": "Vitinha finds Dembélé on the right side, it gets past Murillo."
+      },
+      {
+       "ref": "Cross from Dembélé, header from Gonçalo Ramos, superb save from Rulli!",
+       "whisper": "DmBelé Center, head of Gonzalo Ramos, super bar of Roli",
+       "touchline": "Cross of Dembélé, Head of Gonçalo Ramos, Superbaray of Rulli"
+      }
+     ],
+     "asr_examples": [
+      {
+       "ref": "Coup d'envoi au Parc des Princes, c'est parti pour ce Classique.",
+       "asr": "Coup d 'envoi au Parc des Princes, c 'est parti pour ce classique."
+      },
+      {
+       "ref": "Vitinha trouve Dembélé sur le côté droit, il élimine Murillo.",
+       "asr": "Vitinha trouve Dembélé sur le côté droit, il élimine Murillo."
+      },
+      {
+       "ref": "Centre de Dembélé, tête de Gonçalo Ramos, superbe arrêt de Rulli !",
+       "asr": "Centre de Dembélé, Tête de Gonçalo -Ramos, Superbaray de Rulli"
+      },
+      {
+       "ref": "Carton jaune pour Højbjerg après une faute sur João Neves.",
+       "asr": "Carton jaune pour Asherg après une faute sur Joao Neves"
+      }
+     ]
+    },
+    "it": {
+     "lang": "it",
+     "utterances": 13,
+     "sim_asr_wer": 0.11016949152542373,
+     "chrf_gold_plain": 46.156265149116116,
+     "chrf_gold_gloss": 58.726334354602436,
+     "chrf_asr_plain": 38.323729601319165,
+     "chrf_system": 54.160837233829454,
+     "bleu_gold_plain": 21.895086085885875,
+     "bleu_gold_gloss": 34.178697606352294,
+     "bleu_asr_plain": 12.154984722066471,
+     "bleu_system": 25.991405322031685,
+     "names_total": 23,
+     "names_raw": 0.4782608695652174,
+     "names_fixed": 1.0,
+     "names_en_plain": 0.43478260869565216,
+     "names_en": 1.0,
+     "true_fixes": 12,
+     "false_fixes": 0,
+     "mt_fallbacks": 0,
+     "strategies": {
+      "none": {
+       "chrf": 39.74660766736229,
+       "names_en": 0.8260869565217391
+      },
+      "latin": {
+       "chrf": 53.746773631107814,
+       "names_en": 0.782608695652174
+      },
+      "placeholder": {
+       "chrf": 54.160837233829454,
+       "names_en": 1.0
+      }
+     },
+     "t_correct_ms": 2.1202564239501953,
+     "t_mt_ms": 275.78282356262207,
+     "examples": [
+      {
+       "asr": "Barela verticalizza per Turam, anticipato da Bremer.",
+       "corrected": "Barella verticalizza per Thuram, anticipato da Bremer.",
+       "plain_mt": "Barela verticalizes for Turam, anticipated by Bremer.",
+       "system": "Barella plays it forward per Thuram, beaten to the ball from Bremer.",
+       "ref": "Barella plays it forward for Thuram, who is beaten to it by Bremer."
+      },
+      {
+       "asr": "Tiro di Yildiz dal limite, palo pieno, che occasione per la Juve.",
+       "corrected": "Tiro di Yıldız dal limite, palo pieno, che occasione per la Juve.",
+       "plain_mt": "Yildiz shooting from the edge, full pole, what a chance for Juve.",
+       "system": "Shooting of Yıldız from the edge of the box, hits the post, what an opportunity for Juve.",
+       "ref": "Shot from Yıldız from the edge of the box, it hits the post! What a chance for Juve."
+      },
+      {
+       "asr": "Ammonito Locatelli per un fallo su Calanoglu.",
+       "corrected": "Ammonito Locatelli per un fallo su Çalhanoğlu.",
+       "plain_mt": "Admonition Locatelli for a foul on Calanoglu.",
+       "system": "Yellow card Locatelli for a foul on Çalhanoğlu.",
+       "ref": "Locatelli is booked for a foul on Çalhanoğlu."
+      },
+      {
+       "asr": "Gol, Lautaro Martinez di testa sul cross di Di Marco, uno a zero Inter.",
+       "corrected": "Gol, Lautaro Martínez di testa sul cross di Dimarco, uno a zero Inter.",
+       "plain_mt": "Goal, Lautaro Martinez head on Di Marco's cross, one to zero Inter.",
+       "system": "Goal, Lautaro Martínez head on the cross of Dimarco, one-nil Inter.",
+       "ref": "Goal! Lautaro Martínez with a header from Dimarco's cross, one-nil Inter."
+      }
+     ],
+     "false_fix_examples": [],
+     "pipeline_chrf_system": 50.19205014363975,
+     "pipeline_bleu_system": 20.418752848836938,
+     "pipeline_cues": 31,
+     "pipeline_max_two_lines": true,
+     "pipeline_speed": 4.0,
+     "pipeline_correct_ms": 1.0,
+     "pipeline_mt_ms": 68.0,
+     "pipeline_mt_p95_ms": 406.0,
+     "audio_seconds": 184.271,
+     "wer_plain": 0.3813559322033898,
+     "cer_plain": 0.08961593172119488,
+     "rtf_plain": 0.2875557980671794,
+     "hyps_plain": [
+      "Calcio d 'inizio a San Siro, cominci al Derby d 'Italia.",
+      "Barella verticalizza per Turham, anticipato da Bremer.",
+      "Tiro di Y, L, D, Z dal limite. Palo pieno. Che occasione per la Juve.",
+      "Ammonito lo catelli per un fallo su c 'ha l 'anolo.",
+      "Gol! Lautaro Martínez di testa sul cross di Di Marco, uno a zero inter.",
+      "Chi parata di sommer su Vlaovic? Miracolo del portiere Nerazzurro",
+      "fino ai primi tempo, interavanti di un gol.",
+      "Cambio nella Juventus, entra openda, Escevlaovic.",
+      "Rigore per la Juve. Bastoni stende con cecao in area.",
+      "Y, L, Z, Gol Pareggio della Juventus 1 a 1",
+      "Espulso Gatti. Doppia ammonizione per l 'intervento su Lautaro.",
+      "Gold e l 'Inter. Rovesciata di Turham 2 -1",
+      "Triprice fischio, l 'intervince il derby d 'Italia 2 a 1."
+     ],
+     "wer_bias": 0.2542372881355932,
+     "cer_bias": 0.04694167852062589,
+     "rtf_bias": 0.30273020756884406,
+     "hyps_bias": [
+      "Calcio d 'inizio a San Siro, cominci al Derby d 'Italia",
+      "Barella verticalizza per Thuram, anticipato da Bremer",
+      "Tiro di Y, L, Z dal limite, Palo pieno, Che occasione per la Juve",
+      "Ammonitolo Catelli per un fallo su Chalhanolu",
+      "Gol, Lautaro Martínez di testa sul cross di Dimarco, 1 a 0 Inter",
+      "Chi parata di Sommer su Vlahović? Miracolo del portiere Nerazzurro",
+      "Fine primo tempo, inter avanti di un gol.",
+      "Cambio nella Juventus, intra Openda, Esce Vlahović",
+      "Rigore per la Juve, Bastoni -Stende, Conceicao in Aria",
+      "Y -L -Z -Discetto, Gol, Pareggio della Juventus, 1 -1",
+      "Espulso Gatti, Doppia ammonizione per l 'intervento su Lautaro",
+      "Gold e Linter, Rovesciata di Thuram, 2 -1",
+      "Triprice Fischio, l 'Inter vince il derby d 'Italia 2 -1"
+     ],
+     "audio_names_raw": 0.5652173913043478,
+     "audio_names_bias": 0.782608695652174,
+     "audio_names_fixed": 0.9130434782608695,
+     "audio_names_en": 0.9130434782608695,
+     "audio_chrf_offline": 43.81207466584071,
+     "audio_bleu_offline": 14.793633056083044,
+     "chrf_whisper": 25.267749078950963,
+     "bleu_whisper": 5.433208940352036,
+     "whisper_examples": [
+      {
+       "ref": "Kick-off at San Siro, the Derby d'Italia begins.",
+       "whisper": "The game starts in San Siro, starting at Derby d 'Italia.",
+       "touchline": "Starter soccer in San Siro, start at Derby d'Italia"
+      },
+      {
+       "ref": "Barella plays it forward for Thuram, who is beaten to it by Bremer.",
+       "whisper": "Barella verticalizes for Turham, anticipated by Bremer.",
+       "touchline": "Barella plays it forward per Thuram, beaten to the ball from Bremer"
+      },
+      {
+       "ref": "Shot from Yıldız from the edge of the box, it hits the post! What a chance for Juve.",
+       "whisper": "Y -pull shot in the limit Z, full shot! What an opportunity for Juve!",
+       "touchline": "Y, L, Z from the edge of the box, hits the post, What an opportunity for Juve"
+      }
+     ],
+     "asr_examples": [
+      {
+       "ref": "Calcio d'inizio a San Siro, comincia il Derby d'Italia.",
+       "asr": "Calcio d 'inizio a San Siro, cominci al Derby d 'Italia"
+      },
+      {
+       "ref": "Barella verticalizza per Thuram, anticipato da Bremer.",
+       "asr": "Barella verticalizza per Thuram, anticipato da Bremer"
+      },
+      {
+       "ref": "Tiro di Yıldız dal limite, palo pieno! Che occasione per la Juve.",
+       "asr": "Tiro di Y, L, Z dal limite, Palo pieno, Che occasione per la Juve"
+      },
+      {
+       "ref": "Ammonito Locatelli per un fallo su Çalhanoğlu.",
+       "asr": "Ammonitolo Catelli per un fallo su Chalhanolu"
+      }
+     ]
+    }
+   },
+   "rag": {
+    "n": 38,
+    "mode": "llm",
+    "llm_answers": 31,
+    "llm_model": "gemini-3.5-flash",
+    "accuracy": 0.9736842105263158,
+    "answer_accuracy": 1.0,
+    "abstain_recall": 0.9090909090909091,
+    "false_answer_rate": 0.09090909090909091,
+    "median_latency": 1.7595,
+    "rows": [
+     {
+      "lang": "ar",
+      "q": "Who scored first?",
+      "as_of": 205,
+      "expect": "answered",
+      "got": "answered",
+      "answer": "Mahmoud Trezeguet scored first for Al Ahly at 00:50 to put them ahead 1-0.",
+      "correct": true,
+      "mode": "llm",
+      "latency": 6.253
+     },
+     {
+      "lang": "ar",
+      "q": "Who scored Zamalek's goal?",
+      "as_of": 205,
+      "expect": "answered",
+      "got": "answered",
+      "answer": "Seifeddine Jaziri scored Zamalek's equalizer from a penalty kick at 01:34.",
+      "correct": true,
+      "mode": "llm",
+      "latency": 2.865
+     },
+     {
+      "lang": "ar",
+      "q": "Who was sent off?",
+      "as_of": 205,
+      "expect": "answered",
+      "got": "answered",
+      "answer": "Mahmoud Hamdy of Zamalek was sent off after receiving a red card at (02:22) for a foul on Emam Ashour.",
+      "correct": true,
+      "mode": "llm",
+      "latency": 6.318
+     },
+     {
+      "lang": "ar",
+      "q": "Has there been a red card?",
+      "as_of": 120,
+      "expect": "not_mentioned",
+      "got": "not_mentioned",
+      "answer": "No red card has been mentioned in the commentary so far (up to 02:00).",
+      "correct": true,
+      "mode": "llm",
+      "latency": 7.134
+     },
+     {
+      "lang": "ar",
+      "q": "Who scored the winning goal?",
+      "as_of": 205,
+      "expect": "answered",
+      "got": "answered",
+      "answer": "Mohamed Magdy Afsha scored the winning goal for Al Ahly with a rocket from outside the box at (02:38), making the final score 2-1.",
+      "correct": true,
+      "mode": "llm",
+      "latency": 5.896
+     },
+     {
+      "lang": "ar",
+      "q": "Who came on for Al Ahly?",
+      "as_of": 205,
+      "expect": "answered",
+      "got": "answered",
+      "answer": "Mohamed Magdy Afsha came on for Marwan Attia for Al Ahly at 02:06.",
+      "correct": true,
+      "mode": "llm",
+      "latency": 2.422
+     },
+     {
+      "lang": "ar",
+      "q": "Did Zizo score?",
+      "as_of": 205,
+      "expect": "not_mentioned",
+      "got": "answered",
+      "answer": "No, Zizo did not score. He had a strong shot saved by Zamalek keeper Mohamed Awad at 00:24, while Al Ahly's goals were scored by Mahmoud Trezeguet and Mohamed Magdy Afsha.",
+      "correct": false,
+      "mode": "llm",
+      "latency": 3.349
+     },
+     {
+      "lang": "de",
+      "q": "Who scored first?",
+      "as_of": 205,
+      "expect": "answered",
+      "got": "answered",
+      "answer": "Serhou Guirassy scored first for Borussia Dortmund at 00:50, putting them ahead 0-1.",
+      "correct": true,
+      "mode": "llm",
+      "latency": 3.343
+     },
+     {
+      "lang": "de",
+      "q": "Who scored the penalty?",
+      "as_of": 205,
+      "expect": "answered",
+      "got": "answered",
+      "answer": "Harry Kane scored the penalty at (01:34) to make it 1-1. The commentary noted \"Kein verwandelt eiskalt\" (mistranslated in English as \"No scores coolly\"), referring to Kane.",
+      "correct": true,
+      "mode": "llm",
+      "latency": 4.558
+     },
+     {
+      "lang": "de",
+      "q": "Why was Emre Can sent off?",
+      "as_of": 205,
+      "expect": "answered",
+      "got": "answered",
+      "answer": "Emre Can was sent off with a red card at 02:22 after committing a professional foul (Notbremse) against Harry Kane.",
+      "correct": true,
+      "mode": "llm",
+      "latency": 3.022
+     },
+     {
+      "lang": "de",
+      "q": "Has there been a red card?",
+      "as_of": 120,
+      "expect": "not_mentioned",
+      "got": "not_mentioned",
+      "answer": "No red card has been mentioned in the commentary so far (up to 02:00). The only card reported was a yellow card for Nico Schlotterbeck at 00:37.",
+      "correct": true,
+      "mode": "llm",
+      "latency": 5.732
+     },
+     {
+      "lang": "de",
+      "q": "Who scored Bayern's second goal?",
+      "as_of": 205,
+      "expect": "answered",
+      "got": "answered",
+      "answer": "Jamal Musiala scored Bayern's second goal at (02:38) with a chip over Gregor Kobel to give Bayern a 2-1 lead.",
+      "correct": true,
+      "mode": "llm",
+      "latency": 4.551
+     },
+     {
+      "lang": "de",
+      "q": "Did Kimmich get booked?",
+      "as_of": 205,
+      "expect": "not_mentioned",
+      "got": "not_mentioned",
+      "answer": "It has not been mentioned in the commentary so far whether Joshua Kimmich received a card.",
+      "correct": true,
+      "mode": "llm",
+      "latency": 2.897
+     },
+     {
+      "lang": "de",
+      "q": "Who came on for Dortmund?",
+      "as_of": 205,
+      "expect": "answered",
+      "got": "answered",
+      "answer": "Maximilian Beier came on as a substitute for Borussia Dortmund, replacing Karim Adeyemi at (02:06).",
+      "correct": true,
+      "mode": "llm",
+      "latency": 33.16
+     },
+     {
+      "lang": "es",
+      "q": "Who scored first?",
+      "as_of": 240,
+      "expect": "answered",
+      "got": "answered",
+      "answer": "Kylian Mbappé scored the first goal of the match for Real Madrid at (00:52).",
+      "correct": true,
+      "mode": "llm",
+      "latency": 0.913
+     },
+     {
+      "lang": "es",
+      "q": "Who scored first?",
+      "as_of": 40,
+      "expect": "not_mentioned",
+      "got": "not_mentioned",
+      "answer": "It has not been mentioned in the commentary yet whether anyone has scored.",
+      "correct": true,
+      "mode": "llm",
+      "latency": 0.986
+     },
+     {
+      "lang": "es",
+      "q": "Who got a red card?",
+      "as_of": 240,
+      "expect": "answered",
+      "got": "answered",
+      "answer": "Ronald Araújo received a direct red card at (02:34) for a tackle on Vinícius.",
+      "correct": true,
+      "mode": "llm",
+      "latency": 0.916
+     },
+     {
+      "lang": "es",
+      "q": "What did the commentator say about the red card?",
+      "as_of": 240,
+      "expect": "answered",
+      "got": "answered",
+      "answer": "The commentator said it was a direct red card to Araújo for a tackle on Vinícius (02:34).",
+      "correct": true,
+      "mode": "llm",
+      "latency": 0.811
+     },
+     {
+      "lang": "es",
+      "q": "Has anyone been sent off?",
+      "as_of": 100,
+      "expect": "not_mentioned",
+      "got": "not_mentioned",
+      "answer": "It has not been mentioned in the commentary yet whether anyone has been sent off.",
+      "correct": true,
+      "mode": "llm",
+      "latency": 0.883
+     },
+     {
+      "lang": "es",
+      "q": "How did Barcelona equalise?",
+      "as_of": 240,
+      "expect": "answered",
+      "got": "answered",
+      "answer": "Barcelona equalised through a penalty scored by Robert Lewandowski after Rüdiger fouled him in the area (01:34, 01:48).",
+      "correct": true,
+      "mode": "llm",
+      "latency": 0.961
+     },
+     {
+      "lang": "es",
+      "q": "Who scored the winning goal?",
+      "as_of": 240,
+      "expect": "answered",
+      "got": "answered",
+      "answer": "Jude Bellingham scored the winning goal to put Real Madrid ahead 2-1 at (03:02).",
+      "correct": true,
+      "mode": "llm",
+      "latency": 1.055
+     },
+     {
+      "lang": "es",
+      "q": "Who came on for Real Madrid?",
+      "as_of": 240,
+      "expect": "answered",
+      "got": "answered",
+      "answer": "Rodrygo came on for Real Madrid as a substitute at 02:20.",
+      "correct": true,
+      "mode": "llm",
+      "latency": 1.097
+     },
+     {
+      "lang": "es",
+      "q": "Did Haaland score?",
+      "as_of": 240,
+      "expect": "not_mentioned",
+      "got": "not_mentioned",
+      "answer": "Haaland has not been mentioned in the commentary yet.",
+      "correct": true,
+      "mode": "llm",
+      "latency": 0.9
+     },
+     {
+      "lang": "es",
+      "q": "What was the score at half-time?",
+      "as_of": 240,
+      "expect": "answered",
+      "got": "answered",
+      "answer": "At half-time, the score was one-one (02:02).",
+      "correct": true,
+      "mode": "llm",
+      "latency": 0.721
+     },
+     {
+      "lang": "fr",
+      "q": "Who opened the scoring?",
+      "as_of": 210,
+      "expect": "answered",
+      "got": "answered",
+      "answer": "Khvicha Kvaratskhelia opened the scoring for Paris Saint-Germain at (00:52).",
+      "correct": true,
+      "mode": "llm",
+      "latency": 0.729
+     },
+     {
+      "lang": "fr",
+      "q": "Did Marseille score from the penalty?",
+      "as_of": 210,
+      "expect": "answered",
+      "got": "answered",
+      "answer": "No, Marseille did not score from the penalty; Chevalier saved Mason Greenwood's penalty kick at (01:36).",
+      "correct": true,
+      "mode": "llm",
+      "latency": 0.761
+     },
+     {
+      "lang": "fr",
+      "q": "Who was sent off?",
+      "as_of": 210,
+      "expect": "answered",
+      "got": "answered",
+      "answer": "Leonardo Balerdi from Olympique de Marseille was sent off with a red card following a second yellow card after a tackle on Barcola at 02:42 (E79, S58).",
+      "correct": true,
+      "mode": "llm",
+      "latency": 2.497
+     },
+     {
+      "lang": "fr",
+      "q": "Who was sent off?",
+      "as_of": 120,
+      "expect": "not_mentioned",
+      "got": "not_mentioned",
+      "answer": "No player has been sent off in the commentary so far up to stream time 02:00.",
+      "correct": true,
+      "mode": "llm",
+      "latency": 0.821
+     },
+     {
+      "lang": "fr",
+      "q": "Who equalised for Marseille?",
+      "as_of": 210,
+      "expect": "answered",
+      "got": "answered",
+      "answer": "Amine Gouiri equalised for Marseille with a volley at 02:26 to bring the score to 1-1.",
+      "correct": true,
+      "mode": "llm",
+      "latency": 4.523
+     },
+     {
+      "lang": "fr",
+      "q": "Who scored the winner?",
+      "as_of": 210,
+      "expect": "answered",
+      "got": "answered",
+      "answer": "Ousmane Dembélé scored the winning goal for Paris Saint-Germain at 02:58 (S59), putting Paris ahead 2-1, which stood as the final score at the whistle (S60).",
+      "correct": true,
+      "mode": "llm",
+      "latency": 3.425
+     },
+     {
+      "lang": "fr",
+      "q": "Did Mbappé play?",
+      "as_of": 210,
+      "expect": "not_mentioned",
+      "got": "not_mentioned",
+      "answer": "Kylian Mbappé has not been mentioned in the setup or commentary up to 03:30.",
+      "correct": true,
+      "mode": "llm",
+      "latency": 3.525
+     },
+     {
+      "lang": "it",
+      "q": "Who scored first?",
+      "as_of": 190,
+      "expect": "answered",
+      "got": "partial",
+      "answer": "Goal by Lautaro Martínez (Inter) at 00:50. The commentator: \"Goal, Lautaro Martínez head on the cross of Dimarco, one-nil Inter.\" 3 so far.",
+      "correct": true,
+      "mode": "offline",
+      "latency": 25.555
+     },
+     {
+      "lang": "it",
+      "q": "Who took the penalty for Juventus?",
+      "as_of": 190,
+      "expect": "answered",
+      "got": "partial",
+      "answer": "The penalty at 01:54 was followed by a goal by Kenan Yıldız at 02:08. The commentator: \"Yıldız from the spot, goal, equaliser of Juventus, one-all.\"",
+      "correct": true,
+      "mode": "offline",
+      "latency": 0.166
+     },
+     {
+      "lang": "it",
+      "q": "Who was sent off?",
+      "as_of": 190,
+      "expect": "answered",
+      "got": "partial",
+      "answer": "Red card by Federico Gatti (Juventus) at 02:24. The commentator: \"Red card Gatti, second yellow card for the intervention on Lautaro.\"",
+      "correct": true,
+      "mode": "offline",
+      "latency": 0.045
+     },
+     {
+      "lang": "it",
+      "q": "Has anyone been sent off?",
+      "as_of": 90,
+      "expect": "not_mentioned",
+      "got": "not_mentioned",
+      "answer": "No red card has been mentioned in the commentary so far (up to 01:30).",
+      "correct": true,
+      "mode": "offline",
+      "latency": 0.038
+     },
+     {
+      "lang": "it",
+      "q": "How did Thuram score?",
+      "as_of": 190,
+      "expect": "answered",
+      "got": "partial",
+      "answer": "Goal by Marcus Thuram (Inter) at 02:40. The commentator: \"Goal of Inter, bicycle kick of Thuram, two-one.\"",
+      "correct": true,
+      "mode": "offline",
+      "latency": 0.042
+     },
+     {
+      "lang": "it",
+      "q": "Did Juventus hit the woodwork?",
+      "as_of": 190,
+      "expect": "answered",
+      "got": "partial",
+      "answer": "(01:38) \"Substitution in Juventus, enters Openda, exits Vlahović.\" (01:54) \"Penalty for Juve, Bastoni brings down Conceição in penalty area.\" (02:08) \"Yıldız from the spot, goal, equaliser of Juventus, one-all.\"",
+      "correct": true,
+      "mode": "offline",
+      "latency": 0.05
+     },
+     {
+      "lang": "it",
+      "q": "Did Barella score?",
+      "as_of": 190,
+      "expect": "not_mentioned",
+      "got": "not_mentioned",
+      "answer": "No goal for Nicolò Barella has been mentioned in the commentary so far (up to 03:10).",
+      "correct": true,
+      "mode": "offline",
+      "latency": 0.067
+     }
+    ]
+   },
+   "rag_offline": {
+    "n": 38,
+    "mode": "offline",
+    "llm_answers": 0,
+    "llm_model": null,
+    "accuracy": 0.9736842105263158,
+    "answer_accuracy": 0.9629629629629629,
+    "abstain_recall": 1.0,
+    "false_answer_rate": 0.0,
+    "median_latency": 0.016,
+    "rows": [
+     {
+      "lang": "ar",
+      "q": "Who scored first?",
+      "as_of": 205,
+      "expect": "answered",
+      "got": "partial",
+      "answer": "Goal by Mahmoud Trezeguet (Al Ahly) at 00:50. The commentator: \"Goal Trezeguet puts it top corner one-nil for Al Ahly\" 3 so far.",
+      "correct": true,
+      "mode": "offline",
+      "latency": 0.098
+     },
+     {
+      "lang": "ar",
+      "q": "Who scored Zamalek's goal?",
+      "as_of": 205,
+      "expect": "answered",
+      "got": "partial",
+      "answer": "Goal by Seifeddine Jaziri (Zamalek) at 01:34. The commentator: \"Jaziri repays penalty scores equaliser to Zamalek\"",
+      "correct": true,
+      "mode": "offline",
+      "latency": 0.022
+     },
+     {
+      "lang": "ar",
+      "q": "Who was sent off?",
+      "as_of": 205,
+      "expect": "answered",
+      "got": "partial",
+      "answer": "Red card by Mahmoud Hamdy (Zamalek) at 02:22. The commentator: \"Red card Hamdy is sent off after foul on Emam Ashour\"",
+      "correct": true,
+      "mode": "offline",
+      "latency": 0.018
+     },
+     {
+      "lang": "ar",
+      "q": "Has there been a red card?",
+      "as_of": 120,
+      "expect": "not_mentioned",
+      "got": "not_mentioned",
+      "answer": "No red card has been mentioned in the commentary so far (up to 02:00).",
+      "correct": true,
+      "mode": "offline",
+      "latency": 0.013
+     },
+     {
+      "lang": "ar",
+      "q": "Who scored the winning goal?",
+      "as_of": 205,
+      "expect": "answered",
+      "got": "partial",
+      "answer": "Goal by Mohamed Magdy Afsha (Al Ahly) at 02:38. The commentator: \"Goal Afsha rocket from from outside the box two-one to Al Ahly\" 3 so far.",
+      "correct": true,
+      "mode": "offline",
+      "latency": 0.015
+     },
+     {
+      "lang": "ar",
+      "q": "Who came on for Al Ahly?",
+      "as_of": 205,
+      "expect": "answered",
+      "got": "partial",
+      "answer": "Substitution by Mohamed Magdy Afsha (Al Ahly) at 02:06. The commentator: \"Substitution in Al Ahly rows enters Afsha comes on for Marwan Attia\"",
+      "correct": true,
+      "mode": "offline",
+      "latency": 0.013
+     },
+     {
+      "lang": "ar",
+      "q": "Did Zizo score?",
+      "as_of": 205,
+      "expect": "not_mentioned",
+      "got": "not_mentioned",
+      "answer": "No goal for Ahmed Sayed Zizo has been mentioned in the commentary so far (up to 03:25).",
+      "correct": true,
+      "mode": "offline",
+      "latency": 0.011
+     },
+     {
+      "lang": "de",
+      "q": "Who scored first?",
+      "as_of": 205,
+      "expect": "answered",
+      "got": "partial",
+      "answer": "Goal by Serhou Guirassy (Borussia Dortmund) at 00:50. The commentator: \"Goal for Dortmund, Guirassy pushes in after the counter-attack, zero to one.\" 3 so far.",
+      "correct": true,
+      "mode": "offline",
+      "latency": 0.014
+     },
+     {
+      "lang": "de",
+      "q": "Who scored the penalty?",
+      "as_of": 205,
+      "expect": "answered",
+      "got": "partial",
+      "answer": "The penalty at 01:20 was followed by a goal at 01:34. The commentator: \"No scores coolly, one to one.\"",
+      "correct": false,
+      "mode": "offline",
+      "latency": 0.011
+     },
+     {
+      "lang": "de",
+      "q": "Why was Emre Can sent off?",
+      "as_of": 205,
+      "expect": "answered",
+      "got": "partial",
+      "answer": "Red card by Emre Can (Borussia Dortmund) at 02:22. The commentator: \"Red card, Emre Can is sent off after the professional foul against Kane.\"",
+      "correct": true,
+      "mode": "offline",
+      "latency": 0.015
+     },
+     {
+      "lang": "de",
+      "q": "Has there been a red card?",
+      "as_of": 120,
+      "expect": "not_mentioned",
+      "got": "not_mentioned",
+      "answer": "No red card has been mentioned in the commentary so far (up to 02:00).",
+      "correct": true,
+      "mode": "offline",
+      "latency": 0.012
+     },
+     {
+      "lang": "de",
+      "q": "Who scored Bayern's second goal?",
+      "as_of": 205,
+      "expect": "answered",
+      "got": "partial",
+      "answer": "Goal by Jamal Musiala (FC Bayern München) at 02:38. The commentator: \"Musiala with the chip via Kobel, goal, two to one for Bayern.\"",
+      "correct": true,
+      "mode": "offline",
+      "latency": 0.013
+     },
+     {
+      "lang": "de",
+      "q": "Did Kimmich get booked?",
+      "as_of": 205,
+      "expect": "not_mentioned",
+      "got": "not_mentioned",
+      "answer": "No yellow card for Joshua Kimmich has been mentioned in the commentary so far (up to 03:25).",
+      "correct": true,
+      "mode": "offline",
+      "latency": 0.02
+     },
+     {
+      "lang": "de",
+      "q": "Who came on for Dortmund?",
+      "as_of": 205,
+      "expect": "answered",
+      "got": "partial",
+      "answer": "Substitution by Maximilian Beier (Borussia Dortmund) at 02:06. The commentator: \"Substitution at BVB, Beier comes on Adeyemi.\"",
+      "correct": true,
+      "mode": "offline",
+      "latency": 0.018
+     },
+     {
+      "lang": "es",
+      "q": "Who scored first?",
+      "as_of": 240,
+      "expect": "answered",
+      "got": "partial",
+      "answer": "Goal by Kylian Mbappé (Real Madrid) at 00:52. The commentator: \"Goal, stunning goal of Mbappé, fires it in the top corner, one to zero.\" 3 so far.",
+      "correct": true,
+      "mode": "offline",
+      "latency": 0.023
+     },
+     {
+      "lang": "es",
+      "q": "Who scored first?",
+      "as_of": 40,
+      "expect": "not_mentioned",
+      "got": "not_mentioned",
+      "answer": "No goal has been mentioned in the commentary so far (up to 00:40).",
+      "correct": true,
+      "mode": "offline",
+      "latency": 0.016
+     },
+     {
+      "lang": "es",
+      "q": "Who got a red card?",
+      "as_of": 240,
+      "expect": "answered",
+      "got": "partial",
+      "answer": "Red card by Ronald Araújo (FC Barcelona) at 02:34. The commentator: \"Red card direct to Araújo by a tackle to Vinícius.\"",
+      "correct": true,
+      "mode": "offline",
+      "latency": 0.021
+     },
+     {
+      "lang": "es",
+      "q": "What did the commentator say about the red card?",
+      "as_of": 240,
+      "expect": "answered",
+      "got": "partial",
+      "answer": "Red card by Ronald Araújo (FC Barcelona) at 02:34. The commentator: \"Red card direct to Araújo by a tackle to Vinícius.\"",
+      "correct": true,
+      "mode": "offline",
+      "latency": 0.026
+     },
+     {
+      "lang": "es",
+      "q": "Has anyone been sent off?",
+      "as_of": 100,
+      "expect": "not_mentioned",
+      "got": "not_mentioned",
+      "answer": "No red card has been mentioned in the commentary so far (up to 01:40).",
+      "correct": true,
+      "mode": "offline",
+      "latency": 0.023
+     },
+     {
+      "lang": "es",
+      "q": "How did Barcelona equalise?",
+      "as_of": 240,
+      "expect": "answered",
+      "got": "partial",
+      "answer": "Goal by Robert Lewandowski (FC Barcelona) at 01:48. The commentator: \"Lewandowski from the spot, goal, equaliser Barcelona.\"",
+      "correct": true,
+      "mode": "offline",
+      "latency": 0.029
+     },
+     {
+      "lang": "es",
+      "q": "Who scored the winning goal?",
+      "as_of": 240,
+      "expect": "answered",
+      "got": "partial",
+      "answer": "Goal by Jude Bellingham (Real Madrid) at 03:02. The commentator: \"Bellingham receives in edge of the box, cuts inside and shoots, goal of Madrid.\" 3 so far.",
+      "correct": true,
+      "mode": "offline",
+      "latency": 0.026
+     },
+     {
+      "lang": "es",
+      "q": "Who came on for Real Madrid?",
+      "as_of": 240,
+      "expect": "answered",
+      "got": "partial",
+      "answer": "Substitution by Rodrygo (Real Madrid) at 02:20. The commentator: \"Substitution in Madrid, enter Rodrygo and exit Arda Güler.\"",
+      "correct": true,
+      "mode": "offline",
+      "latency": 0.015
+     },
+     {
+      "lang": "es",
+      "q": "Did Haaland score?",
+      "as_of": 240,
+      "expect": "not_mentioned",
+      "got": "not_mentioned",
+      "answer": "Haaland hasn't been mentioned in the commentary so far (up to 04:00).",
+      "correct": true,
+      "mode": "offline",
+      "latency": 0.012
+     },
+     {
+      "lang": "es",
+      "q": "What was the score at half-time?",
+      "as_of": 240,
+      "expect": "answered",
+      "got": "partial",
+      "answer": "Real Madrid 1-1 FC Barcelona, counting the goals detected in the commentary up to 02:02.",
+      "correct": true,
+      "mode": "offline",
+      "latency": 0.015
+     },
+     {
+      "lang": "fr",
+      "q": "Who opened the scoring?",
+      "as_of": 210,
+      "expect": "answered",
+      "got": "partial",
+      "answer": "Goal by Khvicha Kvaratskhelia (Paris Saint-Germain) at 00:52. The commentator: \"Goal, Kvaratskhelia hits in the top corner, one to zero for Paris.\" 3 so far.",
+      "correct": true,
+      "mode": "offline",
+      "latency": 0.02
+     },
+     {
+      "lang": "fr",
+      "q": "Did Marseille score from the penalty?",
+      "as_of": 210,
+      "expect": "answered",
+      "got": "partial",
+      "answer": "No, no goal is reported straight after the penalty at 01:22. Next, the commentator said: \"Greenwood is starting, great save from Chevalier, the goalkeeper from Paris keeps out the penalty.\"",
+      "correct": true,
+      "mode": "offline",
+      "latency": 0.017
+     },
+     {
+      "lang": "fr",
+      "q": "Who was sent off?",
+      "as_of": 210,
+      "expect": "answered",
+      "got": "partial",
+      "answer": "Red card by Leonardo Balerdi (Olympique de Marseille) at 02:42. The commentator: \"Red card for Balerdi, second yellow card after a tackle on Barcola.\"",
+      "correct": true,
+      "mode": "offline",
+      "latency": 0.012
+     },
+     {
+      "lang": "fr",
+      "q": "Who was sent off?",
+      "as_of": 120,
+      "expect": "not_mentioned",
+      "got": "not_mentioned",
+      "answer": "No red card has been mentioned in the commentary so far (up to 02:00).",
+      "correct": true,
+      "mode": "offline",
+      "latency": 0.012
+     },
+     {
+      "lang": "fr",
+      "q": "Who equalised for Marseille?",
+      "as_of": 210,
+      "expect": "answered",
+      "got": "partial",
+      "answer": "Goal by Amine Gouiri (Olympique de Marseille) at 02:26. The commentator: \"Goal of Marseille, Gouiri equaliser of a volley, one-all.\"",
+      "correct": true,
+      "mode": "offline",
+      "latency": 0.013
+     },
+     {
+      "lang": "fr",
+      "q": "Who scored the winner?",
+      "as_of": 210,
+      "expect": "answered",
+      "got": "partial",
+      "answer": "Goal by Ousmane Dembélé (Paris Saint-Germain) at 02:58. The commentator: \"Dembélé, nutmeg, knock, into the back of the net, two by one for Paris.\" 3 so far.",
+      "correct": true,
+      "mode": "offline",
+      "latency": 0.011
+     },
+     {
+      "lang": "fr",
+      "q": "Did Mbappé play?",
+      "as_of": 210,
+      "expect": "not_mentioned",
+      "got": "not_mentioned",
+      "answer": "Mbappé hasn't been mentioned in the commentary so far (up to 03:30).",
+      "correct": true,
+      "mode": "offline",
+      "latency": 0.011
+     },
+     {
+      "lang": "it",
+      "q": "Who scored first?",
+      "as_of": 190,
+      "expect": "answered",
+      "got": "partial",
+      "answer": "Goal by Lautaro Martínez (Inter) at 00:50. The commentator: \"Goal, Lautaro Martínez head on the cross of Dimarco, one-nil Inter.\" 3 so far.",
+      "correct": true,
+      "mode": "offline",
+      "latency": 0.015
+     },
+     {
+      "lang": "it",
+      "q": "Who took the penalty for Juventus?",
+      "as_of": 190,
+      "expect": "answered",
+      "got": "partial",
+      "answer": "The penalty at 01:54 was followed by a goal by Kenan Yıldız at 02:08. The commentator: \"Yıldız from the spot, goal, equaliser of Juventus, one-all.\"",
+      "correct": true,
+      "mode": "offline",
+      "latency": 0.027
+     },
+     {
+      "lang": "it",
+      "q": "Who was sent off?",
+      "as_of": 190,
+      "expect": "answered",
+      "got": "partial",
+      "answer": "Red card by Federico Gatti (Juventus) at 02:24. The commentator: \"Red card Gatti, second yellow card for the intervention on Lautaro.\"",
+      "correct": true,
+      "mode": "offline",
+      "latency": 0.028
+     },
+     {
+      "lang": "it",
+      "q": "Has anyone been sent off?",
+      "as_of": 90,
+      "expect": "not_mentioned",
+      "got": "not_mentioned",
+      "answer": "No red card has been mentioned in the commentary so far (up to 01:30).",
+      "correct": true,
+      "mode": "offline",
+      "latency": 0.026
+     },
+     {
+      "lang": "it",
+      "q": "How did Thuram score?",
+      "as_of": 190,
+      "expect": "answered",
+      "got": "partial",
+      "answer": "Goal by Marcus Thuram (Inter) at 02:40. The commentator: \"Goal of Inter, bicycle kick of Thuram, two-one.\"",
+      "correct": true,
+      "mode": "offline",
+      "latency": 0.016
+     },
+     {
+      "lang": "it",
+      "q": "Did Juventus hit the woodwork?",
+      "as_of": 190,
+      "expect": "answered",
+      "got": "partial",
+      "answer": "(01:38) \"Substitution in Juventus, enters Openda, exits Vlahović.\" (01:54) \"Penalty for Juve, Bastoni brings down Conceição in penalty area.\" (02:08) \"Yıldız from the spot, goal, equaliser of Juventus, one-all.\"",
+      "correct": true,
+      "mode": "offline",
+      "latency": 0.033
+     },
+     {
+      "lang": "it",
+      "q": "Did Barella score?",
+      "as_of": 190,
+      "expect": "not_mentioned",
+      "got": "not_mentioned",
+      "answer": "No goal for Nicolò Barella has been mentioned in the commentary so far (up to 03:10).",
+      "correct": true,
+      "mode": "offline",
+      "latency": 0.026
+     }
+    ]
+   },
+   "rag_local": {
+    "n": 38,
+    "mode": "llm",
+    "llm_answers": 38,
+    "llm_model": "qwen3.5:4b",
+    "llm_provider": "Ollama",
+    "llm_events": false,
+    "accuracy": 0.9473684210526315,
+    "answer_accuracy": 0.9259259259259259,
+    "abstain_recall": 1.0,
+    "false_answer_rate": 0.0,
+    "median_latency": 52.032,
+    "rows": [
+     {
+      "lang": "ar",
+      "q": "Who scored first?",
+      "as_of": 205,
+      "expect": "answered",
+      "got": "answered",
+      "answer": "Mahmoud Trezeguet of Al Ahly scored the first goal at 00:50.",
+      "correct": true,
+      "mode": "llm",
+      "latency": 242.669
+     },
+     {
+      "lang": "ar",
+      "q": "Who scored Zamalek's goal?",
+      "as_of": 205,
+      "expect": "answered",
+      "got": "answered",
+      "answer": "Seifeddine Jaziri scored Zamalek's goal from the penalty spot.",
+      "correct": true,
+      "mode": "llm",
+      "latency": 92.577
+     },
+     {
+      "lang": "ar",
+      "q": "Who was sent off?",
+      "as_of": 205,
+      "expect": "answered",
+      "got": "answered",
+      "answer": "Mahmoud Hamdy (Zamalek) was sent off.",
+      "correct": true,
+      "mode": "llm",
+      "latency": 90.552
+     },
+     {
+      "lang": "ar",
+      "q": "Has there been a red card?",
+      "as_of": 120,
+      "expect": "not_mentioned",
+      "got": "not_mentioned",
+      "answer": "No red card has been mentioned in the commentary so far; only one yellow card was shown.",
+      "correct": true,
+      "mode": "llm",
+      "latency": 108.049
+     },
+     {
+      "lang": "ar",
+      "q": "Who scored the winning goal?",
+      "as_of": 205,
+      "expect": "answered",
+      "got": "answered",
+      "answer": "Mohamed Magdy Afsha (Al Ahly) scored the winning goal at 02:38 to make it 2-1.",
+      "correct": true,
+      "mode": "llm",
+      "latency": 63.168
+     },
+     {
+      "lang": "ar",
+      "q": "Who came on for Al Ahly?",
+      "as_of": 205,
+      "expect": "answered",
+      "got": "answered",
+      "answer": "Mohamed Magdy Afsha came on for Marwan Attia at 02:06.",
+      "correct": true,
+      "mode": "llm",
+      "latency": 63.805
+     },
+     {
+      "lang": "ar",
+      "q": "Did Zizo score?",
+      "as_of": 205,
+      "expect": "not_mentioned",
+      "got": "not_mentioned",
+      "answer": "Zizo did not score; he scored for Al Ahly in the first half, but there is no mention of him scoring later in the commentary.",
+      "correct": true,
+      "mode": "llm",
+      "latency": 54.041
+     },
+     {
+      "lang": "de",
+      "q": "Who scored first?",
+      "as_of": 205,
+      "expect": "answered",
+      "got": "answered",
+      "answer": "Serhou Guirassy of Borussia Dortmund scored the first goal at 00:50.",
+      "correct": true,
+      "mode": "llm",
+      "latency": 85.061
+     },
+     {
+      "lang": "de",
+      "q": "Who scored the penalty?",
+      "as_of": 205,
+      "expect": "answered",
+      "got": "not_mentioned",
+      "answer": "The transcript does not explicitly state who scored the penalty; it only mentions that Waldemar Anton took the penalty for Borussia Dortmund and that it was converted to make the score one-to-one.",
+      "correct": false,
+      "mode": "llm",
+      "latency": 64.495
+     },
+     {
+      "lang": "de",
+      "q": "Why was Emre Can sent off?",
+      "as_of": 205,
+      "expect": "answered",
+      "got": "answered",
+      "answer": "Emre Can was sent off for a professional foul against Harry Kane.",
+      "correct": true,
+      "mode": "llm",
+      "latency": 67.56
+     },
+     {
+      "lang": "de",
+      "q": "Has there been a red card?",
+      "as_of": 120,
+      "expect": "not_mentioned",
+      "got": "not_mentioned",
+      "answer": "No red card has been mentioned in the commentary so far; only one yellow card for Nico Schlotterbeck is recorded.",
+      "correct": true,
+      "mode": "llm",
+      "latency": 66.037
+     },
+     {
+      "lang": "de",
+      "q": "Who scored Bayern's second goal?",
+      "as_of": 205,
+      "expect": "answered",
+      "got": "answered",
+      "answer": "Jamal Musiala scored Bayern's second goal.",
+      "correct": true,
+      "mode": "llm",
+      "latency": 42.549
+     },
+     {
+      "lang": "de",
+      "q": "Did Kimmich get booked?",
+      "as_of": 205,
+      "expect": "not_mentioned",
+      "got": "not_mentioned",
+      "answer": "The provided commentary does not mention whether Joshua Kimmich received a booking.",
+      "correct": true,
+      "mode": "llm",
+      "latency": 42.394
+     },
+     {
+      "lang": "de",
+      "q": "Who came on for Dortmund?",
+      "as_of": 205,
+      "expect": "answered",
+      "got": "answered",
+      "answer": "Maximilian Beier came on for Karim Adeyemi.",
+      "correct": true,
+      "mode": "llm",
+      "latency": 43.429
+     },
+     {
+      "lang": "es",
+      "q": "Who scored first?",
+      "as_of": 240,
+      "expect": "answered",
+      "got": "answered",
+      "answer": "Kylian Mbappé (Real Madrid) scored the first goal at 00:52.",
+      "correct": true,
+      "mode": "llm",
+      "latency": 72.847
+     },
+     {
+      "lang": "es",
+      "q": "Who scored first?",
+      "as_of": 40,
+      "expect": "not_mentioned",
+      "got": "not_mentioned",
+      "answer": "The commentary so far does not mention any goals being scored.",
+      "correct": true,
+      "mode": "llm",
+      "latency": 53.488
+     },
+     {
+      "lang": "es",
+      "q": "Who got a red card?",
+      "as_of": 240,
+      "expect": "answered",
+      "got": "answered",
+      "answer": "Ronald Araújo (FC Barcelona) received a red card at 02:34.",
+      "correct": true,
+      "mode": "llm",
+      "latency": 55.413
+     },
+     {
+      "lang": "es",
+      "q": "What did the commentator say about the red card?",
+      "as_of": 240,
+      "expect": "answered",
+      "got": "answered",
+      "answer": "The commentator stated that Ronald Araújo received a direct red card for a tackle on Vinícius.",
+      "correct": true,
+      "mode": "llm",
+      "latency": 47.813
+     },
+     {
+      "lang": "es",
+      "q": "Has anyone been sent off?",
+      "as_of": 100,
+      "expect": "not_mentioned",
+      "got": "not_mentioned",
+      "answer": "No one has been sent off yet; the transcript mentions yellow cards and a penalty but no red card.",
+      "correct": true,
+      "mode": "llm",
+      "latency": 53.762
+     },
+     {
+      "lang": "es",
+      "q": "How did Barcelona equalise?",
+      "as_of": 240,
+      "expect": "answered",
+      "got": "answered",
+      "answer": "Barcelona equalised when Robert Lewandowski scored from the penalty spot after Antonio Rüdiger knocked him down in the area.",
+      "correct": true,
+      "mode": "llm",
+      "latency": 42.407
+     },
+     {
+      "lang": "es",
+      "q": "Who scored the winning goal?",
+      "as_of": 240,
+      "expect": "answered",
+      "got": "answered",
+      "answer": "Kylian Mbappé scored the first goal and Jude Bellingham scored the second, which was the winning goal for Real Madrid.",
+      "correct": true,
+      "mode": "llm",
+      "latency": 48.116
+     },
+     {
+      "lang": "es",
+      "q": "Who came on for Real Madrid?",
+      "as_of": 240,
+      "expect": "answered",
+      "got": "answered",
+      "answer": "Rodrygo came on for Arda Güler at the 02:20 mark.",
+      "correct": true,
+      "mode": "llm",
+      "latency": 44.367
+     },
+     {
+      "lang": "es",
+      "q": "Did Haaland score?",
+      "as_of": 240,
+      "expect": "not_mentioned",
+      "got": "not_mentioned",
+      "answer": "Haaland has not been mentioned in the commentary so far.",
+      "correct": true,
+      "mode": "llm",
+      "latency": 43.643
+     },
+     {
+      "lang": "es",
+      "q": "What was the score at half-time?",
+      "as_of": 240,
+      "expect": "answered",
+      "got": "answered",
+      "answer": "The score at half-time was 1-1.",
+      "correct": true,
+      "mode": "llm",
+      "latency": 44.927
+     },
+     {
+      "lang": "fr",
+      "q": "Who opened the scoring?",
+      "as_of": 210,
+      "expect": "answered",
+      "got": "answered",
+      "answer": "Khvicha Kvaratskhelia opened the scoring for Paris Saint-Germain at 00:52.",
+      "correct": true,
+      "mode": "llm",
+      "latency": 74.531
+     },
+     {
+      "lang": "fr",
+      "q": "Did Marseille score from the penalty?",
+      "as_of": 210,
+      "expect": "answered",
+      "got": "not_mentioned",
+      "answer": "The provided commentary does not mention whether Marseille scored from the penalty; it only states that Chevalier saved the penalty kick.",
+      "correct": false,
+      "mode": "llm",
+      "latency": 50.576
+     },
+     {
+      "lang": "fr",
+      "q": "Who was sent off?",
+      "as_of": 210,
+      "expect": "answered",
+      "got": "answered",
+      "answer": "Leonardo Balerdi (Olympique de Marseille) was sent off.",
+      "correct": true,
+      "mode": "llm",
+      "latency": 44.396
+     },
+     {
+      "lang": "fr",
+      "q": "Who was sent off?",
+      "as_of": 120,
+      "expect": "not_mentioned",
+      "got": "not_mentioned",
+      "answer": "No player has been sent off in the commentary so far (02:00). The transcript mentions yellow cards, goals, saves, and a penalty, but no red card or dismissal has occurred.",
+      "correct": true,
+      "mode": "llm",
+      "latency": 65.048
+     },
+     {
+      "lang": "fr",
+      "q": "Who equalised for Marseille?",
+      "as_of": 210,
+      "expect": "answered",
+      "got": "answered",
+      "answer": "Amine Gouiri scored the equalizing goal for Marseille at 02:26.",
+      "correct": true,
+      "mode": "llm",
+      "latency": 42.598
+     },
+     {
+      "lang": "fr",
+      "q": "Who scored the winner?",
+      "as_of": 210,
+      "expect": "answered",
+      "got": "answered",
+      "answer": "Ousmane Dembélé scored the winning goal for Paris Saint-Germain at 02:58.",
+      "correct": true,
+      "mode": "llm",
+      "latency": 43.968
+     },
+     {
+      "lang": "fr",
+      "q": "Did Mbappé play?",
+      "as_of": 210,
+      "expect": "not_mentioned",
+      "got": "not_mentioned",
+      "answer": "Mbappé was not mentioned in the commentary or provided setup; he is not listed in the Paris Saint-Germain lineup.",
+      "correct": true,
+      "mode": "llm",
+      "latency": 44.685
+     },
+     {
+      "lang": "it",
+      "q": "Who scored first?",
+      "as_of": 190,
+      "expect": "answered",
+      "got": "answered",
+      "answer": "Lautaro Martínez scored the first goal for Inter at 00:50.",
+      "correct": true,
+      "mode": "llm",
+      "latency": 61.984
+     },
+     {
+      "lang": "it",
+      "q": "Who took the penalty for Juventus?",
+      "as_of": 190,
+      "expect": "answered",
+      "got": "answered",
+      "answer": "Kenan Yıldız took the penalty for Juventus.",
+      "correct": true,
+      "mode": "llm",
+      "latency": 47.251
+     },
+     {
+      "lang": "it",
+      "q": "Who was sent off?",
+      "as_of": 190,
+      "expect": "answered",
+      "got": "answered",
+      "answer": "Federico Gatti (Juventus) was sent off in the 2nd half.",
+      "correct": true,
+      "mode": "llm",
+      "latency": 44.544
+     },
+     {
+      "lang": "it",
+      "q": "Has anyone been sent off?",
+      "as_of": 90,
+      "expect": "not_mentioned",
+      "got": "not_mentioned",
+      "answer": "No one has been sent off yet; the transcript only mentions a yellow card for Locatelli and no red cards have occurred up to 01:30.",
+      "correct": true,
+      "mode": "llm",
+      "latency": 57.38
+     },
+     {
+      "lang": "it",
+      "q": "How did Thuram score?",
+      "as_of": 190,
+      "expect": "answered",
+      "got": "answered",
+      "answer": "Thuram scored in the second half with a bicycle kick to make it 2-1 for Inter.",
+      "correct": true,
+      "mode": "llm",
+      "latency": 48.169
+     },
+     {
+      "lang": "it",
+      "q": "Did Juventus hit the woodwork?",
+      "as_of": 190,
+      "expect": "answered",
+      "got": "answered",
+      "answer": "Yes, Kenan Yıldız's shot from the penalty spot hit the post (woodwork) before becoming a goal.",
+      "correct": true,
+      "mode": "llm",
+      "latency": 45.971
+     },
+     {
+      "lang": "it",
+      "q": "Did Barella score?",
+      "as_of": 190,
+      "expect": "not_mentioned",
+      "got": "not_mentioned",
+      "answer": "Barella did not score; the goal was scored by Lautaro Martínez.",
+      "correct": true,
+      "mode": "llm",
+      "latency": 46.846
+     }
+    ]
+   }
+  },
+  "test": {
+   "languages": {
+    "ar": {
+     "lang": "ar",
+     "utterances": 11,
+     "sim_asr_wer": 0.03614457831325301,
+     "chrf_gold_plain": 37.82893015441318,
+     "chrf_gold_gloss": 65.48324179434853,
+     "chrf_asr_plain": 29.308476250817193,
+     "chrf_system": 58.037740283678204,
+     "bleu_gold_plain": 16.416242328415816,
+     "bleu_gold_gloss": 39.44915392795249,
+     "bleu_asr_plain": 4.257730910725882,
+     "bleu_system": 24.5699000469215,
+     "names_total": 18,
+     "names_raw": 0.9444444444444444,
+     "names_fixed": 1.0,
+     "names_en_plain": 0.16666666666666666,
+     "names_en": 1.0,
+     "true_fixes": 4,
+     "false_fixes": 0,
+     "mt_fallbacks": 0,
+     "strategies": {
+      "none": {
+       "chrf": 37.642245607838014,
+       "names_en": 0.6666666666666666
+      },
+      "latin": {
+       "chrf": 58.0933294527376,
+       "names_en": 1.0
+      },
+      "placeholder": {
+       "chrf": 58.037740283678204,
+       "names_en": 1.0
+      }
+     },
+     "t_correct_ms": 2.1398067474365234,
+     "t_mt_ms": 253.90219688415527,
+     "examples": [
+      {
+       "asr": "روبن نيفز يمرر لمالكم ومالكوم يراوغ سلطان الغنام",
+       "corrected": "روبن نيفيز يمرر لمالكوم ومالكوم يراوغ سلطان الغنام",
+       "plain_mt": "Robin Neves passes over your money and Malcolm is evasive of the Sultan of Ghana.",
+       "system": "Rúben Neves Passes to Malcom and Malcom evades Sultan Al-Ghannam",
+       "ref": "Rúben Neves passes to Malcom, and Malcom dribbles past Sultan Al-Ghannam."
+      },
+      {
+       "asr": "العرضيه جاءت من جواو كانسيلو على الجهه اليمنى",
+       "corrected": "العرضيه جاءت من كانسيلو على الجهه اليمنى",
+       "plain_mt": "The accident came from Joao Cancello on the right.",
+       "system": "Cross came from João Cancelo on the right.",
+       "ref": "The cross came from João Cancelo on the right."
+      },
+      {
+       "asr": "ضربه جزاء للهلال اينيغو مارتينيز يعرقل نونيز",
+       "corrected": "ضربه جزاء للهلال إينيغو مارتينيز يعرقل نونيز",
+       "plain_mt": "Hit him for the Enego Martinez, obstructing Nuñez.",
+       "system": "Penalty for Al Hilal Íñigo Martínez obstructs Núñez",
+       "ref": "Penalty to Al Hilal! Íñigo Martínez trips Núñez."
+      }
+     ],
+     "false_fix_examples": [],
+     "chrf_system_msa": 64.46005023567984,
+     "pipeline_chrf_system": 51.77946965900762,
+     "pipeline_bleu_system": 18.918377522831356,
+     "pipeline_cues": 23,
+     "pipeline_max_two_lines": true,
+     "pipeline_speed": 4.0,
+     "pipeline_correct_ms": 1.0,
+     "pipeline_mt_ms": 50.0,
+     "pipeline_mt_p95_ms": 126.0,
+     "audio_seconds": 152.151,
+     "wer_plain": 0.5060240963855421,
+     "cer_plain": 0.12524850894632206,
+     "rtf_plain": 0.30691918704312465,
+     "hyps_plain": [
+      "صافرت البداية في بيرب الرياب بين الال والنصف",
+      "روب النيذيز يمر لملكم وملكم يراؤي السلطان الغنان",
+      "تسديدة قوية من رونالد وبون يتصد ببراع.",
+      "بطاقة صفراء لبروزو فيتش بعد عقلة سالم الدوسري",
+      "قول نونيز يسجل برسية واحد صف للزعيم",
+      "العرضية جاءت من جواوه كنسيل على الجهة اليوم",
+      "التعادل للنصر سدعو معني يسدبدها في الزاوية واحد واحد",
+      "تبديل في الهلال يدخل مركز ليونارد بدلا من ملكوم",
+      "ضربة جزاء للهلال انبو مرتينيز يوارق لونونيز",
+      "ميلينك فتش سفيتش ينفذ ويسجل الهلال يتقدم اثنين وار",
+      "نهاية المبارا الهلال يفوز بيديوربي"
+     ],
+     "wer_plain_msa": 0.47058823529411764,
+     "wer_plain_gulf": 0.5625,
+     "wer_bias": 0.30120481927710846,
+     "cer_bias": 0.073558648111332,
+     "rtf_bias": 0.32568627891317636,
+     "hyps_bias": [
+      "صافرت البداية في بيرب الرياب بين الهلال والنصر",
+      "روبن نيفيز يمرر لمالكوم, ومالكوم يراؤي سلطان الغنام",
+      "تسديدة قوية من رونالدو وبونو يتصد ببراع",
+      "بطاقة صفراء لبروزوفيتش بعد عقلة سالم الدوسري",
+      "كول نونيز يسجل برسية واحد صف للزعيم",
+      "العرضية جاءت من جواو كنسيلو على الجهة اليوم",
+      "التعادل للنصر سدعو معني يسدبدها فيزاوية واحد واحد",
+      "تبديل في الهلال يدخل ماركوس ليوناردو بدلا من ملكوم",
+      "ضربة جزاء للهلال إينيغو مارتينيز يوارق لونونيز",
+      "ميلينكو فيتش, سافيتش ينفذ ويسجل, الهلال يتقدم اثنين وار",
+      "نهاية المبارا الهلال يفوز بيديوربي"
+     ],
+     "wer_bias_msa": 0.2549019607843137,
+     "wer_bias_gulf": 0.375,
+     "audio_names_raw": 0.2222222222222222,
+     "audio_names_bias": 0.8333333333333334,
+     "audio_names_fixed": 1.0,
+     "audio_names_en": 1.0,
+     "audio_chrf_offline": 54.41676909453882,
+     "audio_bleu_offline": 28.50491837235844,
+     "chrf_whisper": 19.26781393617382,
+     "bleu_whisper": 1.4001347639446873,
+     "whisper_examples": [
+      {
+       "ref": "Kick-off in the Riyadh derby between Al Hilal and Al Nassr.",
+       "whisper": "The beginning of the journey in the river of the river between the river and the middle",
+       "touchline": "The beginning whistled at Pirp the nigh between Al Hilal and Al Nassr"
+      },
+      {
+       "ref": "Rúben Neves passes to Malcom, and Malcom dribbles past Sultan Al-Ghannam.",
+       "whisper": "The Nathas Robb died for Malcom and Malcom sees the Sultan as his son",
+       "touchline": "Rúben Neves passes to Malcom, and Malcom sees Sultan Al-Ghannam"
+      },
+      {
+       "ref": "A powerful shot from Ronaldo, and Bounou saves brilliantly!",
+       "whisper": "A strong increase in Ronaldo and Bono is in a good mood.",
+       "touchline": "Shot is strong from Ronaldo and Bounou is repelled by a bounty."
+      }
+     ],
+     "asr_examples": [
+      {
+       "ref": "صافرة البداية في ديربي الرياض بين الهلال والنصر.",
+       "asr": "صافرت البداية في بيرب الرياب بين الهلال والنصر"
+      },
+      {
+       "ref": "روبن نيفيز يمرر لمالكوم، ومالكوم يراوغ سلطان الغنام.",
+       "asr": "روبن نيفيز يمرر لمالكوم, ومالكوم يراؤي سلطان الغنام"
+      },
+      {
+       "ref": "تسديدة قوية من رونالدو، وبونو يتصدى ببراعة!",
+       "asr": "تسديدة قوية من رونالدو وبونو يتصد ببراع"
+      },
+      {
+       "ref": "بطاقة صفراء لبروزوفيتش بعد عرقلة سالم الدوسري.",
+       "asr": "بطاقة صفراء لبروزوفيتش بعد عقلة سالم الدوسري"
+      }
+     ]
+    },
+    "de": {
+     "lang": "de",
+     "utterances": 11,
+     "sim_asr_wer": 0.09649122807017543,
+     "chrf_gold_plain": 49.73042060346583,
+     "chrf_gold_gloss": 59.74687929878111,
+     "chrf_asr_plain": 39.582184069599734,
+     "chrf_system": 53.592150240396045,
+     "bleu_gold_plain": 22.686160393199607,
+     "bleu_gold_gloss": 28.377093886409213,
+     "bleu_asr_plain": 9.255165683492049,
+     "bleu_system": 19.367866572544255,
+     "names_total": 19,
+     "names_raw": 0.47368421052631576,
+     "names_fixed": 0.7894736842105263,
+     "names_en_plain": 0.47368421052631576,
+     "names_en": 0.7894736842105263,
+     "true_fixes": 7,
+     "false_fixes": 0,
+     "mt_fallbacks": 0,
+     "strategies": {
+      "none": {
+       "chrf": 44.723207560248234,
+       "names_en": 0.7894736842105263
+      },
+      "latin": {
+       "chrf": 53.74760097745853,
+       "names_en": 0.7894736842105263
+      },
+      "placeholder": {
+       "chrf": 53.592150240396045,
+       "names_en": 0.7894736842105263
+      }
+     },
+     "t_correct_ms": 2.5861263275146484,
+     "t_mt_ms": 232.21802711486816,
+     "examples": [
+      {
+       "asr": "Gelbe Karte für Gwardiol, er hält Adejemi am Trikot fest.",
+       "corrected": "Gelbe Karte für Gvardiol, er hält Adeyemi am Trikot fest.",
+       "plain_mt": "Yellow card for Gwardiol, he's holding Adejemi on the jersey.",
+       "system": "Yellow card for Gvardiol, he great save Adeyemi fixed to the jersey.",
+       "ref": "Yellow card for Gvardiol, he holds Adeyemi by the shirt."
+      },
+      {
+       "asr": "Tor, Girassi köpft nach der Ecke von Brandt ein, eins zu null.",
+       "corrected": "Tor, Guirassy köpft nach der Ecke von Brandt ein, eins zu null.",
+       "plain_mt": "Tor, Girassi's headed for the corner of Brandt, one to zero.",
+       "system": "Goal, Guirassy is headed for the corner of Brandt, one to zero.",
+       "ref": "Goal! Guirassy heads in from Brandt's corner, one-nil."
+      },
+      {
+       "asr": "Doku tanzt Rierson aus und flankt, Schlotterbek klärt zur Ecke.",
+       "corrected": "Doku tanzt Ryerson aus und flankt, Schlotterbeck klärt zur Ecke.",
+       "plain_mt": "Doku dances out Rierson and flanks, Schlotterbek clears the corner.",
+       "system": "Doku dances out Ryerson and flanks, Schlotterbeck clears to the corner.",
+       "ref": "Doku dances past Ryerson and crosses, Schlotterbeck clears for a corner."
+      },
+      {
+       "asr": "Wechsel bei Dortmund, Bayer kommt für Girassi.",
+       "corrected": "Wechsel bei Dortmund, Bayer kommt für Guirassy.",
+       "plain_mt": "Change at Dortmund, Bayer comes for Girassi.",
+       "system": "Substitution at Dortmund, Bayer comes on Guirassy.",
+       "ref": "Substitution for Dortmund: Beier comes on for Guirassy."
+      }
+     ],
+     "false_fix_examples": [],
+     "pipeline_chrf_system": 50.59235542556165,
+     "pipeline_bleu_system": 19.361260449695365,
+     "pipeline_cues": 21,
+     "pipeline_max_two_lines": true,
+     "pipeline_speed": 4.0,
+     "pipeline_correct_ms": 1.0,
+     "pipeline_mt_ms": 55.0,
+     "pipeline_mt_p95_ms": 109.0,
+     "audio_seconds": 153.695,
+     "wer_plain": 0.2894736842105263,
+     "cer_plain": 0.09033280507131537,
+     "rtf_plain": 0.29503624604990014,
+     "hyps_plain": [
+      "Die Gelbewand bietet CityHub den ersten Ballbesitz.",
+      "Rodri verteilt die Bälle, fugen mit dem Steckpass auf Haarland.",
+      "Haaland zieht ab, aber Kuppel pariert mit dem Fuß.",
+      "Gelbe Karte für Guardiol, erhält er die Geniantrikofest.",
+      "Tor. Ihr Rassi köpft nach der Ecke von Brand 1, 1 zu 0.",
+      "Dokutanz reiessen aus und flankt, Schlotterbeck klärt zur Ecke.",
+      "Ausgleich für City. Haaland trifft aus kurzer Distanz, 1 zu 1.",
+      "Wechsel bei Dortmund, Bayern kommt für die Rassi.",
+      "Geldbrot für Rubendias nach dem zweiten Fall. City nur noch zu 10.",
+      "Tor für den BVB. Sabitzer mit einem Hammer in den Winkel, 2 zu 1.",
+      "Schluss Tiff. Dortmund schlägt City mit 2 -1."
+     ],
+     "wer_bias": 0.18421052631578946,
+     "cer_bias": 0.06656101426307448,
+     "rtf_bias": 0.3172627151227656,
+     "hyps_bias": [
+      "Die Geldewand spielt, City hat den ersten Ball besetzt.",
+      "Rodri verteilt die Bälle, Foden mit dem Steckpass auf Haaland.",
+      "Haaland zieht ab, aber Kubel pariert mit dem Fuß.",
+      "Gelbe Karte für Guardiola, erhält Adeyemi Antriko fest.",
+      "Toa. Guirassy köpft nach der Ecke von Brandt ein. 1 -0.",
+      "Doku -Tanz -Reyerson aus und flankt, Schlotterbeck klärt zur Ecke.",
+      "Ausgleich für City. Haaland trifft aus kurzer Distanz, 1 zu 1.",
+      "Wechsel bei Dortmund, Bayern kommt für Guirassy.",
+      "Gelb Rot für Rubendias nach dem zweiten Voll, City nur noch zu 10.",
+      "Tor für den BVB. Sabitzer mit einem Hammer in den Winkel, 2 -1.",
+      "Schlußtv, Dortmund, City mit 2 -1"
+     ],
+     "audio_names_raw": 0.47368421052631576,
+     "audio_names_bias": 0.7894736842105263,
+     "audio_names_fixed": 0.8947368421052632,
+     "audio_names_en": 0.8947368421052632,
+     "audio_chrf_offline": 47.06680899213122,
+     "audio_bleu_offline": 12.035790033401387,
+     "chrf_whisper": 36.28587350029074,
+     "bleu_whisper": 9.196936867818376,
+     "whisper_examples": [
+      {
+       "ref": "The Yellow Wall is shaking, City have the first possession.",
+       "whisper": "The Yellow Wall is available, City has the first ball possession.",
+       "touchline": "The Wall of Money is playing, City has taken the first ball."
+      },
+      {
+       "ref": "Rodri dictates play, Foden with the through ball to Haaland.",
+       "whisper": "Broodri distributes the balls, and the",
+       "touchline": "Rodri distributes the balls, Foden with the plug-in pass on Haaland."
+      },
+      {
+       "ref": "Haaland shoots, but Kobel saves with his foot!",
+       "whisper": "Haaland pulls off, but Kuppel pairs with the foot.",
+       "touchline": "Haaland pulls off, but Kobel great save with the foot."
+      }
+     ],
+     "asr_examples": [
+      {
+       "ref": "Die gelbe Wand bebt, City hat den ersten Ballbesitz.",
+       "asr": "Die Geldewand spielt, City hat den ersten Ball besetzt."
+      },
+      {
+       "ref": "Rodri verteilt die Bälle, Foden mit dem Steckpass auf Haaland.",
+       "asr": "Rodri verteilt die Bälle, Foden mit dem Steckpass auf Haaland."
+      },
+      {
+       "ref": "Haaland zieht ab, aber Kobel pariert mit dem Fuß!",
+       "asr": "Haaland zieht ab, aber Kubel pariert mit dem Fuß."
+      },
+      {
+       "ref": "Gelbe Karte für Gvardiol, er hält Adeyemi am Trikot fest.",
+       "asr": "Gelbe Karte für Guardiola, erhält Adeyemi Antriko fest."
+      }
+     ]
+    },
+    "es": {
+     "lang": "es",
+     "utterances": 13,
+     "sim_asr_wer": 0.10416666666666667,
+     "chrf_gold_plain": 44.285639594414775,
+     "chrf_gold_gloss": 51.656404617328576,
+     "chrf_asr_plain": 36.999451955557916,
+     "chrf_system": 45.85946952680846,
+     "bleu_gold_plain": 14.027627047145085,
+     "bleu_gold_gloss": 20.43613974388116,
+     "bleu_asr_plain": 11.31979344922826,
+     "bleu_system": 15.669384231703653,
+     "names_total": 19,
+     "names_raw": 0.3684210526315789,
+     "names_fixed": 0.8947368421052632,
+     "names_en_plain": 0.3157894736842105,
+     "names_en": 0.8947368421052632,
+     "true_fixes": 11,
+     "false_fixes": 0,
+     "mt_fallbacks": 0,
+     "strategies": {
+      "none": {
+       "chrf": 42.136109838187444,
+       "names_en": 0.8947368421052632
+      },
+      "latin": {
+       "chrf": 48.24559365803835,
+       "names_en": 0.8947368421052632
+      },
+      "placeholder": {
+       "chrf": 45.85946952680846,
+       "names_en": 0.8947368421052632
+      }
+     },
+     "t_correct_ms": 2.822399139404297,
+     "t_mt_ms": 231.12773895263672,
+     "examples": [
+      {
+       "asr": "Kimich cambia de orientación hacia Olís, que encara a Mendi.",
+       "corrected": "Kimmich cambia de orientación hacia Olise, que encara a Mendy.",
+       "plain_mt": "Kimich changes his orientation towards Olís, who faces Mendi.",
+       "system": "Kimmich changes orientation towards Olise, which faces Mendy.",
+       "ref": "Kimmich switches play to Olise, who takes on Mendy."
+      },
+      {
+       "asr": "Qué paradón de Courtoa, le saca la mano a Harry Kein.",
+       "corrected": "Qué paradón de Courtois, le saca la mano a Harry Kane.",
+       "plain_mt": "What a Courtoa stop, he takes out Harry Kein's hand.",
+       "system": "Courtois's great save, he takes the hand out of Harry Kane.",
+       "ref": "What a save from Courtois! He gets a hand to Harry Kane's effort."
+      },
+      {
+       "asr": "Amarilla para Upamekano por derribar a Vinicius en la contra.",
+       "corrected": "Amarilla para Upamecano por derribar a Vinícius en la contra.",
+       "plain_mt": "Yellow for Upamekano for knocking down Vinicius on the contra.",
+       "system": "Yellow card for Upamecano for knocking down Vinícius in counter-attack.",
+       "ref": "Yellow card for Upamecano for bringing down Vinícius on the counter."
+      },
+      {
+       "asr": "El centro lo puso Arda Guler desde la derecha, qué precisión.",
+       "corrected": "El centro lo puso Arda Güler desde la derecha, qué precisión.",
+       "plain_mt": "The center was placed by Arda Guler from the right, how accurate.",
+       "system": "The center put Arda Güler from the right, how accurate.",
+       "ref": "The cross came from Arda Güler on the right, what precision."
+      }
+     ],
+     "false_fix_examples": [],
+     "pipeline_chrf_system": 43.71921374456408,
+     "pipeline_bleu_system": 12.993725924289278,
+     "pipeline_cues": 25,
+     "pipeline_max_two_lines": true,
+     "pipeline_speed": 4.0,
+     "pipeline_correct_ms": 1.0,
+     "pipeline_mt_ms": 70.0,
+     "pipeline_mt_p95_ms": 154.0,
+     "audio_seconds": 181.791,
+     "wer_plain": 0.14583333333333334,
+     "cer_plain": 0.04660452729693742,
+     "rtf_plain": 0.30826688164942456,
+     "hyps_plain": [
+      "Noche de Champions en el Bernabéu, el Bayern mueve el balón.",
+      "Kimmich cambia de orientación hacia Olise, que encara a Mendee.",
+      "¿Qué para dónde corto es? Le saca la mano a Harry Kane.",
+      "amarilla para opamecano por derribar a vinicios en la contra",
+      "Gol. Bellingham remata de cabeza al primer palo, 1 -0.",
+      "El centro lo puso a Arda Guler desde la derecha. Que precisión.",
+      "Musiala se inventa un cañi y dispara, pero se va desviado.",
+      "Cambio en el Bayern, entran a Brice y retira a Olise.",
+      "Empata el Bayern. Kane aprovecha el rechazo y la mete uno a uno.",
+      "El bar revisa una posible mano de rudijer dentro del área.",
+      "No hay penalti, el árbitro mantiene su decisión y se sigue jugando.",
+      "Colazo de Valverde desde fuera del área. 2 -1 para el Madrid.",
+      "Final del partido, el Real Madrid se lleva la ida."
+     ],
+     "wer_bias": 0.13194444444444445,
+     "cer_bias": 0.0426098535286285,
+     "rtf_bias": 0.3283712069167292,
+     "hyps_bias": [
+      "Noche de Champions en el Bernabéu, el Bayern mueve el balón.",
+      "Kimmich cambia de orientación hacia Ulisse, que encara Mendy.",
+      "¿Qué para dónde corto es? Le saca la mano a Harry Kane.",
+      "Amarilla para Upamecano por derribar a Vinícius en la Contra.",
+      "Goal, Bellingham remata de cabeza al primer palo, 1 -0",
+      "El centro lo puso a Arda Guler desde la derecha. ¡Qué precisión!",
+      "Museala se inventa un cañi y dispara, pero se va desviado.",
+      "Cambio en el Bayern, entran a Brice y se retira a Ulisse.",
+      "Empata el Bayern. Kane aprovecha el rechazo y la mete uno a uno.",
+      "El bar revisa una posible mano de Rüdiger dentro del área.",
+      "No hay penalti, el árbitro mantiene su decisión y se sigue jugando.",
+      "Colazo de Valverde desde fuera del área, 2 -1 para el Madrid.",
+      "Final del partido, el Real Madrid se lleva la ida."
+     ],
+     "audio_names_raw": 0.6842105263157895,
+     "audio_names_bias": 0.6842105263157895,
+     "audio_names_fixed": 0.7894736842105263,
+     "audio_names_en": 0.7894736842105263,
+     "audio_chrf_offline": 42.879447401780304,
+     "audio_bleu_offline": 12.568703817606183,
+     "chrf_whisper": 37.95415054706974,
+     "bleu_whisper": 10.273998922549241,
+     "whisper_examples": [
+      {
+       "ref": "Champions League night at the Bernabéu, Bayern move the ball around.",
+       "whisper": "Champions League night in Bernabéu. Bayern move the ball.",
+       "touchline": "Champions night in Bernabéu, Bayern moves the ball."
+      },
+      {
+       "ref": "Kimmich switches play to Olise, who takes on Mendy.",
+       "whisper": "Kimmich changes direction to Olise, who faces Mendy.",
+       "touchline": "Kimmich changes orientation towards Ulisse, which faces Mendy."
+      },
+      {
+       "ref": "What a save from Courtois! He gets a hand to Harry Kane's effort.",
+       "whisper": "What for? Where do you cut? He takes Harry Kane's hand.",
+       "touchline": "What do I cut it for? He takes his hand out of Harry Kane."
+      }
+     ],
+     "asr_examples": [
+      {
+       "ref": "Noche de Champions en el Bernabéu, el Bayern mueve el balón.",
+       "asr": "Noche de Champions en el Bernabéu, el Bayern mueve el balón."
+      },
+      {
+       "ref": "Kimmich cambia de orientación hacia Olise, que encara a Mendy.",
+       "asr": "Kimmich cambia de orientación hacia Ulisse, que encara Mendy."
+      },
+      {
+       "ref": "¡Qué paradón de Courtois! Le saca la mano a Harry Kane.",
+       "asr": "¿Qué para dónde corto es? Le saca la mano a Harry Kane."
+      },
+      {
+       "ref": "Amarilla para Upamecano por derribar a Vinícius en la contra.",
+       "asr": "Amarilla para Upamecano por derribar a Vinícius en la Contra."
+      }
+     ]
+    },
+    "fr": {
+     "lang": "fr",
+     "utterances": 11,
+     "sim_asr_wer": 0.08080808080808081,
+     "chrf_gold_plain": 53.28054424293158,
+     "chrf_gold_gloss": 61.19251267312197,
+     "chrf_asr_plain": 45.52475334655143,
+     "chrf_system": 56.74068764930655,
+     "bleu_gold_plain": 33.14465568173665,
+     "bleu_gold_gloss": 35.55987899681862,
+     "bleu_asr_plain": 21.202979418297552,
+     "bleu_system": 30.579762423385898,
+     "names_total": 18,
+     "names_raw": 0.6666666666666666,
+     "names_fixed": 0.8888888888888888,
+     "names_en_plain": 0.5555555555555556,
+     "names_en": 0.8888888888888888,
+     "true_fixes": 5,
+     "false_fixes": 0,
+     "mt_fallbacks": 0,
+     "strategies": {
+      "none": {
+       "chrf": 47.66184143730268,
+       "names_en": 0.7222222222222222
+      },
+      "latin": {
+       "chrf": 51.87732837618761,
+       "names_en": 0.7777777777777778
+      },
+      "placeholder": {
+       "chrf": 56.74068764930655,
+       "names_en": 0.8888888888888888
+      }
+     },
+     "t_correct_ms": 4.912853240966797,
+     "t_mt_ms": 198.00901412963867,
+     "examples": [
+      {
+       "asr": "Salah accélère côté droit, Nouno Mendès le suit à la trace.",
+       "corrected": "Salah accélère côté droit, Nuno Mendes le suit à la trace.",
+       "plain_mt": "Salah accelerates on the right side, Nouno Mendes follows him.",
+       "system": "Salah accelerates on the right side, Nuno Mendes follows it on track.",
+       "ref": "Salah speeds up on the right, Nuno Mendes tracks him closely."
+      },
+      {
+       "asr": "Frappe de Soboslai, Chevalier capte sans problème.",
+       "corrected": "Frappe de Szoboszlai, Chevalier capte sans problème.",
+       "plain_mt": "Smack of Soboslai, Knight captures without problem.",
+       "system": "Hit Szoboszlai, Chevalier captures without problem.",
+       "ref": "Shot from Szoboszlai, Chevalier gathers it comfortably."
+      },
+      {
+       "asr": "Carton jaune pour Mac Alister, coupable d'un tacle en retard.",
+       "corrected": "Carton jaune pour Mac Allister, coupable d'un tacle en retard.",
+       "plain_mt": "Yellow card for Mac Alister, guilty of a late table.",
+       "system": "Yellow card for Mac Allister, guilty of a late tackle.",
+       "ref": "Yellow card for Mac Allister, guilty of a late tackle."
+      },
+      {
+       "asr": "Penalty pour Paris, Van Dyke fauche Kvaratskhélia.",
+       "corrected": "Penalty pour Paris, van Dijk fauche Kvaratskhelia.",
+       "plain_mt": "Penalty for Paris, Van Dyke fauche Kvaratskhélia.",
+       "system": "Penalty for Paris, van Dijk mauche Kvaratskhelia.",
+       "ref": "Penalty to Paris! Van Dijk scythes down Kvaratskhelia."
+      }
+     ],
+     "false_fix_examples": [],
+     "pipeline_chrf_system": 53.79865708412183,
+     "pipeline_bleu_system": 23.586974182161992,
+     "pipeline_cues": 24,
+     "pipeline_max_two_lines": true,
+     "pipeline_speed": 4.0,
+     "pipeline_correct_ms": 1.0,
+     "pipeline_mt_ms": 42.0,
+     "pipeline_mt_p95_ms": 109.0,
+     "audio_seconds": 148.759,
+     "wer_plain": 0.43434343434343436,
+     "cer_plain": 0.12886597938144329,
+     "rtf_plain": 0.3238208260626363,
+     "hyps_plain": [
+      "ambiance électrique au parc, l 'hiver pool donne le coup d 'envoi.",
+      "Cela accélère côté droit, Nuno Mendès le suit à la trace.",
+      "Frappe de saut bosseler, chevalier capte sans problème.",
+      "Couffrant pour Paris, Vitina le tire directement à côté.",
+      "GUT ! Doué -crochet de conatée et trompe à l 'isson, 1 à 0.",
+      "carton jaune pour macalister, coupable d 'un tac l 'en retard.",
+      "égalisation des Raises. Weirks reprend le centre de Freimpont.",
+      "changement à Liverpool et qui tiquait en place Isaac.",
+      "Penalty pour Paris. Van Dijkfosch -Pvaratskelia.",
+      "Dembélé transforme le pénalti en force, 2 à 1 pour Paris.",
+      "Fin du match, Paris s 'impose de but 1."
+     ],
+     "wer_bias": 0.24242424242424243,
+     "cer_bias": 0.06529209621993128,
+     "rtf_bias": 0.3444055318856439,
+     "hyps_bias": [
+      "Ambiance électrique au parc, Liverpool donne le coup d 'envoi.",
+      "Salah accélère côté droit, Nuno Mendes le suit à la trace",
+      "Frappe de Szoboszlai, Chevalier -Cap, sans problème.",
+      "Couffran pour Paris, Vitinha le tire directement, à côté",
+      "Guth, Doué -Crochette, Konaté et Trompe -Alisson, 1 -0",
+      "Carton jaune pour Mac Allister, coupable d 'un tackle en retard.",
+      "Egalisation des Raises Wirtz reprend le centre de Frimpong",
+      "Changement à Liverpool et Kittiker en place Isak",
+      "Penalti pour Paris, van Dijkfosch, Kvaratskhelia",
+      "Dembélé transforme le pénalti en force, 2 -1 pour Paris.",
+      "Fin du match, Paris s 'impose de but 1."
+     ],
+     "audio_names_raw": 0.2777777777777778,
+     "audio_names_bias": 0.9444444444444444,
+     "audio_names_fixed": 0.9444444444444444,
+     "audio_names_en": 0.9444444444444444,
+     "audio_chrf_offline": 48.15478539988293,
+     "audio_bleu_offline": 26.555257270379123,
+     "chrf_whisper": 28.18996906315101,
+     "bleu_whisper": 4.17432236843863,
+     "whisper_examples": [
+      {
+       "ref": "Electric atmosphere at the Parc, Liverpool kick off.",
+       "whisper": "Electric air in the park, winter is giving the blow to the send.",
+       "touchline": "Electric atmosphere at the park, Liverpool kicks off."
+      },
+      {
+       "ref": "Salah speeds up on the right, Nuno Mendes tracks him closely.",
+       "whisper": "Salah accelerates right side, Nuno Mendes follows him on the track.",
+       "touchline": "Salah accelerates right side, Nuno Mendes follows it on track"
+      },
+      {
+       "ref": "Shot from Szoboszlai, Chevalier gathers it comfortably.",
+       "whisper": "Soposley's hit, the horseman captures without any problems.",
+       "touchline": "Hit Szoboszlai, Chevalier -Cap, no problem."
+      }
+     ],
+     "asr_examples": [
+      {
+       "ref": "Ambiance électrique au Parc, Liverpool donne le coup d'envoi.",
+       "asr": "Ambiance électrique au parc, Liverpool donne le coup d 'envoi."
+      },
+      {
+       "ref": "Salah accélère côté droit, Nuno Mendes le suit à la trace.",
+       "asr": "Salah accélère côté droit, Nuno Mendes le suit à la trace"
+      },
+      {
+       "ref": "Frappe de Szoboszlai, Chevalier capte sans problème.",
+       "asr": "Frappe de Szoboszlai, Chevalier -Cap, sans problème."
+      },
+      {
+       "ref": "Coup franc pour Paris, Vitinha le tire directement, à côté !",
+       "asr": "Couffran pour Paris, Vitinha le tire directement, à côté"
+      }
+     ]
+    },
+    "it": {
+     "lang": "it",
+     "utterances": 11,
+     "sim_asr_wer": 0.09009009009009009,
+     "chrf_gold_plain": 48.17520607191052,
+     "chrf_gold_gloss": 54.92480606706431,
+     "chrf_asr_plain": 40.05997140001949,
+     "chrf_system": 51.76790336559144,
+     "bleu_gold_plain": 17.25684210002839,
+     "bleu_gold_gloss": 28.875717557647825,
+     "bleu_asr_plain": 10.715257974171989,
+     "bleu_system": 22.328370652037027,
+     "names_total": 19,
+     "names_raw": 0.47368421052631576,
+     "names_fixed": 1.0,
+     "names_en_plain": 0.47368421052631576,
+     "names_en": 1.0,
+     "true_fixes": 10,
+     "false_fixes": 0,
+     "mt_fallbacks": 0,
+     "strategies": {
+      "none": {
+       "chrf": 44.9127409764538,
+       "names_en": 1.0
+      },
+      "latin": {
+       "chrf": 51.92121784346435,
+       "names_en": 1.0
+      },
+      "placeholder": {
+       "chrf": 51.76790336559144,
+       "names_en": 1.0
+      }
+     },
+     "t_correct_ms": 2.3555755615234375,
+     "t_mt_ms": 315.33360481262207,
+     "examples": [
+      {
+       "asr": "Modric illumina per Leao, che punta Calulu sulla fascia.",
+       "corrected": "Modrić illumina per Leão, che punta Kalulu sulla fascia.",
+       "plain_mt": "Modric lights up for Leao, who points Calulu on the band.",
+       "system": "Modrić illuminates for Leão, which points Kalulu on the band.",
+       "ref": "Modrić finds Leão, who runs at Kalulu down the wing."
+      },
+      {
+       "asr": "Cross di Leao, colpo di testa di Gimenez, para Di Gregorio.",
+       "corrected": "Cross di Leão, colpo di testa di Giménez, para Di Gregorio.",
+       "plain_mt": "Leao's cross, Gimenez's head shot, para Di Gregorio.",
+       "system": "Cross of Leão, header of Giménez, para Di Gregorio.",
+       "ref": "Cross from Leão, header from Giménez, saved by Di Gregorio!"
+      },
+      {
+       "asr": "Giallo per Tomori, intervento in ritardo su Yildiz.",
+       "corrected": "Giallo per Tomori, intervento in ritardo su Yıldız.",
+       "plain_mt": "Yellow for Tomori, late surgery on Yildiz.",
+       "system": "Yellow card for Tomori, late intervention on Yıldız.",
+       "ref": "Yellow card for Tomori, a late challenge on Yıldız."
+      },
+      {
+       "asr": "Gol della Juventus, Vlaovic di sinistro sotto la traversa, zero a uno.",
+       "corrected": "Gol della Juventus, Vlahović di sinistro sotto la traversa, zero a uno.",
+       "plain_mt": "Juventus goal, left Vlaovic under the cross, zero to one.",
+       "system": "Goal of Juventus, left Vlahović under the cross, zero to one.",
+       "ref": "Juventus goal! Vlahović with his left foot under the crossbar, nil-one."
+      }
+     ],
+     "false_fix_examples": [],
+     "pipeline_chrf_system": 50.1557818926095,
+     "pipeline_bleu_system": 19.556425316996382,
+     "pipeline_cues": 22,
+     "pipeline_max_two_lines": true,
+     "pipeline_speed": 4.0,
+     "pipeline_correct_ms": 1.0,
+     "pipeline_mt_ms": 60.0,
+     "pipeline_mt_p95_ms": 119.0,
+     "audio_seconds": 150.583,
+     "wer_plain": 0.2702702702702703,
+     "cer_plain": 0.09523809523809523,
+     "rtf_plain": 0.3152193113397844,
+     "hyps_plain": [
+      "Si parte a San Siro, primo pallone per i rossoneri.",
+      "Modrici Illumina Per Le Aux che punta calulo sulla fascia.",
+      "Cross di Liao colpo di testa di Jiménez, parati Gregorio.",
+      "giallo per tomori, intervento in ritardo su y ld z",
+      "Gold e la Juventus. Vlaovic di sinistro sotto la traversa, 0 a 1.",
+      "Pulisic si accentra e calcia, palla di poco al lato.",
+      "Pareggio del Milan. Rabio inserisce Rabio inserisce Rhabio inserisce",
+      "Sostituzione per la Juve. Entra a openda al posto di Blaovic.",
+      "Rigore per i Milan. Gatti trattiene le au in area.",
+      "Pulisic dal dischetto, goal. Milan in vantaggio 2 a 1.",
+      "Triplice fischio, il Milan vince la sfida contro la Juventus."
+     ],
+     "wer_bias": 0.15315315315315314,
+     "cer_bias": 0.06896551724137931,
+     "rtf_bias": 0.3996343223114925,
+     "hyps_bias": [
+      "Si parte a San Siro, primo pallone per i rossoneri.",
+      "Modrici Illumina per Leão, che punta Kalulu sulla fascia.",
+      "Cross di Leão, colpo di testa di Giménez, Paradi Gregorio",
+      "Giallo per Tomori, Intervento in ritardo su YLDZ",
+      "Gold e la Juventus, Vlahović di sinistro sotto la traversa, 0 -1",
+      "Pulisic si accentra e calcia, palla di poco al lato.",
+      "Pareggio del Milan, Rabiot inserisce Pareggio del Milan, Rabiot inserisce Una una.",
+      "Sostituzione per la Juve, entra Openda al posto di Vlahović.",
+      "Rigore per i Milan, Gatti trattiene Leão in area.",
+      "Pulisic dal dischetto, Cole, Milan in vantaggio 2 -1",
+      "Triplice Fischio, Il Milan vince la sfida contro la Juventus"
+     ],
+     "audio_names_raw": 0.3684210526315789,
+     "audio_names_bias": 0.8421052631578947,
+     "audio_names_fixed": 0.9473684210526315,
+     "audio_names_en": 0.9473684210526315,
+     "audio_chrf_offline": 44.46386055787836,
+     "audio_bleu_offline": 14.738478981307098,
+     "chrf_whisper": 34.050705475364865,
+     "bleu_whisper": 5.407698485155007,
+     "whisper_examples": [
+      {
+       "ref": "We're under way at San Siro, first touch for the Rossoneri.",
+       "whisper": "They leave for San Siro, the first ball for the Rosso Neri.",
+       "touchline": "We leave in San Siro, the first ball for AC Milan."
+      },
+      {
+       "ref": "Modrić finds Leão, who runs at Kalulu down the wing.",
+       "whisper": "The bright moonlit nightingale that lights up the moon on the face.",
+       "touchline": "Modrić Lights for Leão, which points Kalulu on the band."
+      },
+      {
+       "ref": "Cross from Leão, header from Giménez, saved by Di Gregorio!",
+       "whisper": "Cross d 'Ileau, hit by Gemenez head, parade Gregorio.",
+       "touchline": "Cross of Leão, header of Giménez, Di Gregorio"
+      }
+     ],
+     "asr_examples": [
+      {
+       "ref": "Si parte a San Siro, primo pallone per i rossoneri.",
+       "asr": "Si parte a San Siro, primo pallone per i rossoneri."
+      },
+      {
+       "ref": "Modrić illumina per Leão, che punta Kalulu sulla fascia.",
+       "asr": "Modrici Illumina per Leão, che punta Kalulu sulla fascia."
+      },
+      {
+       "ref": "Cross di Leão, colpo di testa di Giménez, para Di Gregorio!",
+       "asr": "Cross di Leão, colpo di testa di Giménez, Paradi Gregorio"
+      },
+      {
+       "ref": "Giallo per Tomori, intervento in ritardo su Yıldız.",
+       "asr": "Giallo per Tomori, Intervento in ritardo su YLDZ"
+      }
+     ]
+    }
+   },
+   "rag": {
+    "n": 31,
+    "mode": "offline",
+    "llm_answers": 0,
+    "llm_model": "gemini-3.5-flash",
+    "accuracy": 0.8709677419354839,
+    "answer_accuracy": 0.8095238095238095,
+    "abstain_recall": 1.0,
+    "false_answer_rate": 0.0,
+    "median_latency": 0.479,
+    "rows": [
+     {
+      "lang": "ar",
+      "q": "Who scored first?",
+      "as_of": 160,
+      "expect": "answered",
+      "got": "partial",
+      "answer": "Goal by Darwin Núñez (Al Hilal) at 00:52. The commentator: \"Goal Núñez scores Chair one-nil Al Hilal\" 3 so far.",
+      "correct": true,
+      "mode": "offline",
+      "latency": 0.494
+     },
+     {
+      "lang": "ar",
+      "q": "Who equalised for Al Nassr?",
+      "as_of": 160,
+      "expect": "answered",
+      "got": "partial",
+      "answer": "Goal by Sadio Mané (Al Nassr) at 01:24. The commentator: \"Equaliser for victory Sadio Mané to pay in top corner 1\"",
+      "correct": true,
+      "mode": "offline",
+      "latency": 0.479
+     },
+     {
+      "lang": "ar",
+      "q": "Who took the penalty?",
+      "as_of": 160,
+      "expect": "answered",
+      "got": "partial",
+      "answer": "The penalty at 01:56 was followed by a goal by Sergej Milinković-Savić at 02:10. The commentator: \"Sergej Milinković-Savić executes scores Al Hilal takes the lead two-one\"",
+      "correct": true,
+      "mode": "offline",
+      "latency": 0.518
+     },
+     {
+      "lang": "ar",
+      "q": "Who got a yellow card?",
+      "as_of": 160,
+      "expect": "answered",
+      "got": "partial",
+      "answer": "Yellow card by Marcelo Brozović (Al Nassr) at 00:38. The commentator: \"Yellow card for Brozović after foul Salem Al-Dawsari\"",
+      "correct": true,
+      "mode": "offline",
+      "latency": 0.476
+     },
+     {
+      "lang": "ar",
+      "q": "Has there been a penalty?",
+      "as_of": 100,
+      "expect": "not_mentioned",
+      "got": "not_mentioned",
+      "answer": "No penalty has been mentioned in the commentary so far (up to 01:40).",
+      "correct": true,
+      "mode": "offline",
+      "latency": 0.554
+     },
+     {
+      "lang": "ar",
+      "q": "Did Ronaldo score?",
+      "as_of": 160,
+      "expect": "not_mentioned",
+      "got": "not_mentioned",
+      "answer": "No goal for Cristiano Ronaldo has been mentioned in the commentary so far (up to 02:40).",
+      "correct": true,
+      "mode": "offline",
+      "latency": 0.491
+     },
+     {
+      "lang": "de",
+      "q": "Who scored first?",
+      "as_of": 160,
+      "expect": "answered",
+      "got": "partial",
+      "answer": "Goal by Serhou Guirassy (Borussia Dortmund) at 00:52. The commentator: \"Goal, Guirassy is headed for the corner of Brandt, one to zero.\" 3 so far.",
+      "correct": true,
+      "mode": "offline",
+      "latency": 0.547
+     },
+     {
+      "lang": "de",
+      "q": "Who equalised for City?",
+      "as_of": 160,
+      "expect": "answered",
+      "got": "partial",
+      "answer": "Goal (Manchester City) at 01:24. The commentator: \"Equaliser for City, Holland meets from a short distance, one to one.\"",
+      "correct": false,
+      "mode": "offline",
+      "latency": 0.859
+     },
+     {
+      "lang": "de",
+      "q": "Who was sent off?",
+      "as_of": 160,
+      "expect": "answered",
+      "got": "partial",
+      "answer": "Red card by Rúben Dias (Manchester City) at 01:56. The commentator: \"Second yellow card for Rúben Dias after the second foul, City only to tent.\"",
+      "correct": true,
+      "mode": "offline",
+      "latency": 3.529
+     },
+     {
+      "lang": "de",
+      "q": "Who scored the winning goal?",
+      "as_of": 160,
+      "expect": "answered",
+      "got": "partial",
+      "answer": "Goal by Marcel Sabitzer (Borussia Dortmund) at 02:12. The commentator: \"Goal for BVB, Sabitzer with a thunderous strike in the top corner, two to one.\" 3 so far.",
+      "correct": true,
+      "mode": "offline",
+      "latency": 0.499
+     },
+     {
+      "lang": "de",
+      "q": "Has anyone been sent off?",
+      "as_of": 100,
+      "expect": "not_mentioned",
+      "got": "not_mentioned",
+      "answer": "No red card has been mentioned in the commentary so far (up to 01:40).",
+      "correct": true,
+      "mode": "offline",
+      "latency": 0.534
+     },
+     {
+      "lang": "de",
+      "q": "Did Foden score?",
+      "as_of": 160,
+      "expect": "not_mentioned",
+      "got": "not_mentioned",
+      "answer": "No goal for Phil Foden has been mentioned in the commentary so far (up to 02:40).",
+      "correct": true,
+      "mode": "offline",
+      "latency": 0.577
+     },
+     {
+      "lang": "es",
+      "q": "Who scored first?",
+      "as_of": 190,
+      "expect": "answered",
+      "got": "partial",
+      "answer": "Goal at 00:54. The commentator: \"Goal, Belingan tops near post, one to zero.\" 3 so far.",
+      "correct": false,
+      "mode": "offline",
+      "latency": 0.468
+     },
+     {
+      "lang": "es",
+      "q": "Who equalised for Bayern?",
+      "as_of": 190,
+      "expect": "answered",
+      "got": "partial",
+      "answer": "Goal (FC Bayern München) at 01:56. The commentator: \"Equaliser Bayern, Kein takes advantage of rebound and fires it, one by one.\"",
+      "correct": false,
+      "mode": "offline",
+      "latency": 0.459
+     },
+     {
+      "lang": "es",
+      "q": "Was there a penalty?",
+      "as_of": 190,
+      "expect": "answered",
+      "got": "partial",
+      "answer": "Penalty at 02:26. The commentator: \"There is no penalty, the referee maintains its decision and continues to play.\"",
+      "correct": true,
+      "mode": "offline",
+      "latency": 0.399
+     },
+     {
+      "lang": "es",
+      "q": "Who got a yellow card?",
+      "as_of": 190,
+      "expect": "answered",
+      "got": "partial",
+      "answer": "Yellow card by Dayot Upamecano (FC Bayern München) at 00:40. The commentator: \"Yellow card for Upamecano for knocking down Vinícius in counter-attack.\"",
+      "correct": true,
+      "mode": "offline",
+      "latency": 0.427
+     },
+     {
+      "lang": "es",
+      "q": "Who scored the winner?",
+      "as_of": 190,
+      "expect": "answered",
+      "got": "partial",
+      "answer": "Goal by Federico Valverde (Real Madrid) at 02:40. The commentator: \"Valverde stunning goal from outside the area, two to one for Madrid.\" 3 so far.",
+      "correct": true,
+      "mode": "offline",
+      "latency": 0.387
+     },
+     {
+      "lang": "es",
+      "q": "Has anyone scored?",
+      "as_of": 45,
+      "expect": "not_mentioned",
+      "got": "not_mentioned",
+      "answer": "No goal has been mentioned in the commentary so far (up to 00:45).",
+      "correct": true,
+      "mode": "offline",
+      "latency": 0.535
+     },
+     {
+      "lang": "es",
+      "q": "Did Mbappé score?",
+      "as_of": 190,
+      "expect": "not_mentioned",
+      "got": "not_mentioned",
+      "answer": "No goal for Kylian Mbappé has been mentioned in the commentary so far (up to 03:10).",
+      "correct": true,
+      "mode": "offline",
+      "latency": 0.433
+     },
+     {
+      "lang": "fr",
+      "q": "Who scored first?",
+      "as_of": 155,
+      "expect": "answered",
+      "got": "partial",
+      "answer": "Goal by Désiré Doué (Paris Saint-Germain) at 00:52. The commentator: \"Goal, Doué chew Konaté and trumpet Alisson, one to zero.\" 2 so far.",
+      "correct": true,
+      "mode": "offline",
+      "latency": 0.578
+     },
+     {
+      "lang": "fr",
+      "q": "Who equalised for Liverpool?",
+      "as_of": 155,
+      "expect": "answered",
+      "got": "partial",
+      "answer": "Goal by Jeremie Frimpong (Liverpool) at 01:22. The commentator: \"Equaliser of the Reds, Wirz takes over cross from Frimpong.\"",
+      "correct": false,
+      "mode": "offline",
+      "latency": 0.425
+     },
+     {
+      "lang": "fr",
+      "q": "Who took the penalty?",
+      "as_of": 155,
+      "expect": "answered",
+      "got": "partial",
+      "answer": "No, no goal is reported straight after the penalty at 01:54. Next, the commentator said: \"Dembélé transforms the penalty into a force, two by one for Paris.\"",
+      "correct": true,
+      "mode": "offline",
+      "latency": 0.443
+     },
+     {
+      "lang": "fr",
+      "q": "Who was booked?",
+      "as_of": 155,
+      "expect": "answered",
+      "got": "partial",
+      "answer": "Yellow card by Alexis Mac Allister (Liverpool) at 01:08. The commentator: \"Yellow card for Mac Allister, guilty of a late tackle.\"",
+      "correct": true,
+      "mode": "offline",
+      "latency": 0.423
+     },
+     {
+      "lang": "fr",
+      "q": "Has there been a penalty?",
+      "as_of": 100,
+      "expect": "not_mentioned",
+      "got": "not_mentioned",
+      "answer": "No penalty has been mentioned in the commentary so far (up to 01:40).",
+      "correct": true,
+      "mode": "offline",
+      "latency": 0.464
+     },
+     {
+      "lang": "fr",
+      "q": "Did Salah score?",
+      "as_of": 155,
+      "expect": "not_mentioned",
+      "got": "not_mentioned",
+      "answer": "No goal for Mohamed Salah has been mentioned in the commentary so far (up to 02:35).",
+      "correct": true,
+      "mode": "offline",
+      "latency": 0.478
+     },
+     {
+      "lang": "it",
+      "q": "Who scored first?",
+      "as_of": 155,
+      "expect": "answered",
+      "got": "partial",
+      "answer": "Goal by Dušan Vlahović (Juventus) at 00:52. The commentator: \"Goal of Juventus, left Vlahović under the cross, zero to one.\" 3 so far.",
+      "correct": true,
+      "mode": "offline",
+      "latency": 0.933
+     },
+     {
+      "lang": "it",
+      "q": "Who equalised for Milan?",
+      "as_of": 155,
+      "expect": "answered",
+      "got": "partial",
+      "answer": "Goal by Adrien Rabiot (AC Milan) at 01:22. The commentator: \"Equaliser of Milan, Rabiot inserts and beats Di Gregorio, one-all.\" 2 so far.",
+      "correct": true,
+      "mode": "offline",
+      "latency": 0.499
+     },
+     {
+      "lang": "it",
+      "q": "Who took the penalty?",
+      "as_of": 155,
+      "expect": "answered",
+      "got": "partial",
+      "answer": "The penalty at 01:54 was followed by a goal by Christian Pulisic at 02:08. The commentator: \"Pulisic from the spot, goal, Milan ahead two-one.\"",
+      "correct": true,
+      "mode": "offline",
+      "latency": 0.485
+     },
+     {
+      "lang": "it",
+      "q": "Who got a yellow card?",
+      "as_of": 155,
+      "expect": "answered",
+      "got": "partial",
+      "answer": "Yellow card by Fikayo Tomori (AC Milan) at 00:38. The commentator: \"Yellow card for Tomori, late intervention on Yıldız.\"",
+      "correct": true,
+      "mode": "offline",
+      "latency": 0.415
+     },
+     {
+      "lang": "it",
+      "q": "Was there a penalty?",
+      "as_of": 100,
+      "expect": "not_mentioned",
+      "got": "not_mentioned",
+      "answer": "No penalty has been mentioned in the commentary so far (up to 01:40).",
+      "correct": true,
+      "mode": "offline",
+      "latency": 0.415
+     },
+     {
+      "lang": "it",
+      "q": "Did Leão score?",
+      "as_of": 155,
+      "expect": "not_mentioned",
+      "got": "not_mentioned",
+      "answer": "No goal for Rafael Leão has been mentioned in the commentary so far (up to 02:35).",
+      "correct": true,
+      "mode": "offline",
+      "latency": 0.384
+     }
+    ]
+   },
+   "rag_offline": {
+    "n": 31,
+    "mode": "offline",
+    "llm_answers": 0,
+    "llm_model": null,
+    "accuracy": 0.8709677419354839,
+    "answer_accuracy": 0.8095238095238095,
+    "abstain_recall": 1.0,
+    "false_answer_rate": 0.0,
+    "median_latency": 0.014,
+    "rows": [
+     {
+      "lang": "ar",
+      "q": "Who scored first?",
+      "as_of": 160,
+      "expect": "answered",
+      "got": "partial",
+      "answer": "Goal by Darwin Núñez (Al Hilal) at 00:52. The commentator: \"Goal Núñez scores Chair one-nil Al Hilal\" 3 so far.",
+      "correct": true,
+      "mode": "offline",
+      "latency": 0.073
+     },
+     {
+      "lang": "ar",
+      "q": "Who equalised for Al Nassr?",
+      "as_of": 160,
+      "expect": "answered",
+      "got": "partial",
+      "answer": "Goal by Sadio Mané (Al Nassr) at 01:24. The commentator: \"Equaliser for victory Sadio Mané to pay in top corner 1\"",
+      "correct": true,
+      "mode": "offline",
+      "latency": 0.013
+     },
+     {
+      "lang": "ar",
+      "q": "Who took the penalty?",
+      "as_of": 160,
+      "expect": "answered",
+      "got": "partial",
+      "answer": "The penalty at 01:56 was followed by a goal by Sergej Milinković-Savić at 02:10. The commentator: \"Sergej Milinković-Savić executes scores Al Hilal takes the lead two-one\"",
+      "correct": true,
+      "mode": "offline",
+      "latency": 0.013
+     },
+     {
+      "lang": "ar",
+      "q": "Who got a yellow card?",
+      "as_of": 160,
+      "expect": "answered",
+      "got": "partial",
+      "answer": "Yellow card by Marcelo Brozović (Al Nassr) at 00:38. The commentator: \"Yellow card for Brozović after foul Salem Al-Dawsari\"",
+      "correct": true,
+      "mode": "offline",
+      "latency": 0.018
+     },
+     {
+      "lang": "ar",
+      "q": "Has there been a penalty?",
+      "as_of": 100,
+      "expect": "not_mentioned",
+      "got": "not_mentioned",
+      "answer": "No penalty has been mentioned in the commentary so far (up to 01:40).",
+      "correct": true,
+      "mode": "offline",
+      "latency": 0.014
+     },
+     {
+      "lang": "ar",
+      "q": "Did Ronaldo score?",
+      "as_of": 160,
+      "expect": "not_mentioned",
+      "got": "not_mentioned",
+      "answer": "No goal for Cristiano Ronaldo has been mentioned in the commentary so far (up to 02:40).",
+      "correct": true,
+      "mode": "offline",
+      "latency": 0.01
+     },
+     {
+      "lang": "de",
+      "q": "Who scored first?",
+      "as_of": 160,
+      "expect": "answered",
+      "got": "partial",
+      "answer": "Goal by Serhou Guirassy (Borussia Dortmund) at 00:52. The commentator: \"Goal, Guirassy is headed for the corner of Brandt, one to zero.\" 3 so far.",
+      "correct": true,
+      "mode": "offline",
+      "latency": 0.013
+     },
+     {
+      "lang": "de",
+      "q": "Who equalised for City?",
+      "as_of": 160,
+      "expect": "answered",
+      "got": "partial",
+      "answer": "Goal (Manchester City) at 01:24. The commentator: \"Equaliser for City, Holland meets from a short distance, one to one.\"",
+      "correct": false,
+      "mode": "offline",
+      "latency": 0.011
+     },
+     {
+      "lang": "de",
+      "q": "Who was sent off?",
+      "as_of": 160,
+      "expect": "answered",
+      "got": "partial",
+      "answer": "Red card by Rúben Dias (Manchester City) at 01:56. The commentator: \"Second yellow card for Rúben Dias after the second foul, City only to tent.\"",
+      "correct": true,
+      "mode": "offline",
+      "latency": 0.019
+     },
+     {
+      "lang": "de",
+      "q": "Who scored the winning goal?",
+      "as_of": 160,
+      "expect": "answered",
+      "got": "partial",
+      "answer": "Goal by Marcel Sabitzer (Borussia Dortmund) at 02:12. The commentator: \"Goal for BVB, Sabitzer with a thunderous strike in the top corner, two to one.\" 3 so far.",
+      "correct": true,
+      "mode": "offline",
+      "latency": 0.014
+     },
+     {
+      "lang": "de",
+      "q": "Has anyone been sent off?",
+      "as_of": 100,
+      "expect": "not_mentioned",
+      "got": "not_mentioned",
+      "answer": "No red card has been mentioned in the commentary so far (up to 01:40).",
+      "correct": true,
+      "mode": "offline",
+      "latency": 0.011
+     },
+     {
+      "lang": "de",
+      "q": "Did Foden score?",
+      "as_of": 160,
+      "expect": "not_mentioned",
+      "got": "not_mentioned",
+      "answer": "No goal for Phil Foden has been mentioned in the commentary so far (up to 02:40).",
+      "correct": true,
+      "mode": "offline",
+      "latency": 0.012
+     },
+     {
+      "lang": "es",
+      "q": "Who scored first?",
+      "as_of": 190,
+      "expect": "answered",
+      "got": "partial",
+      "answer": "Goal at 00:54. The commentator: \"Goal, Belingan tops near post, one to zero.\" 3 so far.",
+      "correct": false,
+      "mode": "offline",
+      "latency": 0.019
+     },
+     {
+      "lang": "es",
+      "q": "Who equalised for Bayern?",
+      "as_of": 190,
+      "expect": "answered",
+      "got": "partial",
+      "answer": "Goal (FC Bayern München) at 01:56. The commentator: \"Equaliser Bayern, Kein takes advantage of rebound and fires it, one by one.\"",
+      "correct": false,
+      "mode": "offline",
+      "latency": 0.018
+     },
+     {
+      "lang": "es",
+      "q": "Was there a penalty?",
+      "as_of": 190,
+      "expect": "answered",
+      "got": "partial",
+      "answer": "Penalty at 02:26. The commentator: \"There is no penalty, the referee maintains its decision and continues to play.\"",
+      "correct": true,
+      "mode": "offline",
+      "latency": 0.017
+     },
+     {
+      "lang": "es",
+      "q": "Who got a yellow card?",
+      "as_of": 190,
+      "expect": "answered",
+      "got": "partial",
+      "answer": "Yellow card by Dayot Upamecano (FC Bayern München) at 00:40. The commentator: \"Yellow card for Upamecano for knocking down Vinícius in counter-attack.\"",
+      "correct": true,
+      "mode": "offline",
+      "latency": 0.024
+     },
+     {
+      "lang": "es",
+      "q": "Who scored the winner?",
+      "as_of": 190,
+      "expect": "answered",
+      "got": "partial",
+      "answer": "Goal by Federico Valverde (Real Madrid) at 02:40. The commentator: \"Valverde stunning goal from outside the area, two to one for Madrid.\" 3 so far.",
+      "correct": true,
+      "mode": "offline",
+      "latency": 0.017
+     },
+     {
+      "lang": "es",
+      "q": "Has anyone scored?",
+      "as_of": 45,
+      "expect": "not_mentioned",
+      "got": "not_mentioned",
+      "answer": "No goal has been mentioned in the commentary so far (up to 00:45).",
+      "correct": true,
+      "mode": "offline",
+      "latency": 0.018
+     },
+     {
+      "lang": "es",
+      "q": "Did Mbappé score?",
+      "as_of": 190,
+      "expect": "not_mentioned",
+      "got": "not_mentioned",
+      "answer": "No goal for Kylian Mbappé has been mentioned in the commentary so far (up to 03:10).",
+      "correct": true,
+      "mode": "offline",
+      "latency": 0.017
+     },
+     {
+      "lang": "fr",
+      "q": "Who scored first?",
+      "as_of": 155,
+      "expect": "answered",
+      "got": "partial",
+      "answer": "Goal by Désiré Doué (Paris Saint-Germain) at 00:52. The commentator: \"Goal, Doué chew Konaté and trumpet Alisson, one to zero.\" 2 so far.",
+      "correct": true,
+      "mode": "offline",
+      "latency": 0.017
+     },
+     {
+      "lang": "fr",
+      "q": "Who equalised for Liverpool?",
+      "as_of": 155,
+      "expect": "answered",
+      "got": "partial",
+      "answer": "Goal by Jeremie Frimpong (Liverpool) at 01:22. The commentator: \"Equaliser of the Reds, Wirz takes over cross from Frimpong.\"",
+      "correct": false,
+      "mode": "offline",
+      "latency": 0.014
+     },
+     {
+      "lang": "fr",
+      "q": "Who took the penalty?",
+      "as_of": 155,
+      "expect": "answered",
+      "got": "partial",
+      "answer": "No, no goal is reported straight after the penalty at 01:54. Next, the commentator said: \"Dembélé transforms the penalty into a force, two by one for Paris.\"",
+      "correct": true,
+      "mode": "offline",
+      "latency": 0.012
+     },
+     {
+      "lang": "fr",
+      "q": "Who was booked?",
+      "as_of": 155,
+      "expect": "answered",
+      "got": "partial",
+      "answer": "Yellow card by Alexis Mac Allister (Liverpool) at 01:08. The commentator: \"Yellow card for Mac Allister, guilty of a late tackle.\"",
+      "correct": true,
+      "mode": "offline",
+      "latency": 0.022
+     },
+     {
+      "lang": "fr",
+      "q": "Has there been a penalty?",
+      "as_of": 100,
+      "expect": "not_mentioned",
+      "got": "not_mentioned",
+      "answer": "No penalty has been mentioned in the commentary so far (up to 01:40).",
+      "correct": true,
+      "mode": "offline",
+      "latency": 0.019
+     },
+     {
+      "lang": "fr",
+      "q": "Did Salah score?",
+      "as_of": 155,
+      "expect": "not_mentioned",
+      "got": "not_mentioned",
+      "answer": "No goal for Mohamed Salah has been mentioned in the commentary so far (up to 02:35).",
+      "correct": true,
+      "mode": "offline",
+      "latency": 0.013
+     },
+     {
+      "lang": "it",
+      "q": "Who scored first?",
+      "as_of": 155,
+      "expect": "answered",
+      "got": "partial",
+      "answer": "Goal by Dušan Vlahović (Juventus) at 00:52. The commentator: \"Goal of Juventus, left Vlahović under the cross, zero to one.\" 3 so far.",
+      "correct": true,
+      "mode": "offline",
+      "latency": 0.015
+     },
+     {
+      "lang": "it",
+      "q": "Who equalised for Milan?",
+      "as_of": 155,
+      "expect": "answered",
+      "got": "partial",
+      "answer": "Goal by Adrien Rabiot (AC Milan) at 01:22. The commentator: \"Equaliser of Milan, Rabiot inserts and beats Di Gregorio, one-all.\" 2 so far.",
+      "correct": true,
+      "mode": "offline",
+      "latency": 0.018
+     },
+     {
+      "lang": "it",
+      "q": "Who took the penalty?",
+      "as_of": 155,
+      "expect": "answered",
+      "got": "partial",
+      "answer": "The penalty at 01:54 was followed by a goal by Christian Pulisic at 02:08. The commentator: \"Pulisic from the spot, goal, Milan ahead two-one.\"",
+      "correct": true,
+      "mode": "offline",
+      "latency": 0.014
+     },
+     {
+      "lang": "it",
+      "q": "Who got a yellow card?",
+      "as_of": 155,
+      "expect": "answered",
+      "got": "partial",
+      "answer": "Yellow card by Fikayo Tomori (AC Milan) at 00:38. The commentator: \"Yellow card for Tomori, late intervention on Yıldız.\"",
+      "correct": true,
+      "mode": "offline",
+      "latency": 0.013
+     },
+     {
+      "lang": "it",
+      "q": "Was there a penalty?",
+      "as_of": 100,
+      "expect": "not_mentioned",
+      "got": "not_mentioned",
+      "answer": "No penalty has been mentioned in the commentary so far (up to 01:40).",
+      "correct": true,
+      "mode": "offline",
+      "latency": 0.013
+     },
+     {
+      "lang": "it",
+      "q": "Did Leão score?",
+      "as_of": 155,
+      "expect": "not_mentioned",
+      "got": "not_mentioned",
+      "answer": "No goal for Rafael Leão has been mentioned in the commentary so far (up to 02:35).",
+      "correct": true,
+      "mode": "offline",
+      "latency": 0.012
+     }
+    ]
+   },
+   "rag_local": {
+    "n": 31,
+    "mode": "llm",
+    "llm_answers": 31,
+    "llm_model": "qwen3.5:4b",
+    "llm_provider": "Ollama",
+    "llm_events": false,
+    "accuracy": 0.8064516129032258,
+    "answer_accuracy": 0.7142857142857143,
+    "abstain_recall": 1.0,
+    "false_answer_rate": 0.0,
+    "median_latency": 63.764,
+    "rows": [
+     {
+      "lang": "ar",
+      "q": "Who scored first?",
+      "as_of": 160,
+      "expect": "answered",
+      "got": "answered",
+      "answer": "Darwin Núñez of Al Hilal scored the first goal at 00:52.",
+      "correct": true,
+      "mode": "llm",
+      "latency": 58.988
+     },
+     {
+      "lang": "ar",
+      "q": "Who equalised for Al Nassr?",
+      "as_of": 160,
+      "expect": "answered",
+      "got": "answered",
+      "answer": "Sadio Mané scored the equalizing goal for Al Nassr at 01:24.",
+      "correct": true,
+      "mode": "llm",
+      "latency": 49.047
+     },
+     {
+      "lang": "ar",
+      "q": "Who took the penalty?",
+      "as_of": 160,
+      "expect": "answered",
+      "got": "answered",
+      "answer": "Íñigo Martínez (Al Nassr) took the penalty.",
+      "correct": false,
+      "mode": "llm",
+      "latency": 50.213
+     },
+     {
+      "lang": "ar",
+      "q": "Who got a yellow card?",
+      "as_of": 160,
+      "expect": "answered",
+      "got": "answered",
+      "answer": "Marcelo Brozović (Al Nassr) received a yellow card at 00:38.",
+      "correct": true,
+      "mode": "llm",
+      "latency": 53.384
+     },
+     {
+      "lang": "ar",
+      "q": "Has there been a penalty?",
+      "as_of": 100,
+      "expect": "not_mentioned",
+      "got": "not_mentioned",
+      "answer": "No, there has not been a penalty mentioned in the commentary so far.",
+      "correct": true,
+      "mode": "llm",
+      "latency": 51.965
+     },
+     {
+      "lang": "ar",
+      "q": "Did Ronaldo score?",
+      "as_of": 160,
+      "expect": "not_mentioned",
+      "got": "not_mentioned",
+      "answer": "Ronaldo did not score in this match; he took a shot that was saved by Bounou at 00:25, but no goal is recorded for him in the events.",
+      "correct": true,
+      "mode": "llm",
+      "latency": 54.855
+     },
+     {
+      "lang": "de",
+      "q": "Who scored first?",
+      "as_of": 160,
+      "expect": "answered",
+      "got": "answered",
+      "answer": "Serhou Guirassy scored the first goal for Borussia Dortmund at 00:52.",
+      "correct": true,
+      "mode": "llm",
+      "latency": 63.764
+     },
+     {
+      "lang": "de",
+      "q": "Who equalised for City?",
+      "as_of": 160,
+      "expect": "answered",
+      "got": "answered",
+      "answer": "Phil Foden scored the equalizing goal for Manchester City at 01:24.",
+      "correct": false,
+      "mode": "llm",
+      "latency": 65.828
+     },
+     {
+      "lang": "de",
+      "q": "Who was sent off?",
+      "as_of": 160,
+      "expect": "answered",
+      "got": "answered",
+      "answer": "Rúben Dias (Manchester City) was sent off.",
+      "correct": true,
+      "mode": "llm",
+      "latency": 62.308
+     },
+     {
+      "lang": "de",
+      "q": "Who scored the winning goal?",
+      "as_of": 160,
+      "expect": "answered",
+      "got": "answered",
+      "answer": "Marcel Sabitzer scored the winning goal for Borussia Dortmund at 02:12.",
+      "correct": true,
+      "mode": "llm",
+      "latency": 68.624
+     },
+     {
+      "lang": "de",
+      "q": "Has anyone been sent off?",
+      "as_of": 100,
+      "expect": "not_mentioned",
+      "got": "not_mentioned",
+      "answer": "No one has been sent off in the commentary so far; only a yellow card was shown to Joško Gvardiol.",
+      "correct": true,
+      "mode": "llm",
+      "latency": 57.917
+     },
+     {
+      "lang": "de",
+      "q": "Did Foden score?",
+      "as_of": 160,
+      "expect": "not_mentioned",
+      "got": "not_mentioned",
+      "answer": "The provided commentary does not mention Foden scoring; it only states he made an assist for Haaland's goal.",
+      "correct": true,
+      "mode": "llm",
+      "latency": 53.23
+     },
+     {
+      "lang": "es",
+      "q": "Who scored first?",
+      "as_of": 190,
+      "expect": "answered",
+      "got": "answered",
+      "answer": "Federico Valverde scored the first goal for Real Madrid at 00:54.",
+      "correct": false,
+      "mode": "llm",
+      "latency": 88.1
+     },
+     {
+      "lang": "es",
+      "q": "Who equalised for Bayern?",
+      "as_of": 190,
+      "expect": "answered",
+      "got": "answered",
+      "answer": "Harry Kane equalised for FC Bayern München at 01:56.",
+      "correct": true,
+      "mode": "llm",
+      "latency": 52.038
+     },
+     {
+      "lang": "es",
+      "q": "Was there a penalty?",
+      "as_of": 190,
+      "expect": "answered",
+      "got": "answered",
+      "answer": "No, there was no penalty awarded despite the VAR review of Rüdiger's potential handball.",
+      "correct": true,
+      "mode": "llm",
+      "latency": 52.137
+     },
+     {
+      "lang": "es",
+      "q": "Who got a yellow card?",
+      "as_of": 190,
+      "expect": "answered",
+      "got": "answered",
+      "answer": "Dayot Upamecano (FC Bayern München) received a yellow card at 00:40 for knocking down Vinícius in a counter-attack.",
+      "correct": true,
+      "mode": "llm",
+      "latency": 53.909
+     },
+     {
+      "lang": "es",
+      "q": "Who scored the winner?",
+      "as_of": 190,
+      "expect": "answered",
+      "got": "answered",
+      "answer": "Federico Valverde scored the winning goal for Real Madrid at 02:40.",
+      "correct": true,
+      "mode": "llm",
+      "latency": 51.815
+     },
+     {
+      "lang": "es",
+      "q": "Has anyone scored?",
+      "as_of": 45,
+      "expect": "not_mentioned",
+      "got": "not_mentioned",
+      "answer": "No goals have been mentioned in the commentary so far (00:45).",
+      "correct": true,
+      "mode": "llm",
+      "latency": 49.716
+     },
+     {
+      "lang": "es",
+      "q": "Did Mbappé score?",
+      "as_of": 190,
+      "expect": "not_mentioned",
+      "got": "not_mentioned",
+      "answer": "Mbappé is listed in the lineup but has not been mentioned as scoring in the commentary so far.",
+      "correct": true,
+      "mode": "llm",
+      "latency": 53.022
+     },
+     {
+      "lang": "fr",
+      "q": "Who scored first?",
+      "as_of": 155,
+      "expect": "answered",
+      "got": "answered",
+      "answer": "Désiré Doué of Paris Saint-Germain scored the first goal at 00:52.",
+      "correct": true,
+      "mode": "llm",
+      "latency": 125.523
+     },
+     {
+      "lang": "fr",
+      "q": "Who equalised for Liverpool?",
+      "as_of": 155,
+      "expect": "answered",
+      "got": "answered",
+      "answer": "Jeremie Frimpong scored the goal that equalized for Liverpool.",
+      "correct": false,
+      "mode": "llm",
+      "latency": 123.293
+     },
+     {
+      "lang": "fr",
+      "q": "Who took the penalty?",
+      "as_of": 155,
+      "expect": "answered",
+      "got": "answered",
+      "answer": "Virgil van Dijk took the penalty for Liverpool.",
+      "correct": false,
+      "mode": "llm",
+      "latency": 136.551
+     },
+     {
+      "lang": "fr",
+      "q": "Who was booked?",
+      "as_of": 155,
+      "expect": "answered",
+      "got": "answered",
+      "answer": "Alexis Mac Allister (Liverpool) was booked at 01:08.",
+      "correct": true,
+      "mode": "llm",
+      "latency": 154.116
+     },
+     {
+      "lang": "fr",
+      "q": "Has there been a penalty?",
+      "as_of": 100,
+      "expect": "not_mentioned",
+      "got": "not_mentioned",
+      "answer": "No penalty has been mentioned in the commentary so far (01:40). The events recorded include goals, a yellow card, and a substitution, but no penalty decision.",
+      "correct": true,
+      "mode": "llm",
+      "latency": 140.687
+     },
+     {
+      "lang": "fr",
+      "q": "Did Salah score?",
+      "as_of": 155,
+      "expect": "not_mentioned",
+      "got": "not_mentioned",
+      "answer": "Mohamed Salah has not been mentioned as scoring in the commentary so far.",
+      "correct": true,
+      "mode": "llm",
+      "latency": 169.348
+     },
+     {
+      "lang": "it",
+      "q": "Who scored first?",
+      "as_of": 155,
+      "expect": "answered",
+      "got": "answered",
+      "answer": "Dušan Vlahović (Juventus) scored the first goal at 00:52.",
+      "correct": true,
+      "mode": "llm",
+      "latency": 170.053
+     },
+     {
+      "lang": "it",
+      "q": "Who equalised for Milan?",
+      "as_of": 155,
+      "expect": "answered",
+      "got": "answered",
+      "answer": "Adrien Rabiot scored the equalising goal for AC Milan at 01:22.",
+      "correct": true,
+      "mode": "llm",
+      "latency": 162.797
+     },
+     {
+      "lang": "it",
+      "q": "Who took the penalty?",
+      "as_of": 155,
+      "expect": "answered",
+      "got": "answered",
+      "answer": "Federico Gatti (Juventus) took the penalty kick for AC Milan at 02:08.",
+      "correct": false,
+      "mode": "llm",
+      "latency": 156.472
+     },
+     {
+      "lang": "it",
+      "q": "Who got a yellow card?",
+      "as_of": 155,
+      "expect": "answered",
+      "got": "answered",
+      "answer": "Fikayo Tomori (AC Milan) received a yellow card at 00:38.",
+      "correct": true,
+      "mode": "llm",
+      "latency": 142.651
+     },
+     {
+      "lang": "it",
+      "q": "Was there a penalty?",
+      "as_of": 100,
+      "expect": "not_mentioned",
+      "got": "not_mentioned",
+      "answer": "No penalty has been mentioned in the commentary so far; the match is currently scoreless after Rabiot's equalizer at 01:22.",
+      "correct": true,
+      "mode": "llm",
+      "latency": 138.733
+     },
+     {
+      "lang": "it",
+      "q": "Did Leão score?",
+      "as_of": 155,
+      "expect": "not_mentioned",
+      "got": "not_mentioned",
+      "answer": "Leão did not score in this match; the goals were scored by Dušan Vlahović (Juventus), Adrien Rabiot (AC Milan), and Christian Pulisic (AC Milan). The commentary mentions Leão receiving a cross from Modrić and being held by Gatti for a penalty, but he did not score.",
+      "correct": true,
+      "mode": "llm",
+      "latency": 171.827
+     }
+    ]
+   }
+  }
+ },
+ "generated": "2026-11-28 22:37",
+ "asr_model": "small",
+ "data_note": "10 scripted matches, 2 per language: a dev set used while building the glossary and a held-out test set written afterwards. Text mode uses simulated recognition errors; audio mode uses TTS renderings mixed with synthetic crowd noise.",
+ "languages": {
+  "ar": {
+   "lang": "ar",
+   "utterances": 11,
+   "sim_asr_wer": 0.03614457831325301,
+   "chrf_gold_plain": 37.82893015441318,
+   "chrf_gold_gloss": 65.48324179434853,
+   "chrf_asr_plain": 29.308476250817193,
+   "chrf_system": 58.037740283678204,
+   "bleu_gold_plain": 16.416242328415816,
+   "bleu_gold_gloss": 39.44915392795249,
+   "bleu_asr_plain": 4.257730910725882,
+   "bleu_system": 24.5699000469215,
+   "names_total": 18,
+   "names_raw": 0.9444444444444444,
+   "names_fixed": 1.0,
+   "names_en_plain": 0.16666666666666666,
+   "names_en": 1.0,
+   "true_fixes": 4,
+   "false_fixes": 0,
+   "mt_fallbacks": 0,
+   "strategies": {
+    "none": {
+     "chrf": 37.642245607838014,
+     "names_en": 0.6666666666666666
+    },
+    "latin": {
+     "chrf": 58.0933294527376,
+     "names_en": 1.0
+    },
+    "placeholder": {
+     "chrf": 58.037740283678204,
+     "names_en": 1.0
+    }
+   },
+   "t_correct_ms": 2.1398067474365234,
+   "t_mt_ms": 253.90219688415527,
+   "examples": [
+    {
+     "asr": "روبن نيفز يمرر لمالكم ومالكوم يراوغ سلطان الغنام",
+     "corrected": "روبن نيفيز يمرر لمالكوم ومالكوم يراوغ سلطان الغنام",
+     "plain_mt": "Robin Neves passes over your money and Malcolm is evasive of the Sultan of Ghana.",
+     "system": "Rúben Neves Passes to Malcom and Malcom evades Sultan Al-Ghannam",
+     "ref": "Rúben Neves passes to Malcom, and Malcom dribbles past Sultan Al-Ghannam."
+    },
+    {
+     "asr": "العرضيه جاءت من جواو كانسيلو على الجهه اليمنى",
+     "corrected": "العرضيه جاءت من كانسيلو على الجهه اليمنى",
+     "plain_mt": "The accident came from Joao Cancello on the right.",
+     "system": "Cross came from João Cancelo on the right.",
+     "ref": "The cross came from João Cancelo on the right."
+    },
+    {
+     "asr": "ضربه جزاء للهلال اينيغو مارتينيز يعرقل نونيز",
+     "corrected": "ضربه جزاء للهلال إينيغو مارتينيز يعرقل نونيز",
+     "plain_mt": "Hit him for the Enego Martinez, obstructing Nuñez.",
+     "system": "Penalty for Al Hilal Íñigo Martínez obstructs Núñez",
+     "ref": "Penalty to Al Hilal! Íñigo Martínez trips Núñez."
+    }
+   ],
+   "false_fix_examples": [],
+   "chrf_system_msa": 64.46005023567984,
+   "pipeline_chrf_system": 51.77946965900762,
+   "pipeline_bleu_system": 18.918377522831356,
+   "pipeline_cues": 23,
+   "pipeline_max_two_lines": true,
+   "pipeline_speed": 4.0,
+   "pipeline_correct_ms": 1.0,
+   "pipeline_mt_ms": 50.0,
+   "pipeline_mt_p95_ms": 126.0,
+   "audio_seconds": 152.151,
+   "wer_plain": 0.5060240963855421,
+   "cer_plain": 0.12524850894632206,
+   "rtf_plain": 0.30691918704312465,
+   "hyps_plain": [
+    "صافرت البداية في بيرب الرياب بين الال والنصف",
+    "روب النيذيز يمر لملكم وملكم يراؤي السلطان الغنان",
+    "تسديدة قوية من رونالد وبون يتصد ببراع.",
+    "بطاقة صفراء لبروزو فيتش بعد عقلة سالم الدوسري",
+    "قول نونيز يسجل برسية واحد صف للزعيم",
+    "العرضية جاءت من جواوه كنسيل على الجهة اليوم",
+    "التعادل للنصر سدعو معني يسدبدها في الزاوية واحد واحد",
+    "تبديل في الهلال يدخل مركز ليونارد بدلا من ملكوم",
+    "ضربة جزاء للهلال انبو مرتينيز يوارق لونونيز",
+    "ميلينك فتش سفيتش ينفذ ويسجل الهلال يتقدم اثنين وار",
+    "نهاية المبارا الهلال يفوز بيديوربي"
+   ],
+   "wer_plain_msa": 0.47058823529411764,
+   "wer_plain_gulf": 0.5625,
+   "wer_bias": 0.30120481927710846,
+   "cer_bias": 0.073558648111332,
+   "rtf_bias": 0.32568627891317636,
+   "hyps_bias": [
+    "صافرت البداية في بيرب الرياب بين الهلال والنصر",
+    "روبن نيفيز يمرر لمالكوم, ومالكوم يراؤي سلطان الغنام",
+    "تسديدة قوية من رونالدو وبونو يتصد ببراع",
+    "بطاقة صفراء لبروزوفيتش بعد عقلة سالم الدوسري",
+    "كول نونيز يسجل برسية واحد صف للزعيم",
+    "العرضية جاءت من جواو كنسيلو على الجهة اليوم",
+    "التعادل للنصر سدعو معني يسدبدها فيزاوية واحد واحد",
+    "تبديل في الهلال يدخل ماركوس ليوناردو بدلا من ملكوم",
+    "ضربة جزاء للهلال إينيغو مارتينيز يوارق لونونيز",
+    "ميلينكو فيتش, سافيتش ينفذ ويسجل, الهلال يتقدم اثنين وار",
+    "نهاية المبارا الهلال يفوز بيديوربي"
+   ],
+   "wer_bias_msa": 0.2549019607843137,
+   "wer_bias_gulf": 0.375,
+   "audio_names_raw": 0.2222222222222222,
+   "audio_names_bias": 0.8333333333333334,
+   "audio_names_fixed": 1.0,
+   "audio_names_en": 1.0,
+   "audio_chrf_offline": 54.41676909453882,
+   "audio_bleu_offline": 28.50491837235844,
+   "chrf_whisper": 19.26781393617382,
+   "bleu_whisper": 1.4001347639446873,
+   "whisper_examples": [
+    {
+     "ref": "Kick-off in the Riyadh derby between Al Hilal and Al Nassr.",
+     "whisper": "The beginning of the journey in the river of the river between the river and the middle",
+     "touchline": "The beginning whistled at Pirp the nigh between Al Hilal and Al Nassr"
+    },
+    {
+     "ref": "Rúben Neves passes to Malcom, and Malcom dribbles past Sultan Al-Ghannam.",
+     "whisper": "The Nathas Robb died for Malcom and Malcom sees the Sultan as his son",
+     "touchline": "Rúben Neves passes to Malcom, and Malcom sees Sultan Al-Ghannam"
+    },
+    {
+     "ref": "A powerful shot from Ronaldo, and Bounou saves brilliantly!",
+     "whisper": "A strong increase in Ronaldo and Bono is in a good mood.",
+     "touchline": "Shot is strong from Ronaldo and Bounou is repelled by a bounty."
+    }
+   ],
+   "asr_examples": [
+    {
+     "ref": "صافرة البداية في ديربي الرياض بين الهلال والنصر.",
+     "asr": "صافرت البداية في بيرب الرياب بين الهلال والنصر"
+    },
+    {
+     "ref": "روبن نيفيز يمرر لمالكوم، ومالكوم يراوغ سلطان الغنام.",
+     "asr": "روبن نيفيز يمرر لمالكوم, ومالكوم يراؤي سلطان الغنام"
+    },
+    {
+     "ref": "تسديدة قوية من رونالدو، وبونو يتصدى ببراعة!",
+     "asr": "تسديدة قوية من رونالدو وبونو يتصد ببراع"
+    },
+    {
+     "ref": "بطاقة صفراء لبروزوفيتش بعد عرقلة سالم الدوسري.",
+     "asr": "بطاقة صفراء لبروزوفيتش بعد عقلة سالم الدوسري"
+    }
+   ]
+  },
+  "de": {
+   "lang": "de",
+   "utterances": 11,
+   "sim_asr_wer": 0.09649122807017543,
+   "chrf_gold_plain": 49.73042060346583,
+   "chrf_gold_gloss": 59.74687929878111,
+   "chrf_asr_plain": 39.582184069599734,
+   "chrf_system": 53.592150240396045,
+   "bleu_gold_plain": 22.686160393199607,
+   "bleu_gold_gloss": 28.377093886409213,
+   "bleu_asr_plain": 9.255165683492049,
+   "bleu_system": 19.367866572544255,
+   "names_total": 19,
+   "names_raw": 0.47368421052631576,
+   "names_fixed": 0.7894736842105263,
+   "names_en_plain": 0.47368421052631576,
+   "names_en": 0.7894736842105263,
+   "true_fixes": 7,
+   "false_fixes": 0,
+   "mt_fallbacks": 0,
+   "strategies": {
+    "none": {
+     "chrf": 44.723207560248234,
+     "names_en": 0.7894736842105263
+    },
+    "latin": {
+     "chrf": 53.74760097745853,
+     "names_en": 0.7894736842105263
+    },
+    "placeholder": {
+     "chrf": 53.592150240396045,
+     "names_en": 0.7894736842105263
+    }
+   },
+   "t_correct_ms": 2.5861263275146484,
+   "t_mt_ms": 232.21802711486816,
+   "examples": [
+    {
+     "asr": "Gelbe Karte für Gwardiol, er hält Adejemi am Trikot fest.",
+     "corrected": "Gelbe Karte für Gvardiol, er hält Adeyemi am Trikot fest.",
+     "plain_mt": "Yellow card for Gwardiol, he's holding Adejemi on the jersey.",
+     "system": "Yellow card for Gvardiol, he great save Adeyemi fixed to the jersey.",
+     "ref": "Yellow card for Gvardiol, he holds Adeyemi by the shirt."
+    },
+    {
+     "asr": "Tor, Girassi köpft nach der Ecke von Brandt ein, eins zu null.",
+     "corrected": "Tor, Guirassy köpft nach der Ecke von Brandt ein, eins zu null.",
+     "plain_mt": "Tor, Girassi's headed for the corner of Brandt, one to zero.",
+     "system": "Goal, Guirassy is headed for the corner of Brandt, one to zero.",
+     "ref": "Goal! Guirassy heads in from Brandt's corner, one-nil."
+    },
+    {
+     "asr": "Doku tanzt Rierson aus und flankt, Schlotterbek klärt zur Ecke.",
+     "corrected": "Doku tanzt Ryerson aus und flankt, Schlotterbeck klärt zur Ecke.",
+     "plain_mt": "Doku dances out Rierson and flanks, Schlotterbek clears the corner.",
+     "system": "Doku dances out Ryerson and flanks, Schlotterbeck clears to the corner.",
+     "ref": "Doku dances past Ryerson and crosses, Schlotterbeck clears for a corner."
+    },
+    {
+     "asr": "Wechsel bei Dortmund, Bayer kommt für Girassi.",
+     "corrected": "Wechsel bei Dortmund, Bayer kommt für Guirassy.",
+     "plain_mt": "Change at Dortmund, Bayer comes for Girassi.",
+     "system": "Substitution at Dortmund, Bayer comes on Guirassy.",
+     "ref": "Substitution for Dortmund: Beier comes on for Guirassy."
+    }
+   ],
+   "false_fix_examples": [],
+   "pipeline_chrf_system": 50.59235542556165,
+   "pipeline_bleu_system": 19.361260449695365,
+   "pipeline_cues": 21,
+   "pipeline_max_two_lines": true,
+   "pipeline_speed": 4.0,
+   "pipeline_correct_ms": 1.0,
+   "pipeline_mt_ms": 55.0,
+   "pipeline_mt_p95_ms": 109.0,
+   "audio_seconds": 153.695,
+   "wer_plain": 0.2894736842105263,
+   "cer_plain": 0.09033280507131537,
+   "rtf_plain": 0.29503624604990014,
+   "hyps_plain": [
+    "Die Gelbewand bietet CityHub den ersten Ballbesitz.",
+    "Rodri verteilt die Bälle, fugen mit dem Steckpass auf Haarland.",
+    "Haaland zieht ab, aber Kuppel pariert mit dem Fuß.",
+    "Gelbe Karte für Guardiol, erhält er die Geniantrikofest.",
+    "Tor. Ihr Rassi köpft nach der Ecke von Brand 1, 1 zu 0.",
+    "Dokutanz reiessen aus und flankt, Schlotterbeck klärt zur Ecke.",
+    "Ausgleich für City. Haaland trifft aus kurzer Distanz, 1 zu 1.",
+    "Wechsel bei Dortmund, Bayern kommt für die Rassi.",
+    "Geldbrot für Rubendias nach dem zweiten Fall. City nur noch zu 10.",
+    "Tor für den BVB. Sabitzer mit einem Hammer in den Winkel, 2 zu 1.",
+    "Schluss Tiff. Dortmund schlägt City mit 2 -1."
+   ],
+   "wer_bias": 0.18421052631578946,
+   "cer_bias": 0.06656101426307448,
+   "rtf_bias": 0.3172627151227656,
+   "hyps_bias": [
+    "Die Geldewand spielt, City hat den ersten Ball besetzt.",
+    "Rodri verteilt die Bälle, Foden mit dem Steckpass auf Haaland.",
+    "Haaland zieht ab, aber Kubel pariert mit dem Fuß.",
+    "Gelbe Karte für Guardiola, erhält Adeyemi Antriko fest.",
+    "Toa. Guirassy köpft nach der Ecke von Brandt ein. 1 -0.",
+    "Doku -Tanz -Reyerson aus und flankt, Schlotterbeck klärt zur Ecke.",
+    "Ausgleich für City. Haaland trifft aus kurzer Distanz, 1 zu 1.",
+    "Wechsel bei Dortmund, Bayern kommt für Guirassy.",
+    "Gelb Rot für Rubendias nach dem zweiten Voll, City nur noch zu 10.",
+    "Tor für den BVB. Sabitzer mit einem Hammer in den Winkel, 2 -1.",
+    "Schlußtv, Dortmund, City mit 2 -1"
+   ],
+   "audio_names_raw": 0.47368421052631576,
+   "audio_names_bias": 0.7894736842105263,
+   "audio_names_fixed": 0.8947368421052632,
+   "audio_names_en": 0.8947368421052632,
+   "audio_chrf_offline": 47.06680899213122,
+   "audio_bleu_offline": 12.035790033401387,
+   "chrf_whisper": 36.28587350029074,
+   "bleu_whisper": 9.196936867818376,
+   "whisper_examples": [
+    {
+     "ref": "The Yellow Wall is shaking, City have the first possession.",
+     "whisper": "The Yellow Wall is available, City has the first ball possession.",
+     "touchline": "The Wall of Money is playing, City has taken the first ball."
+    },
+    {
+     "ref": "Rodri dictates play, Foden with the through ball to Haaland.",
+     "whisper": "Broodri distributes the balls, and the",
+     "touchline": "Rodri distributes the balls, Foden with the plug-in pass on Haaland."
+    },
+    {
+     "ref": "Haaland shoots, but Kobel saves with his foot!",
+     "whisper": "Haaland pulls off, but Kuppel pairs with the foot.",
+     "touchline": "Haaland pulls off, but Kobel great save with the foot."
+    }
+   ],
+   "asr_examples": [
+    {
+     "ref": "Die gelbe Wand bebt, City hat den ersten Ballbesitz.",
+     "asr": "Die Geldewand spielt, City hat den ersten Ball besetzt."
+    },
+    {
+     "ref": "Rodri verteilt die Bälle, Foden mit dem Steckpass auf Haaland.",
+     "asr": "Rodri verteilt die Bälle, Foden mit dem Steckpass auf Haaland."
+    },
+    {
+     "ref": "Haaland zieht ab, aber Kobel pariert mit dem Fuß!",
+     "asr": "Haaland zieht ab, aber Kubel pariert mit dem Fuß."
+    },
+    {
+     "ref": "Gelbe Karte für Gvardiol, er hält Adeyemi am Trikot fest.",
+     "asr": "Gelbe Karte für Guardiola, erhält Adeyemi Antriko fest."
+    }
+   ]
+  },
+  "es": {
+   "lang": "es",
+   "utterances": 13,
+   "sim_asr_wer": 0.10416666666666667,
+   "chrf_gold_plain": 44.285639594414775,
+   "chrf_gold_gloss": 51.656404617328576,
+   "chrf_asr_plain": 36.999451955557916,
+   "chrf_system": 45.85946952680846,
+   "bleu_gold_plain": 14.027627047145085,
+   "bleu_gold_gloss": 20.43613974388116,
+   "bleu_asr_plain": 11.31979344922826,
+   "bleu_system": 15.669384231703653,
+   "names_total": 19,
+   "names_raw": 0.3684210526315789,
+   "names_fixed": 0.8947368421052632,
+   "names_en_plain": 0.3157894736842105,
+   "names_en": 0.8947368421052632,
+   "true_fixes": 11,
+   "false_fixes": 0,
+   "mt_fallbacks": 0,
+   "strategies": {
+    "none": {
+     "chrf": 42.136109838187444,
+     "names_en": 0.8947368421052632
+    },
+    "latin": {
+     "chrf": 48.24559365803835,
+     "names_en": 0.8947368421052632
+    },
+    "placeholder": {
+     "chrf": 45.85946952680846,
+     "names_en": 0.8947368421052632
+    }
+   },
+   "t_correct_ms": 2.822399139404297,
+   "t_mt_ms": 231.12773895263672,
+   "examples": [
+    {
+     "asr": "Kimich cambia de orientación hacia Olís, que encara a Mendi.",
+     "corrected": "Kimmich cambia de orientación hacia Olise, que encara a Mendy.",
+     "plain_mt": "Kimich changes his orientation towards Olís, who faces Mendi.",
+     "system": "Kimmich changes orientation towards Olise, which faces Mendy.",
+     "ref": "Kimmich switches play to Olise, who takes on Mendy."
+    },
+    {
+     "asr": "Qué paradón de Courtoa, le saca la mano a Harry Kein.",
+     "corrected": "Qué paradón de Courtois, le saca la mano a Harry Kane.",
+     "plain_mt": "What a Courtoa stop, he takes out Harry Kein's hand.",
+     "system": "Courtois's great save, he takes the hand out of Harry Kane.",
+     "ref": "What a save from Courtois! He gets a hand to Harry Kane's effort."
+    },
+    {
+     "asr": "Amarilla para Upamekano por derribar a Vinicius en la contra.",
+     "corrected": "Amarilla para Upamecano por derribar a Vinícius en la contra.",
+     "plain_mt": "Yellow for Upamekano for knocking down Vinicius on the contra.",
+     "system": "Yellow card for Upamecano for knocking down Vinícius in counter-attack.",
+     "ref": "Yellow card for Upamecano for bringing down Vinícius on the counter."
+    },
+    {
+     "asr": "El centro lo puso Arda Guler desde la derecha, qué precisión.",
+     "corrected": "El centro lo puso Arda Güler desde la derecha, qué precisión.",
+     "plain_mt": "The center was placed by Arda Guler from the right, how accurate.",
+     "system": "The center put Arda Güler from the right, how accurate.",
+     "ref": "The cross came from Arda Güler on the right, what precision."
+    }
+   ],
+   "false_fix_examples": [],
+   "pipeline_chrf_system": 43.71921374456408,
+   "pipeline_bleu_system": 12.993725924289278,
+   "pipeline_cues": 25,
+   "pipeline_max_two_lines": true,
+   "pipeline_speed": 4.0,
+   "pipeline_correct_ms": 1.0,
+   "pipeline_mt_ms": 70.0,
+   "pipeline_mt_p95_ms": 154.0,
+   "audio_seconds": 181.791,
+   "wer_plain": 0.14583333333333334,
+   "cer_plain": 0.04660452729693742,
+   "rtf_plain": 0.30826688164942456,
+   "hyps_plain": [
+    "Noche de Champions en el Bernabéu, el Bayern mueve el balón.",
+    "Kimmich cambia de orientación hacia Olise, que encara a Mendee.",
+    "¿Qué para dónde corto es? Le saca la mano a Harry Kane.",
+    "amarilla para opamecano por derribar a vinicios en la contra",
+    "Gol. Bellingham remata de cabeza al primer palo, 1 -0.",
+    "El centro lo puso a Arda Guler desde la derecha. Que precisión.",
+    "Musiala se inventa un cañi y dispara, pero se va desviado.",
+    "Cambio en el Bayern, entran a Brice y retira a Olise.",
+    "Empata el Bayern. Kane aprovecha el rechazo y la mete uno a uno.",
+    "El bar revisa una posible mano de rudijer dentro del área.",
+    "No hay penalti, el árbitro mantiene su decisión y se sigue jugando.",
+    "Colazo de Valverde desde fuera del área. 2 -1 para el Madrid.",
+    "Final del partido, el Real Madrid se lleva la ida."
+   ],
+   "wer_bias": 0.13194444444444445,
+   "cer_bias": 0.0426098535286285,
+   "rtf_bias": 0.3283712069167292,
+   "hyps_bias": [
+    "Noche de Champions en el Bernabéu, el Bayern mueve el balón.",
+    "Kimmich cambia de orientación hacia Ulisse, que encara Mendy.",
+    "¿Qué para dónde corto es? Le saca la mano a Harry Kane.",
+    "Amarilla para Upamecano por derribar a Vinícius en la Contra.",
+    "Goal, Bellingham remata de cabeza al primer palo, 1 -0",
+    "El centro lo puso a Arda Guler desde la derecha. ¡Qué precisión!",
+    "Museala se inventa un cañi y dispara, pero se va desviado.",
+    "Cambio en el Bayern, entran a Brice y se retira a Ulisse.",
+    "Empata el Bayern. Kane aprovecha el rechazo y la mete uno a uno.",
+    "El bar revisa una posible mano de Rüdiger dentro del área.",
+    "No hay penalti, el árbitro mantiene su decisión y se sigue jugando.",
+    "Colazo de Valverde desde fuera del área, 2 -1 para el Madrid.",
+    "Final del partido, el Real Madrid se lleva la ida."
+   ],
+   "audio_names_raw": 0.6842105263157895,
+   "audio_names_bias": 0.6842105263157895,
+   "audio_names_fixed": 0.7894736842105263,
+   "audio_names_en": 0.7894736842105263,
+   "audio_chrf_offline": 42.879447401780304,
+   "audio_bleu_offline": 12.568703817606183,
+   "chrf_whisper": 37.95415054706974,
+   "bleu_whisper": 10.273998922549241,
+   "whisper_examples": [
+    {
+     "ref": "Champions League night at the Bernabéu, Bayern move the ball around.",
+     "whisper": "Champions League night in Bernabéu. Bayern move the ball.",
+     "touchline": "Champions night in Bernabéu, Bayern moves the ball."
+    },
+    {
+     "ref": "Kimmich switches play to Olise, who takes on Mendy.",
+     "whisper": "Kimmich changes direction to Olise, who faces Mendy.",
+     "touchline": "Kimmich changes orientation towards Ulisse, which faces Mendy."
+    },
+    {
+     "ref": "What a save from Courtois! He gets a hand to Harry Kane's effort.",
+     "whisper": "What for? Where do you cut? He takes Harry Kane's hand.",
+     "touchline": "What do I cut it for? He takes his hand out of Harry Kane."
+    }
+   ],
+   "asr_examples": [
+    {
+     "ref": "Noche de Champions en el Bernabéu, el Bayern mueve el balón.",
+     "asr": "Noche de Champions en el Bernabéu, el Bayern mueve el balón."
+    },
+    {
+     "ref": "Kimmich cambia de orientación hacia Olise, que encara a Mendy.",
+     "asr": "Kimmich cambia de orientación hacia Ulisse, que encara Mendy."
+    },
+    {
+     "ref": "¡Qué paradón de Courtois! Le saca la mano a Harry Kane.",
+     "asr": "¿Qué para dónde corto es? Le saca la mano a Harry Kane."
+    },
+    {
+     "ref": "Amarilla para Upamecano por derribar a Vinícius en la contra.",
+     "asr": "Amarilla para Upamecano por derribar a Vinícius en la Contra."
+    }
+   ]
+  },
+  "fr": {
+   "lang": "fr",
+   "utterances": 11,
+   "sim_asr_wer": 0.08080808080808081,
+   "chrf_gold_plain": 53.28054424293158,
+   "chrf_gold_gloss": 61.19251267312197,
+   "chrf_asr_plain": 45.52475334655143,
+   "chrf_system": 56.74068764930655,
+   "bleu_gold_plain": 33.14465568173665,
+   "bleu_gold_gloss": 35.55987899681862,
+   "bleu_asr_plain": 21.202979418297552,
+   "bleu_system": 30.579762423385898,
+   "names_total": 18,
+   "names_raw": 0.6666666666666666,
+   "names_fixed": 0.8888888888888888,
+   "names_en_plain": 0.5555555555555556,
+   "names_en": 0.8888888888888888,
+   "true_fixes": 5,
+   "false_fixes": 0,
+   "mt_fallbacks": 0,
+   "strategies": {
+    "none": {
+     "chrf": 47.66184143730268,
+     "names_en": 0.7222222222222222
+    },
+    "latin": {
+     "chrf": 51.87732837618761,
+     "names_en": 0.7777777777777778
+    },
+    "placeholder": {
+     "chrf": 56.74068764930655,
+     "names_en": 0.8888888888888888
+    }
+   },
+   "t_correct_ms": 4.912853240966797,
+   "t_mt_ms": 198.00901412963867,
+   "examples": [
+    {
+     "asr": "Salah accélère côté droit, Nouno Mendès le suit à la trace.",
+     "corrected": "Salah accélère côté droit, Nuno Mendes le suit à la trace.",
+     "plain_mt": "Salah accelerates on the right side, Nouno Mendes follows him.",
+     "system": "Salah accelerates on the right side, Nuno Mendes follows it on track.",
+     "ref": "Salah speeds up on the right, Nuno Mendes tracks him closely."
+    },
+    {
+     "asr": "Frappe de Soboslai, Chevalier capte sans problème.",
+     "corrected": "Frappe de Szoboszlai, Chevalier capte sans problème.",
+     "plain_mt": "Smack of Soboslai, Knight captures without problem.",
+     "system": "Hit Szoboszlai, Chevalier captures without problem.",
+     "ref": "Shot from Szoboszlai, Chevalier gathers it comfortably."
+    },
+    {
+     "asr": "Carton jaune pour Mac Alister, coupable d'un tacle en retard.",
+     "corrected": "Carton jaune pour Mac Allister, coupable d'un tacle en retard.",
+     "plain_mt": "Yellow card for Mac Alister, guilty of a late table.",
+     "system": "Yellow card for Mac Allister, guilty of a late tackle.",
+     "ref": "Yellow card for Mac Allister, guilty of a late tackle."
+    },
+    {
+     "asr": "Penalty pour Paris, Van Dyke fauche Kvaratskhélia.",
+     "corrected": "Penalty pour Paris, van Dijk fauche Kvaratskhelia.",
+     "plain_mt": "Penalty for Paris, Van Dyke fauche Kvaratskhélia.",
+     "system": "Penalty for Paris, van Dijk mauche Kvaratskhelia.",
+     "ref": "Penalty to Paris! Van Dijk scythes down Kvaratskhelia."
+    }
+   ],
+   "false_fix_examples": [],
+   "pipeline_chrf_system": 53.79865708412183,
+   "pipeline_bleu_system": 23.586974182161992,
+   "pipeline_cues": 24,
+   "pipeline_max_two_lines": true,
+   "pipeline_speed": 4.0,
+   "pipeline_correct_ms": 1.0,
+   "pipeline_mt_ms": 42.0,
+   "pipeline_mt_p95_ms": 109.0,
+   "audio_seconds": 148.759,
+   "wer_plain": 0.43434343434343436,
+   "cer_plain": 0.12886597938144329,
+   "rtf_plain": 0.3238208260626363,
+   "hyps_plain": [
+    "ambiance électrique au parc, l 'hiver pool donne le coup d 'envoi.",
+    "Cela accélère côté droit, Nuno Mendès le suit à la trace.",
+    "Frappe de saut bosseler, chevalier capte sans problème.",
+    "Couffrant pour Paris, Vitina le tire directement à côté.",
+    "GUT ! Doué -crochet de conatée et trompe à l 'isson, 1 à 0.",
+    "carton jaune pour macalister, coupable d 'un tac l 'en retard.",
+    "égalisation des Raises. Weirks reprend le centre de Freimpont.",
+    "changement à Liverpool et qui tiquait en place Isaac.",
+    "Penalty pour Paris. Van Dijkfosch -Pvaratskelia.",
+    "Dembélé transforme le pénalti en force, 2 à 1 pour Paris.",
+    "Fin du match, Paris s 'impose de but 1."
+   ],
+   "wer_bias": 0.24242424242424243,
+   "cer_bias": 0.06529209621993128,
+   "rtf_bias": 0.3444055318856439,
+   "hyps_bias": [
+    "Ambiance électrique au parc, Liverpool donne le coup d 'envoi.",
+    "Salah accélère côté droit, Nuno Mendes le suit à la trace",
+    "Frappe de Szoboszlai, Chevalier -Cap, sans problème.",
+    "Couffran pour Paris, Vitinha le tire directement, à côté",
+    "Guth, Doué -Crochette, Konaté et Trompe -Alisson, 1 -0",
+    "Carton jaune pour Mac Allister, coupable d 'un tackle en retard.",
+    "Egalisation des Raises Wirtz reprend le centre de Frimpong",
+    "Changement à Liverpool et Kittiker en place Isak",
+    "Penalti pour Paris, van Dijkfosch, Kvaratskhelia",
+    "Dembélé transforme le pénalti en force, 2 -1 pour Paris.",
+    "Fin du match, Paris s 'impose de but 1."
+   ],
+   "audio_names_raw": 0.2777777777777778,
+   "audio_names_bias": 0.9444444444444444,
+   "audio_names_fixed": 0.9444444444444444,
+   "audio_names_en": 0.9444444444444444,
+   "audio_chrf_offline": 48.15478539988293,
+   "audio_bleu_offline": 26.555257270379123,
+   "chrf_whisper": 28.18996906315101,
+   "bleu_whisper": 4.17432236843863,
+   "whisper_examples": [
+    {
+     "ref": "Electric atmosphere at the Parc, Liverpool kick off.",
+     "whisper": "Electric air in the park, winter is giving the blow to the send.",
+     "touchline": "Electric atmosphere at the park, Liverpool kicks off."
+    },
+    {
+     "ref": "Salah speeds up on the right, Nuno Mendes tracks him closely.",
+     "whisper": "Salah accelerates right side, Nuno Mendes follows him on the track.",
+     "touchline": "Salah accelerates right side, Nuno Mendes follows it on track"
+    },
+    {
+     "ref": "Shot from Szoboszlai, Chevalier gathers it comfortably.",
+     "whisper": "Soposley's hit, the horseman captures without any problems.",
+     "touchline": "Hit Szoboszlai, Chevalier -Cap, no problem."
+    }
+   ],
+   "asr_examples": [
+    {
+     "ref": "Ambiance électrique au Parc, Liverpool donne le coup d'envoi.",
+     "asr": "Ambiance électrique au parc, Liverpool donne le coup d 'envoi."
+    },
+    {
+     "ref": "Salah accélère côté droit, Nuno Mendes le suit à la trace.",
+     "asr": "Salah accélère côté droit, Nuno Mendes le suit à la trace"
+    },
+    {
+     "ref": "Frappe de Szoboszlai, Chevalier capte sans problème.",
+     "asr": "Frappe de Szoboszlai, Chevalier -Cap, sans problème."
+    },
+    {
+     "ref": "Coup franc pour Paris, Vitinha le tire directement, à côté !",
+     "asr": "Couffran pour Paris, Vitinha le tire directement, à côté"
+    }
+   ]
+  },
+  "it": {
+   "lang": "it",
+   "utterances": 11,
+   "sim_asr_wer": 0.09009009009009009,
+   "chrf_gold_plain": 48.17520607191052,
+   "chrf_gold_gloss": 54.92480606706431,
+   "chrf_asr_plain": 40.05997140001949,
+   "chrf_system": 51.76790336559144,
+   "bleu_gold_plain": 17.25684210002839,
+   "bleu_gold_gloss": 28.875717557647825,
+   "bleu_asr_plain": 10.715257974171989,
+   "bleu_system": 22.328370652037027,
+   "names_total": 19,
+   "names_raw": 0.47368421052631576,
+   "names_fixed": 1.0,
+   "names_en_plain": 0.47368421052631576,
+   "names_en": 1.0,
+   "true_fixes": 10,
+   "false_fixes": 0,
+   "mt_fallbacks": 0,
+   "strategies": {
+    "none": {
+     "chrf": 44.9127409764538,
+     "names_en": 1.0
+    },
+    "latin": {
+     "chrf": 51.92121784346435,
+     "names_en": 1.0
+    },
+    "placeholder": {
+     "chrf": 51.76790336559144,
+     "names_en": 1.0
+    }
+   },
+   "t_correct_ms": 2.3555755615234375,
+   "t_mt_ms": 315.33360481262207,
+   "examples": [
+    {
+     "asr": "Modric illumina per Leao, che punta Calulu sulla fascia.",
+     "corrected": "Modrić illumina per Leão, che punta Kalulu sulla fascia.",
+     "plain_mt": "Modric lights up for Leao, who points Calulu on the band.",
+     "system": "Modrić illuminates for Leão, which points Kalulu on the band.",
+     "ref": "Modrić finds Leão, who runs at Kalulu down the wing."
+    },
+    {
+     "asr": "Cross di Leao, colpo di testa di Gimenez, para Di Gregorio.",
+     "corrected": "Cross di Leão, colpo di testa di Giménez, para Di Gregorio.",
+     "plain_mt": "Leao's cross, Gimenez's head shot, para Di Gregorio.",
+     "system": "Cross of Leão, header of Giménez, para Di Gregorio.",
+     "ref": "Cross from Leão, header from Giménez, saved by Di Gregorio!"
+    },
+    {
+     "asr": "Giallo per Tomori, intervento in ritardo su Yildiz.",
+     "corrected": "Giallo per Tomori, intervento in ritardo su Yıldız.",
+     "plain_mt": "Yellow for Tomori, late surgery on Yildiz.",
+     "system": "Yellow card for Tomori, late intervention on Yıldız.",
+     "ref": "Yellow card for Tomori, a late challenge on Yıldız."
+    },
+    {
+     "asr": "Gol della Juventus, Vlaovic di sinistro sotto la traversa, zero a uno.",
+     "corrected": "Gol della Juventus, Vlahović di sinistro sotto la traversa, zero a uno.",
+     "plain_mt": "Juventus goal, left Vlaovic under the cross, zero to one.",
+     "system": "Goal of Juventus, left Vlahović under the cross, zero to one.",
+     "ref": "Juventus goal! Vlahović with his left foot under the crossbar, nil-one."
+    }
+   ],
+   "false_fix_examples": [],
+   "pipeline_chrf_system": 50.1557818926095,
+   "pipeline_bleu_system": 19.556425316996382,
+   "pipeline_cues": 22,
+   "pipeline_max_two_lines": true,
+   "pipeline_speed": 4.0,
+   "pipeline_correct_ms": 1.0,
+   "pipeline_mt_ms": 60.0,
+   "pipeline_mt_p95_ms": 119.0,
+   "audio_seconds": 150.583,
+   "wer_plain": 0.2702702702702703,
+   "cer_plain": 0.09523809523809523,
+   "rtf_plain": 0.3152193113397844,
+   "hyps_plain": [
+    "Si parte a San Siro, primo pallone per i rossoneri.",
+    "Modrici Illumina Per Le Aux che punta calulo sulla fascia.",
+    "Cross di Liao colpo di testa di Jiménez, parati Gregorio.",
+    "giallo per tomori, intervento in ritardo su y ld z",
+    "Gold e la Juventus. Vlaovic di sinistro sotto la traversa, 0 a 1.",
+    "Pulisic si accentra e calcia, palla di poco al lato.",
+    "Pareggio del Milan. Rabio inserisce Rabio inserisce Rhabio inserisce",
+    "Sostituzione per la Juve. Entra a openda al posto di Blaovic.",
+    "Rigore per i Milan. Gatti trattiene le au in area.",
+    "Pulisic dal dischetto, goal. Milan in vantaggio 2 a 1.",
+    "Triplice fischio, il Milan vince la sfida contro la Juventus."
+   ],
+   "wer_bias": 0.15315315315315314,
+   "cer_bias": 0.06896551724137931,
+   "rtf_bias": 0.3996343223114925,
+   "hyps_bias": [
+    "Si parte a San Siro, primo pallone per i rossoneri.",
+    "Modrici Illumina per Leão, che punta Kalulu sulla fascia.",
+    "Cross di Leão, colpo di testa di Giménez, Paradi Gregorio",
+    "Giallo per Tomori, Intervento in ritardo su YLDZ",
+    "Gold e la Juventus, Vlahović di sinistro sotto la traversa, 0 -1",
+    "Pulisic si accentra e calcia, palla di poco al lato.",
+    "Pareggio del Milan, Rabiot inserisce Pareggio del Milan, Rabiot inserisce Una una.",
+    "Sostituzione per la Juve, entra Openda al posto di Vlahović.",
+    "Rigore per i Milan, Gatti trattiene Leão in area.",
+    "Pulisic dal dischetto, Cole, Milan in vantaggio 2 -1",
+    "Triplice Fischio, Il Milan vince la sfida contro la Juventus"
+   ],
+   "audio_names_raw": 0.3684210526315789,
+   "audio_names_bias": 0.8421052631578947,
+   "audio_names_fixed": 0.9473684210526315,
+   "audio_names_en": 0.9473684210526315,
+   "audio_chrf_offline": 44.46386055787836,
+   "audio_bleu_offline": 14.738478981307098,
+   "chrf_whisper": 34.050705475364865,
+   "bleu_whisper": 5.407698485155007,
+   "whisper_examples": [
+    {
+     "ref": "We're under way at San Siro, first touch for the Rossoneri.",
+     "whisper": "They leave for San Siro, the first ball for the Rosso Neri.",
+     "touchline": "We leave in San Siro, the first ball for AC Milan."
+    },
+    {
+     "ref": "Modrić finds Leão, who runs at Kalulu down the wing.",
+     "whisper": "The bright moonlit nightingale that lights up the moon on the face.",
+     "touchline": "Modrić Lights for Leão, which points Kalulu on the band."
+    },
+    {
+     "ref": "Cross from Leão, header from Giménez, saved by Di Gregorio!",
+     "whisper": "Cross d 'Ileau, hit by Gemenez head, parade Gregorio.",
+     "touchline": "Cross of Leão, header of Giménez, Di Gregorio"
+    }
+   ],
+   "asr_examples": [
+    {
+     "ref": "Si parte a San Siro, primo pallone per i rossoneri.",
+     "asr": "Si parte a San Siro, primo pallone per i rossoneri."
+    },
+    {
+     "ref": "Modrić illumina per Leão, che punta Kalulu sulla fascia.",
+     "asr": "Modrici Illumina per Leão, che punta Kalulu sulla fascia."
+    },
+    {
+     "ref": "Cross di Leão, colpo di testa di Giménez, para Di Gregorio!",
+     "asr": "Cross di Leão, colpo di testa di Giménez, Paradi Gregorio"
+    },
+    {
+     "ref": "Giallo per Tomori, intervento in ritardo su Yıldız.",
+     "asr": "Giallo per Tomori, Intervento in ritardo su YLDZ"
+    }
+   ]
+  }
+ },
+ "rag": {
+  "n": 31,
+  "mode": "offline",
+  "llm_answers": 0,
+  "llm_model": "gemini-3.5-flash",
+  "accuracy": 0.8709677419354839,
+  "answer_accuracy": 0.8095238095238095,
+  "abstain_recall": 1.0,
+  "false_answer_rate": 0.0,
+  "median_latency": 0.479,
+  "rows": [
+   {
+    "lang": "ar",
+    "q": "Who scored first?",
+    "as_of": 160,
+    "expect": "answered",
+    "got": "partial",
+    "answer": "Goal by Darwin Núñez (Al Hilal) at 00:52. The commentator: \"Goal Núñez scores Chair one-nil Al Hilal\" 3 so far.",
+    "correct": true,
+    "mode": "offline",
+    "latency": 0.494
+   },
+   {
+    "lang": "ar",
+    "q": "Who equalised for Al Nassr?",
+    "as_of": 160,
+    "expect": "answered",
+    "got": "partial",
+    "answer": "Goal by Sadio Mané (Al Nassr) at 01:24. The commentator: \"Equaliser for victory Sadio Mané to pay in top corner 1\"",
+    "correct": true,
+    "mode": "offline",
+    "latency": 0.479
+   },
+   {
+    "lang": "ar",
+    "q": "Who took the penalty?",
+    "as_of": 160,
+    "expect": "answered",
+    "got": "partial",
+    "answer": "The penalty at 01:56 was followed by a goal by Sergej Milinković-Savić at 02:10. The commentator: \"Sergej Milinković-Savić executes scores Al Hilal takes the lead two-one\"",
+    "correct": true,
+    "mode": "offline",
+    "latency": 0.518
+   },
+   {
+    "lang": "ar",
+    "q": "Who got a yellow card?",
+    "as_of": 160,
+    "expect": "answered",
+    "got": "partial",
+    "answer": "Yellow card by Marcelo Brozović (Al Nassr) at 00:38. The commentator: \"Yellow card for Brozović after foul Salem Al-Dawsari\"",
+    "correct": true,
+    "mode": "offline",
+    "latency": 0.476
+   },
+   {
+    "lang": "ar",
+    "q": "Has there been a penalty?",
+    "as_of": 100,
+    "expect": "not_mentioned",
+    "got": "not_mentioned",
+    "answer": "No penalty has been mentioned in the commentary so far (up to 01:40).",
+    "correct": true,
+    "mode": "offline",
+    "latency": 0.554
+   },
+   {
+    "lang": "ar",
+    "q": "Did Ronaldo score?",
+    "as_of": 160,
+    "expect": "not_mentioned",
+    "got": "not_mentioned",
+    "answer": "No goal for Cristiano Ronaldo has been mentioned in the commentary so far (up to 02:40).",
+    "correct": true,
+    "mode": "offline",
+    "latency": 0.491
+   },
+   {
+    "lang": "de",
+    "q": "Who scored first?",
+    "as_of": 160,
+    "expect": "answered",
+    "got": "partial",
+    "answer": "Goal by Serhou Guirassy (Borussia Dortmund) at 00:52. The commentator: \"Goal, Guirassy is headed for the corner of Brandt, one to zero.\" 3 so far.",
+    "correct": true,
+    "mode": "offline",
+    "latency": 0.547
+   },
+   {
+    "lang": "de",
+    "q": "Who equalised for City?",
+    "as_of": 160,
+    "expect": "answered",
+    "got": "partial",
+    "answer": "Goal (Manchester City) at 01:24. The commentator: \"Equaliser for City, Holland meets from a short distance, one to one.\"",
+    "correct": false,
+    "mode": "offline",
+    "latency": 0.859
+   },
+   {
+    "lang": "de",
+    "q": "Who was sent off?",
+    "as_of": 160,
+    "expect": "answered",
+    "got": "partial",
+    "answer": "Red card by Rúben Dias (Manchester City) at 01:56. The commentator: \"Second yellow card for Rúben Dias after the second foul, City only to tent.\"",
+    "correct": true,
+    "mode": "offline",
+    "latency": 3.529
+   },
+   {
+    "lang": "de",
+    "q": "Who scored the winning goal?",
+    "as_of": 160,
+    "expect": "answered",
+    "got": "partial",
+    "answer": "Goal by Marcel Sabitzer (Borussia Dortmund) at 02:12. The commentator: \"Goal for BVB, Sabitzer with a thunderous strike in the top corner, two to one.\" 3 so far.",
+    "correct": true,
+    "mode": "offline",
+    "latency": 0.499
+   },
+   {
+    "lang": "de",
+    "q": "Has anyone been sent off?",
+    "as_of": 100,
+    "expect": "not_mentioned",
+    "got": "not_mentioned",
+    "answer": "No red card has been mentioned in the commentary so far (up to 01:40).",
+    "correct": true,
+    "mode": "offline",
+    "latency": 0.534
+   },
+   {
+    "lang": "de",
+    "q": "Did Foden score?",
+    "as_of": 160,
+    "expect": "not_mentioned",
+    "got": "not_mentioned",
+    "answer": "No goal for Phil Foden has been mentioned in the commentary so far (up to 02:40).",
+    "correct": true,
+    "mode": "offline",
+    "latency": 0.577
+   },
+   {
+    "lang": "es",
+    "q": "Who scored first?",
+    "as_of": 190,
+    "expect": "answered",
+    "got": "partial",
+    "answer": "Goal at 00:54. The commentator: \"Goal, Belingan tops near post, one to zero.\" 3 so far.",
+    "correct": false,
+    "mode": "offline",
+    "latency": 0.468
+   },
+   {
+    "lang": "es",
+    "q": "Who equalised for Bayern?",
+    "as_of": 190,
+    "expect": "answered",
+    "got": "partial",
+    "answer": "Goal (FC Bayern München) at 01:56. The commentator: \"Equaliser Bayern, Kein takes advantage of rebound and fires it, one by one.\"",
+    "correct": false,
+    "mode": "offline",
+    "latency": 0.459
+   },
+   {
+    "lang": "es",
+    "q": "Was there a penalty?",
+    "as_of": 190,
+    "expect": "answered",
+    "got": "partial",
+    "answer": "Penalty at 02:26. The commentator: \"There is no penalty, the referee maintains its decision and continues to play.\"",
+    "correct": true,
+    "mode": "offline",
+    "latency": 0.399
+   },
+   {
+    "lang": "es",
+    "q": "Who got a yellow card?",
+    "as_of": 190,
+    "expect": "answered",
+    "got": "partial",
+    "answer": "Yellow card by Dayot Upamecano (FC Bayern München) at 00:40. The commentator: \"Yellow card for Upamecano for knocking down Vinícius in counter-attack.\"",
+    "correct": true,
+    "mode": "offline",
+    "latency": 0.427
+   },
+   {
+    "lang": "es",
+    "q": "Who scored the winner?",
+    "as_of": 190,
+    "expect": "answered",
+    "got": "partial",
+    "answer": "Goal by Federico Valverde (Real Madrid) at 02:40. The commentator: \"Valverde stunning goal from outside the area, two to one for Madrid.\" 3 so far.",
+    "correct": true,
+    "mode": "offline",
+    "latency": 0.387
+   },
+   {
+    "lang": "es",
+    "q": "Has anyone scored?",
+    "as_of": 45,
+    "expect": "not_mentioned",
+    "got": "not_mentioned",
+    "answer": "No goal has been mentioned in the commentary so far (up to 00:45).",
+    "correct": true,
+    "mode": "offline",
+    "latency": 0.535
+   },
+   {
+    "lang": "es",
+    "q": "Did Mbappé score?",
+    "as_of": 190,
+    "expect": "not_mentioned",
+    "got": "not_mentioned",
+    "answer": "No goal for Kylian Mbappé has been mentioned in the commentary so far (up to 03:10).",
+    "correct": true,
+    "mode": "offline",
+    "latency": 0.433
+   },
+   {
+    "lang": "fr",
+    "q": "Who scored first?",
+    "as_of": 155,
+    "expect": "answered",
+    "got": "partial",
+    "answer": "Goal by Désiré Doué (Paris Saint-Germain) at 00:52. The commentator: \"Goal, Doué chew Konaté and trumpet Alisson, one to zero.\" 2 so far.",
+    "correct": true,
+    "mode": "offline",
+    "latency": 0.578
+   },
+   {
+    "lang": "fr",
+    "q": "Who equalised for Liverpool?",
+    "as_of": 155,
+    "expect": "answered",
+    "got": "partial",
+    "answer": "Goal by Jeremie Frimpong (Liverpool) at 01:22. The commentator: \"Equaliser of the Reds, Wirz takes over cross from Frimpong.\"",
+    "correct": false,
+    "mode": "offline",
+    "latency": 0.425
+   },
+   {
+    "lang": "fr",
+    "q": "Who took the penalty?",
+    "as_of": 155,
+    "expect": "answered",
+    "got": "partial",
+    "answer": "No, no goal is reported straight after the penalty at 01:54. Next, the commentator said: \"Dembélé transforms the penalty into a force, two by one for Paris.\"",
+    "correct": true,
+    "mode": "offline",
+    "latency": 0.443
+   },
+   {
+    "lang": "fr",
+    "q": "Who was booked?",
+    "as_of": 155,
+    "expect": "answered",
+    "got": "partial",
+    "answer": "Yellow card by Alexis Mac Allister (Liverpool) at 01:08. The commentator: \"Yellow card for Mac Allister, guilty of a late tackle.\"",
+    "correct": true,
+    "mode": "offline",
+    "latency": 0.423
+   },
+   {
+    "lang": "fr",
+    "q": "Has there been a penalty?",
+    "as_of": 100,
+    "expect": "not_mentioned",
+    "got": "not_mentioned",
+    "answer": "No penalty has been mentioned in the commentary so far (up to 01:40).",
+    "correct": true,
+    "mode": "offline",
+    "latency": 0.464
+   },
+   {
+    "lang": "fr",
+    "q": "Did Salah score?",
+    "as_of": 155,
+    "expect": "not_mentioned",
+    "got": "not_mentioned",
+    "answer": "No goal for Mohamed Salah has been mentioned in the commentary so far (up to 02:35).",
+    "correct": true,
+    "mode": "offline",
+    "latency": 0.478
+   },
+   {
+    "lang": "it",
+    "q": "Who scored first?",
+    "as_of": 155,
+    "expect": "answered",
+    "got": "partial",
+    "answer": "Goal by Dušan Vlahović (Juventus) at 00:52. The commentator: \"Goal of Juventus, left Vlahović under the cross, zero to one.\" 3 so far.",
+    "correct": true,
+    "mode": "offline",
+    "latency": 0.933
+   },
+   {
+    "lang": "it",
+    "q": "Who equalised for Milan?",
+    "as_of": 155,
+    "expect": "answered",
+    "got": "partial",
+    "answer": "Goal by Adrien Rabiot (AC Milan) at 01:22. The commentator: \"Equaliser of Milan, Rabiot inserts and beats Di Gregorio, one-all.\" 2 so far.",
+    "correct": true,
+    "mode": "offline",
+    "latency": 0.499
+   },
+   {
+    "lang": "it",
+    "q": "Who took the penalty?",
+    "as_of": 155,
+    "expect": "answered",
+    "got": "partial",
+    "answer": "The penalty at 01:54 was followed by a goal by Christian Pulisic at 02:08. The commentator: \"Pulisic from the spot, goal, Milan ahead two-one.\"",
+    "correct": true,
+    "mode": "offline",
+    "latency": 0.485
+   },
+   {
+    "lang": "it",
+    "q": "Who got a yellow card?",
+    "as_of": 155,
+    "expect": "answered",
+    "got": "partial",
+    "answer": "Yellow card by Fikayo Tomori (AC Milan) at 00:38. The commentator: \"Yellow card for Tomori, late intervention on Yıldız.\"",
+    "correct": true,
+    "mode": "offline",
+    "latency": 0.415
+   },
+   {
+    "lang": "it",
+    "q": "Was there a penalty?",
+    "as_of": 100,
+    "expect": "not_mentioned",
+    "got": "not_mentioned",
+    "answer": "No penalty has been mentioned in the commentary so far (up to 01:40).",
+    "correct": true,
+    "mode": "offline",
+    "latency": 0.415
+   },
+   {
+    "lang": "it",
+    "q": "Did Leão score?",
+    "as_of": 155,
+    "expect": "not_mentioned",
+    "got": "not_mentioned",
+    "answer": "No goal for Rafael Leão has been mentioned in the commentary so far (up to 02:35).",
+    "correct": true,
+    "mode": "offline",
+    "latency": 0.384
+   }
+  ]
+ },
+ "split_shown": "test",
+ "rag_local": {
+  "n": 31,
+  "mode": "llm",
+  "llm_answers": 31,
+  "llm_model": "qwen3.5:4b",
+  "llm_provider": "Ollama",
+  "llm_events": false,
+  "accuracy": 0.8064516129032258,
+  "answer_accuracy": 0.7142857142857143,
+  "abstain_recall": 1.0,
+  "false_answer_rate": 0.0,
+  "median_latency": 63.764,
+  "rows": [
+   {
+    "lang": "ar",
+    "q": "Who scored first?",
+    "as_of": 160,
+    "expect": "answered",
+    "got": "answered",
+    "answer": "Darwin Núñez of Al Hilal scored the first goal at 00:52.",
+    "correct": true,
+    "mode": "llm",
+    "latency": 58.988
+   },
+   {
+    "lang": "ar",
+    "q": "Who equalised for Al Nassr?",
+    "as_of": 160,
+    "expect": "answered",
+    "got": "answered",
+    "answer": "Sadio Mané scored the equalizing goal for Al Nassr at 01:24.",
+    "correct": true,
+    "mode": "llm",
+    "latency": 49.047
+   },
+   {
+    "lang": "ar",
+    "q": "Who took the penalty?",
+    "as_of": 160,
+    "expect": "answered",
+    "got": "answered",
+    "answer": "Íñigo Martínez (Al Nassr) took the penalty.",
+    "correct": false,
+    "mode": "llm",
+    "latency": 50.213
+   },
+   {
+    "lang": "ar",
+    "q": "Who got a yellow card?",
+    "as_of": 160,
+    "expect": "answered",
+    "got": "answered",
+    "answer": "Marcelo Brozović (Al Nassr) received a yellow card at 00:38.",
+    "correct": true,
+    "mode": "llm",
+    "latency": 53.384
+   },
+   {
+    "lang": "ar",
+    "q": "Has there been a penalty?",
+    "as_of": 100,
+    "expect": "not_mentioned",
+    "got": "not_mentioned",
+    "answer": "No, there has not been a penalty mentioned in the commentary so far.",
+    "correct": true,
+    "mode": "llm",
+    "latency": 51.965
+   },
+   {
+    "lang": "ar",
+    "q": "Did Ronaldo score?",
+    "as_of": 160,
+    "expect": "not_mentioned",
+    "got": "not_mentioned",
+    "answer": "Ronaldo did not score in this match; he took a shot that was saved by Bounou at 00:25, but no goal is recorded for him in the events.",
+    "correct": true,
+    "mode": "llm",
+    "latency": 54.855
+   },
+   {
+    "lang": "de",
+    "q": "Who scored first?",
+    "as_of": 160,
+    "expect": "answered",
+    "got": "answered",
+    "answer": "Serhou Guirassy scored the first goal for Borussia Dortmund at 00:52.",
+    "correct": true,
+    "mode": "llm",
+    "latency": 63.764
+   },
+   {
+    "lang": "de",
+    "q": "Who equalised for City?",
+    "as_of": 160,
+    "expect": "answered",
+    "got": "answered",
+    "answer": "Phil Foden scored the equalizing goal for Manchester City at 01:24.",
+    "correct": false,
+    "mode": "llm",
+    "latency": 65.828
+   },
+   {
+    "lang": "de",
+    "q": "Who was sent off?",
+    "as_of": 160,
+    "expect": "answered",
+    "got": "answered",
+    "answer": "Rúben Dias (Manchester City) was sent off.",
+    "correct": true,
+    "mode": "llm",
+    "latency": 62.308
+   },
+   {
+    "lang": "de",
+    "q": "Who scored the winning goal?",
+    "as_of": 160,
+    "expect": "answered",
+    "got": "answered",
+    "answer": "Marcel Sabitzer scored the winning goal for Borussia Dortmund at 02:12.",
+    "correct": true,
+    "mode": "llm",
+    "latency": 68.624
+   },
+   {
+    "lang": "de",
+    "q": "Has anyone been sent off?",
+    "as_of": 100,
+    "expect": "not_mentioned",
+    "got": "not_mentioned",
+    "answer": "No one has been sent off in the commentary so far; only a yellow card was shown to Joško Gvardiol.",
+    "correct": true,
+    "mode": "llm",
+    "latency": 57.917
+   },
+   {
+    "lang": "de",
+    "q": "Did Foden score?",
+    "as_of": 160,
+    "expect": "not_mentioned",
+    "got": "not_mentioned",
+    "answer": "The provided commentary does not mention Foden scoring; it only states he made an assist for Haaland's goal.",
+    "correct": true,
+    "mode": "llm",
+    "latency": 53.23
+   },
+   {
+    "lang": "es",
+    "q": "Who scored first?",
+    "as_of": 190,
+    "expect": "answered",
+    "got": "answered",
+    "answer": "Federico Valverde scored the first goal for Real Madrid at 00:54.",
+    "correct": false,
+    "mode": "llm",
+    "latency": 88.1
+   },
+   {
+    "lang": "es",
+    "q": "Who equalised for Bayern?",
+    "as_of": 190,
+    "expect": "answered",
+    "got": "answered",
+    "answer": "Harry Kane equalised for FC Bayern München at 01:56.",
+    "correct": true,
+    "mode": "llm",
+    "latency": 52.038
+   },
+   {
+    "lang": "es",
+    "q": "Was there a penalty?",
+    "as_of": 190,
+    "expect": "answered",
+    "got": "answered",
+    "answer": "No, there was no penalty awarded despite the VAR review of Rüdiger's potential handball.",
+    "correct": true,
+    "mode": "llm",
+    "latency": 52.137
+   },
+   {
+    "lang": "es",
+    "q": "Who got a yellow card?",
+    "as_of": 190,
+    "expect": "answered",
+    "got": "answered",
+    "answer": "Dayot Upamecano (FC Bayern München) received a yellow card at 00:40 for knocking down Vinícius in a counter-attack.",
+    "correct": true,
+    "mode": "llm",
+    "latency": 53.909
+   },
+   {
+    "lang": "es",
+    "q": "Who scored the winner?",
+    "as_of": 190,
+    "expect": "answered",
+    "got": "answered",
+    "answer": "Federico Valverde scored the winning goal for Real Madrid at 02:40.",
+    "correct": true,
+    "mode": "llm",
+    "latency": 51.815
+   },
+   {
+    "lang": "es",
+    "q": "Has anyone scored?",
+    "as_of": 45,
+    "expect": "not_mentioned",
+    "got": "not_mentioned",
+    "answer": "No goals have been mentioned in the commentary so far (00:45).",
+    "correct": true,
+    "mode": "llm",
+    "latency": 49.716
+   },
+   {
+    "lang": "es",
+    "q": "Did Mbappé score?",
+    "as_of": 190,
+    "expect": "not_mentioned",
+    "got": "not_mentioned",
+    "answer": "Mbappé is listed in the lineup but has not been mentioned as scoring in the commentary so far.",
+    "correct": true,
+    "mode": "llm",
+    "latency": 53.022
+   },
+   {
+    "lang": "fr",
+    "q": "Who scored first?",
+    "as_of": 155,
+    "expect": "answered",
+    "got": "answered",
+    "answer": "Désiré Doué of Paris Saint-Germain scored the first goal at 00:52.",
+    "correct": true,
+    "mode": "llm",
+    "latency": 125.523
+   },
+   {
+    "lang": "fr",
+    "q": "Who equalised for Liverpool?",
+    "as_of": 155,
+    "expect": "answered",
+    "got": "answered",
+    "answer": "Jeremie Frimpong scored the goal that equalized for Liverpool.",
+    "correct": false,
+    "mode": "llm",
+    "latency": 123.293
+   },
+   {
+    "lang": "fr",
+    "q": "Who took the penalty?",
+    "as_of": 155,
+    "expect": "answered",
+    "got": "answered",
+    "answer": "Virgil van Dijk took the penalty for Liverpool.",
+    "correct": false,
+    "mode": "llm",
+    "latency": 136.551
+   },
+   {
+    "lang": "fr",
+    "q": "Who was booked?",
+    "as_of": 155,
+    "expect": "answered",
+    "got": "answered",
+    "answer": "Alexis Mac Allister (Liverpool) was booked at 01:08.",
+    "correct": true,
+    "mode": "llm",
+    "latency": 154.116
+   },
+   {
+    "lang": "fr",
+    "q": "Has there been a penalty?",
+    "as_of": 100,
+    "expect": "not_mentioned",
+    "got": "not_mentioned",
+    "answer": "No penalty has been mentioned in the commentary so far (01:40). The events recorded include goals, a yellow card, and a substitution, but no penalty decision.",
+    "correct": true,
+    "mode": "llm",
+    "latency": 140.687
+   },
+   {
+    "lang": "fr",
+    "q": "Did Salah score?",
+    "as_of": 155,
+    "expect": "not_mentioned",
+    "got": "not_mentioned",
+    "answer": "Mohamed Salah has not been mentioned as scoring in the commentary so far.",
+    "correct": true,
+    "mode": "llm",
+    "latency": 169.348
+   },
+   {
+    "lang": "it",
+    "q": "Who scored first?",
+    "as_of": 155,
+    "expect": "answered",
+    "got": "answered",
+    "answer": "Dušan Vlahović (Juventus) scored the first goal at 00:52.",
+    "correct": true,
+    "mode": "llm",
+    "latency": 170.053
+   },
+   {
+    "lang": "it",
+    "q": "Who equalised for Milan?",
+    "as_of": 155,
+    "expect": "answered",
+    "got": "answered",
+    "answer": "Adrien Rabiot scored the equalising goal for AC Milan at 01:22.",
+    "correct": true,
+    "mode": "llm",
+    "latency": 162.797
+   },
+   {
+    "lang": "it",
+    "q": "Who took the penalty?",
+    "as_of": 155,
+    "expect": "answered",
+    "got": "answered",
+    "answer": "Federico Gatti (Juventus) took the penalty kick for AC Milan at 02:08.",
+    "correct": false,
+    "mode": "llm",
+    "latency": 156.472
+   },
+   {
+    "lang": "it",
+    "q": "Who got a yellow card?",
+    "as_of": 155,
+    "expect": "answered",
+    "got": "answered",
+    "answer": "Fikayo Tomori (AC Milan) received a yellow card at 00:38.",
+    "correct": true,
+    "mode": "llm",
+    "latency": 142.651
+   },
+   {
+    "lang": "it",
+    "q": "Was there a penalty?",
+    "as_of": 100,
+    "expect": "not_mentioned",
+    "got": "not_mentioned",
+    "answer": "No penalty has been mentioned in the commentary so far; the match is currently scoreless after Rabiot's equalizer at 01:22.",
+    "correct": true,
+    "mode": "llm",
+    "latency": 138.733
+   },
+   {
+    "lang": "it",
+    "q": "Did Leão score?",
+    "as_of": 155,
+    "expect": "not_mentioned",
+    "got": "not_mentioned",
+    "answer": "Leão did not score in this match; the goals were scored by Dušan Vlahović (Juventus), Adrien Rabiot (AC Milan), and Christian Pulisic (AC Milan). The commentary mentions Leão receiving a cross from Modrić and being held by Gatti for a penalty, but he did not score.",
+    "correct": true,
+    "mode": "llm",
+    "latency": 171.827
+   }
+  ]
+ }
+}

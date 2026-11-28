@@ -1,0 +1,63 @@
+# Italian football commentary glossary.
+- {terms: [gol, goal, goool, gooool, goooool, rete], en: goal, cat: goal}
+- {terms: [golazo, golasso, golazzo, gran gol, eurogol], en: stunning goal, cat: goal}
+- {terms: [autogol, autorete], en: own goal, cat: goal}
+- {terms: [pareggio, pareggia, il pareggio], en: equaliser, cat: goal}
+- {terms: [tripletta], en: hat-trick, cat: goal}
+- {terms: [doppietta], en: brace, cat: goal}
+- {terms: [incrocio dei pali, all'incrocio, sette, il sette, l'incrocio], en: top corner, cat: general}
+- {terms: [palo, il palo], en: post, cat: chance}
+- {terms: [traversa, la traversa], en: crossbar, cat: chance}
+- {terms: [legno, i legni], en: woodwork, cat: chance}
+- {terms: [in porta, verso la porta, nello specchio], en: on goal, cat: chance}
+- {terms: [la porta], en: the goal, cat: general}
+- {terms: [calcio d'angolo, corner, angolo], en: corner, cat: corner}
+- {terms: [rigore, calcio di rigore, penalty], en: penalty, cat: penalty}
+- {terms: [dischetto], en: penalty spot, cat: penalty}
+- {terms: [cartellino giallo, ammonito, ammonizione, giallo], en: yellow card, cat: yellow}
+- {terms: [cartellino rosso, espulso, espulsione, rosso diretto, rosso], en: red card, cat: red}
+- {terms: [doppio giallo, seconda ammonizione, doppia ammonizione], en: second yellow card, cat: red}
+- {terms: [fuorigioco, fuori gioco, offside], en: offside, cat: offside}
+- {terms: [var, al var, on field review], en: VAR, cat: var}
+- {terms: [sostituzione, cambio], en: substitution, cat: sub}
+- {terms: [portiere, estremo difensore, numero uno], en: goalkeeper, cat: general}
+- {terms: [parata, paratona, miracolo, intervento prodigioso, salvataggio], en: great save, cat: save}
+- {terms: [rovesciata], en: bicycle kick, cat: chance}
+- {terms: [sforbiciata, semirovesciata], en: scissor kick, cat: chance}
+- {terms: [pallonetto, scavetto, cucchiaio], en: chip, cat: chance}
+- {terms: [tunnel], en: nutmeg, cat: general}
+- {terms: [colpo di tacco, tacco], en: backheel, cat: general}
+- {terms: [colpo di testa, incornata, zuccata, stacco di testa], en: header, cat: chance}
+- {terms: [tiro al volo, al volo, volée], en: volley, cat: chance}
+- {terms: [bordata, sassata, missile, botta, cannonata, staffilata], en: thunderous strike, cat: chance}
+- {terms: [contropiede, ripartenza], en: counter-attack, cat: general}
+- {terms: [uno contro uno, a tu per tu], en: one-on-one, cat: chance}
+- {terms: [a botta sicura], en: from point-blank range, cat: chance}
+- {terms: [punizione, calcio di punizione, calcio piazzato], en: free kick, cat: freekick}
+- {terms: [triangolo, uno-due], en: one-two, cat: general}
+- {terms: [cross, traversone], en: cross, cat: general}
+- {terms: [area di rigore, area], en: penalty area, cat: general}
+- {terms: [area piccola], en: six-yard box, cat: general}
+- {terms: [recupero, minuti di recupero], en: stoppage time, cat: general}
+- {terms: [intervallo, fine primo tempo], en: half-time, cat: halftime}
+- {terms: [triplice fischio, fischio finale], en: final whistle, cat: fulltime}
+- {terms: [calcio d'inizio], en: kick-off, cat: kickoff}
+- {terms: [arbitro, direttore di gara, fischietto], en: referee, cat: general}
+- {terms: [la sfera, il pallone, la palla], en: the ball, cat: general}
+- {terms: [rimonta], en: comeback, cat: general}
+- {terms: [infortunio, infortunato], en: injured, cat: injury}
+- {terms: [rimessa laterale], en: throw-in, cat: general}
+- {terms: [rinvio dal fondo], en: goal kick, cat: general}
+- {terms: [tackle, scivolata, entrata], en: tackle, cat: foul}
+- {terms: [fallo], en: foul, cat: foul}
+- {terms: [panchina], en: bench, cat: general}
+- {terms: [mister], en: coach, cat: general}
+- {terms: [bomber, centravanti], en: striker, cat: general}
+- {terms: [trequartista], en: attacking midfielder, cat: general}
+- {terms: [regista], en: deep-lying playmaker, cat: general}
+- {terms: [catenaccio], en: ultra-defensive "catenaccio" style, cat: general}
+- {terms: [respinta], en: rebound, cat: chance}
+- {terms: [dal dischetto, dagli undici metri], en: from the spot, cat: penalty}
+- {terms: [verticalizza], en: plays it forward, cat: general}
+- {terms: [nerazzurro, nerazzurri], en: Inter, cat: general}
+- {terms: [bianconero, bianconeri], en: Juventus, cat: general}

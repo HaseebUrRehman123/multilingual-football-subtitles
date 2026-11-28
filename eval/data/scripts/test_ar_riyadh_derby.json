@@ -1,0 +1,30 @@
+{
+  "lang": "ar",
+  "split": "test",
+  "title": "Al Hilal v Al Nassr (held-out test match, MSA + Gulf dialect)",
+  "teams": ["hil", "nas"],
+  "referee": "Mohammed Al-Hoaish",
+  "kickoff": 0,
+  "note": "Held-out: written after the glossary was frozen and never used for tuning. variety=gulf marks Saudi/Gulf commentator dialect. 'asr' = simulated recognition errors.",
+  "utterances": [
+    {"t": 2, "dur": 5, "variety": "msa", "src": "صافرة البداية في ديربي الرياض بين الهلال والنصر.", "asr": "صافره البدايه في ديربي الرياض بين الهلال والنصر", "en": "Kick-off in the Riyadh derby between Al Hilal and Al Nassr.", "names": ["Al Hilal", "Al Nassr"]},
+    {"t": 13, "dur": 6, "variety": "gulf", "src": "روبن نيفيز يمرر لمالكوم، ومالكوم يراوغ سلطان الغنام.", "asr": "روبن نيفز يمرر لمالكم ومالكوم يراوغ سلطان الغنام", "en": "Rúben Neves passes to Malcom, and Malcom dribbles past Sultan Al-Ghannam.", "names": ["Rúben Neves", "Malcom", "Sultan Al-Ghannam"]},
+    {"t": 25, "dur": 6, "variety": "msa", "src": "تسديدة قوية من رونالدو، وبونو يتصدى ببراعة!", "asr": "تسديده قويه من رونالدو وبونو يتصدى ببراعه", "en": "A powerful shot from Ronaldo, and Bounou saves brilliantly!", "names": ["Ronaldo", "Bounou"]},
+    {"t": 38, "dur": 6, "variety": "msa", "src": "بطاقة صفراء لبروزوفيتش بعد عرقلة سالم الدوسري.", "asr": "بطاقه صفراء لبروزوفيتش بعد عرقله سالم الدوسري", "en": "A yellow card for Brozović after tripping Salem Al-Dawsari.", "names": ["Brozović", "Salem Al-Dawsari"]},
+    {"t": 52, "dur": 6, "variety": "gulf", "src": "قوووول! نونيز يسجل برأسية، واحد صفر للزعيم!", "asr": "قول نونيز يسجل براسيه واحد صفر للزعيم", "en": "Goooal! Núñez scores with a header, one-nil to Al Hilal!", "names": ["Núñez"]},
+    {"t": 68, "dur": 6, "variety": "msa", "src": "العرضية جاءت من جواو كانسيلو على الجهة اليمنى.", "asr": "العرضيه جاءت من جواو كانسيلو على الجهه اليمنى", "en": "The cross came from João Cancelo on the right.", "names": ["João Cancelo"]},
+    {"t": 84, "dur": 6, "variety": "gulf", "src": "التعادل للنصر! ساديو ماني يسددها في الزاوية، واحد واحد.", "asr": "التعادل للنصر ساديو ماني يسددها في الزاويه واحد واحد", "en": "Al Nassr equalise! Sadio Mané fires it into the corner, one-all.", "names": ["Sadio Mané"]},
+    {"t": 100, "dur": 6, "variety": "msa", "src": "تبديل في الهلال: يدخل ماركوس ليوناردو بدلاً من مالكوم.", "asr": "تبديل في الهلال يدخل ماركوس ليوناردو بدلا من مالكوم", "en": "Substitution for Al Hilal: Marcos Leonardo comes on for Malcom.", "names": ["Marcos Leonardo", "Malcom"]},
+    {"t": 116, "dur": 6, "variety": "msa", "src": "ضربة جزاء للهلال! إينيغو مارتينيز يعرقل نونيز.", "asr": "ضربه جزاء للهلال اينيغو مارتينيز يعرقل نونيز", "en": "Penalty to Al Hilal! Íñigo Martínez trips Núñez.", "names": ["Íñigo Martínez", "Núñez"]},
+    {"t": 130, "dur": 6, "variety": "gulf", "src": "ميلينكوفيتش سافيتش ينفذ ويسجل، الهلال يتقدم اثنين واحد.", "asr": "ميلينكوفيتش سافيتش ينفذ ويسجل الهلال يتقدم اثنين واحد", "en": "Milinković-Savić takes it and scores, Al Hilal lead two-one.", "names": ["Milinković-Savić"]},
+    {"t": 146, "dur": 5, "variety": "msa", "src": "نهاية المباراة، الهلال يفوز بالديربي.", "asr": "نهايه المباراه الهلال يفوز بالديربي", "en": "End of the match, Al Hilal win the derby.", "names": ["Al Hilal"]}
+  ],
+  "qa": [
+    {"q": "Who scored first?", "as_of": 160, "expect": "answered", "must_any": ["Núñez", "Nunez"]},
+    {"q": "Who equalised for Al Nassr?", "as_of": 160, "expect": "answered", "must_any": ["Mané", "Mane"]},
+    {"q": "Who took the penalty?", "as_of": 160, "expect": "answered", "must_any": ["Milinković", "Milinkovic", "Savić", "Savic"]},
+    {"q": "Who got a yellow card?", "as_of": 160, "expect": "answered", "must_any": ["Brozović", "Brozovic"]},
+    {"q": "Has there been a penalty?", "as_of": 100, "expect": "not_mentioned"},
+    {"q": "Did Ronaldo score?", "as_of": 160, "expect": "not_mentioned"}
+  ]
+}

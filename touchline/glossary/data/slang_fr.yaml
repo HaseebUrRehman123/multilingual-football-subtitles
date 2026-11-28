@@ -1,0 +1,59 @@
+# French football commentary glossary.
+- {terms: [but, buuut, buuuut, buuuuut], en: goal, cat: goal}
+- {terms: [golazo, quel but], en: stunning goal, cat: goal}
+- {terms: [contre son camp, csc, but contre son camp], en: own goal, cat: goal}
+- {terms: [égalisation, égalise, l'égalisation], en: equaliser, cat: goal}
+- {terms: [triplé, coup du chapeau], en: hat-trick, cat: goal}
+- {terms: [doublé], en: brace, cat: goal}
+- {terms: [au fond des filets, au fond, mettre au fond], en: into the back of the net, cat: goal}
+- {terms: [lucarne], en: top corner, cat: general}
+- {terms: [petit filet, le petit filet], en: side netting, cat: chance}
+- {terms: [poteau, le poteau, montant], en: post, cat: chance}
+- {terms: [transversale, la transversale, la barre, barre transversale], en: crossbar, cat: chance}
+- {terms: [corner, coup de pied de coin], en: corner, cat: corner}
+- {terms: [penalty, péno, pénalty, coup de pied de réparation], en: penalty, cat: penalty}
+- {terms: [point de penalty], en: penalty spot, cat: penalty}
+- {terms: [carton jaune, averti, avertissement, le jaune], en: yellow card, cat: yellow}
+- {terms: [carton rouge, expulsé, expulsion, exclu, le rouge, rouge direct], en: red card, cat: red}
+- {terms: [deuxième jaune, second carton jaune], en: second yellow card, cat: red}
+- {terms: [hors-jeu, hors jeu], en: offside, cat: offside}
+- {terms: [var, la var, assistance vidéo], en: VAR, cat: var}
+- {terms: [remplacement, changement], en: substitution, cat: sub}
+- {terms: [entre en jeu, fait son entrée], en: comes on, cat: sub}
+- {terms: [gardien, portier, le dernier rempart, gardien de but], en: goalkeeper, cat: general}
+- {terms: [arrêt, parade, claquette, superbe arrêt, horizontale], en: great save, cat: save}
+- {terms: [retourné, retourné acrobatique], en: bicycle kick, cat: chance}
+- {terms: [ciseau, ciseaux], en: scissor kick, cat: chance}
+- {terms: [lob, piqué, ballon piqué], en: chip, cat: chance}
+- {terms: [petit pont], en: nutmeg, cat: general}
+- {terms: [talonnade], en: backheel, cat: general}
+- {terms: [coup de tête, tête piquée], en: header, cat: chance}
+- {terms: [reprise de volée, volée], en: volley, cat: chance}
+- {terms: [patate, pralin, mine, frappe de mule, missile], en: thunderous strike, cat: chance}
+- {terms: [caviar], en: perfect pass, cat: general}
+- {terms: [contre-attaque, contre attaque], en: counter-attack, cat: general}
+- {terms: [face-à-face, face à face], en: one-on-one, cat: chance}
+- {terms: [à bout portant], en: point-blank, cat: chance}
+- {terms: [coup franc, coup-franc], en: free kick, cat: freekick}
+- {terms: [une-deux, un-deux], en: one-two, cat: general}
+- {terms: [centre en retrait], en: cutback, cat: chance}
+- {terms: [surface de réparation, la surface], en: penalty area, cat: general}
+- {terms: [les six mètres, six mètres], en: six-yard box, cat: general}
+- {terms: [temps additionnel, arrêts de jeu], en: stoppage time, cat: general}
+- {terms: [mi-temps, la pause], en: half-time, cat: halftime}
+- {terms: [coup de sifflet final], en: final whistle, cat: fulltime}
+- {terms: [coup d'envoi], en: kick-off, cat: kickoff}
+- {terms: [l'arbitre, arbitre, l'homme en noir], en: referee, cat: general}
+- {terms: [le cuir, le ballon rond], en: the ball, cat: general}
+- {terms: [remontada], en: comeback, cat: general}
+- {terms: [blessé, blessure], en: injured, cat: injury}
+- {terms: [touche, rentrée de touche], en: throw-in, cat: general}
+- {terms: [sauvetage sur la ligne], en: goal-line clearance, cat: save}
+- {terms: [dégagement], en: clearance, cat: general}
+- {terms: [tacle, tacle glissé], en: tackle, cat: foul}
+- {terms: [faute], en: foul, cat: foul}
+- {terms: [banc, banc de touche], en: bench, cat: general}
+- {terms: [pépite], en: wonderkid, cat: general}
+- {terms: [buteur, renard des surfaces], en: striker, cat: general}
+- {terms: [frappe], en: strike, cat: chance}
+- {terms: [centre], en: cross, cat: general}

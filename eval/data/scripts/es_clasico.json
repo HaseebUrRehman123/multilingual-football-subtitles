@@ -1,0 +1,40 @@
+{
+  "lang": "es",
+  "title": "Real Madrid v FC Barcelona (scripted test match)",
+  "teams": ["rma", "fcb"],
+  "referee": "José María Sánchez Martínez",
+  "kickoff": 0,
+  "note": "Scripted by the project team. 'asr' = simulated recognition errors (names, accents) typical of Whisper; real ASR is measured on audio separately.",
+  "utterances": [
+    {"t": 2, "dur": 5, "src": "Arranca el partido en el Bernabéu, saca el Barcelona.", "asr": "Arranca el partido en el Bernabeu, saca el Barcelona.", "en": "The match is under way at the Bernabéu, Barcelona kick off.", "names": ["Barcelona"]},
+    {"t": 12, "dur": 5, "src": "Pedri abre a la banda para Raphinha, que se va de Carvajal.", "asr": "Pedri abre a la banda para Rafinha, que se va de Carbajal.", "en": "Pedri opens it out wide for Raphinha, who goes past Carvajal.", "names": ["Pedri", "Raphinha", "Carvajal"]},
+    {"t": 22, "dur": 6, "src": "Centro de Raphinha y cabezazo de Lewandowski, ¡qué parada de Courtois!", "asr": "Centro de Rafiña y cabezazo de Levandoski, qué parada de Curtois.", "en": "Cross from Raphinha and a header from Lewandowski, what a save from Courtois!", "names": ["Raphinha", "Lewandowski", "Courtois"]},
+    {"t": 34, "dur": 5, "src": "Falta dura de Tchouaméni sobre Lamine Yamal, tarjeta amarilla.", "asr": "Falta dura de Chuameni sobre Lamin Yamal, tarjeta amarilla.", "en": "A hard foul by Tchouaméni on Lamine Yamal, yellow card.", "names": ["Tchouaméni", "Lamine Yamal"]},
+    {"t": 46, "dur": 5, "src": "Contragolpe del Madrid, Vinícius conduce y mete el pase de la muerte.", "asr": "Contragolpe del Madrid, Vinicius conduce y mete el pase de la muerte.", "en": "Madrid counter-attack, Vinícius drives forward and plays the cutback.", "names": ["Vinícius"]},
+    {"t": 52, "dur": 6, "src": "¡Gol! ¡Golazo de Mbappé! La clava en la escuadra, uno a cero.", "asr": "Gol, golazo de Mbapé, la clava en la escuadra, uno a cero.", "en": "Goal! A stunning goal from Mbappé! He fires it into the top corner, one-nil.", "names": ["Mbappé"]},
+    {"t": 66, "dur": 5, "src": "Mbappé abre el marcador en el minuto veinte, asistencia de Vinícius.", "asr": "Mbape abre el marcador en el minuto veinte, asistencia de Vinicius.", "en": "Mbappé opens the scoring in the twentieth minute, assisted by Vinícius.", "names": ["Mbappé", "Vinícius"]},
+    {"t": 80, "dur": 6, "src": "Reacciona el Barça, disparo de Fermín López que se estrella en el larguero.", "asr": "Reacciona el Barça, disparo de Fermín Lopes que se estrella en el larguero.", "en": "Barça respond, a shot from Fermín López that crashes against the crossbar.", "names": ["Fermín López"]},
+    {"t": 94, "dur": 6, "src": "Penalti a favor del Barcelona, Rüdiger derriba a Lewandowski dentro del área.", "asr": "Penalti a favor del Barcelona, Rudiger derriba a Lewandoski dentro del área.", "en": "Penalty to Barcelona, Rüdiger brings down Lewandowski inside the box.", "names": ["Rüdiger", "Lewandowski"]},
+    {"t": 108, "dur": 6, "src": "Lewandowski desde los once metros... ¡gol! Empata el Barcelona.", "asr": "Lewandowski desde los once metros, gol, empata el Barcelona.", "en": "Lewandowski from the spot... goal! Barcelona equalise.", "names": ["Lewandowski"]},
+    {"t": 122, "dur": 5, "src": "Descanso en el Bernabéu, uno a uno.", "asr": "Descanso en el Bernabéu, uno a uno.", "en": "Half-time at the Bernabéu, one-all.", "names": []},
+    {"t": 140, "dur": 5, "src": "Cambio en el Madrid: entra Rodrygo y sale Arda Güler.", "asr": "Cambio en el Madrid, entra Rodrigo y sale Arda Guler.", "en": "Substitution for Madrid: Rodrygo comes on and Arda Güler goes off.", "names": ["Rodrygo", "Arda Güler"]},
+    {"t": 154, "dur": 6, "src": "Tarjeta roja directa para Araújo por una entrada a Vinícius.", "asr": "Tarjeta roja directa para Araujo por una entrada a Vinicius.", "en": "A straight red card for Araújo for a tackle on Vinícius.", "names": ["Araújo", "Vinícius"]},
+    {"t": 168, "dur": 5, "src": "El Barça se queda con diez y Flick mueve el banquillo.", "asr": "El Barza se queda con diez y Flic mueve el banquillo.", "en": "Barça are down to ten men and Flick turns to his bench.", "names": ["Flick"]},
+    {"t": 182, "dur": 6, "src": "Bellingham recibe en la frontal, recorta y dispara... ¡gol del Madrid!", "asr": "Belingham recibe en la frontal, recorta y dispara, gol del Madrid.", "en": "Bellingham receives on the edge of the box, cuts inside and shoots... Madrid goal!", "names": ["Bellingham"]},
+    {"t": 196, "dur": 5, "src": "Dos a uno, Bellingham pone por delante a los blancos.", "asr": "Dos a uno, Bellingham pone por delante a los blancos.", "en": "Two-one, Bellingham puts the Whites in front.", "names": ["Bellingham"]},
+    {"t": 210, "dur": 6, "src": "Joan García evita el tercero con un paradón ante Valverde.", "asr": "Joan García evita el tercero con un paradón ante Balverde.", "en": "Joan García prevents a third with a great save to deny Valverde.", "names": ["Joan García", "Valverde"]},
+    {"t": 226, "dur": 6, "src": "¡Final del partido! El Real Madrid gana el Clásico dos a uno.", "asr": "Final del partido, el Real Madrid gana el clásico dos a uno.", "en": "Full-time! Real Madrid win the Clásico two-one.", "names": ["Real Madrid"]}
+  ],
+  "qa": [
+    {"q": "Who scored first?", "as_of": 240, "expect": "answered", "must_any": ["Mbapp"]},
+    {"q": "Who scored first?", "as_of": 40, "expect": "not_mentioned"},
+    {"q": "Who got a red card?", "as_of": 240, "expect": "answered", "must_any": ["Araújo", "Araujo"]},
+    {"q": "What did the commentator say about the red card?", "as_of": 240, "expect": "answered", "must_any": ["Araújo", "Araujo", "Vinícius", "Vinicius"]},
+    {"q": "Has anyone been sent off?", "as_of": 100, "expect": "not_mentioned"},
+    {"q": "How did Barcelona equalise?", "as_of": 240, "expect": "answered", "must_any": ["penalty", "spot"]},
+    {"q": "Who scored the winning goal?", "as_of": 240, "expect": "answered", "must_any": ["Bellingham"]},
+    {"q": "Who came on for Real Madrid?", "as_of": 240, "expect": "answered", "must_any": ["Rodrygo"]},
+    {"q": "Did Haaland score?", "as_of": 240, "expect": "not_mentioned"},
+    {"q": "What was the score at half-time?", "as_of": 240, "expect": "answered", "must_any": ["1-1", "one-all", "1–1", "one all", "one-one", "1 - 1"]}
+  ]
+}

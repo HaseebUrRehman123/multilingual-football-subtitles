@@ -1,0 +1,31 @@
+# Touchline - live football commentary subtitles
+# Python 3.12+ (developed on 3.14, Windows 11, CPU only)
+
+# speech recognition (local) + translation (local)
+faster-whisper>=1.2
+ctranslate2>=4.6
+transformers>=4.45,<5          # Marian tokenizer only (no PyTorch needed at runtime)
+sentencepiece
+tokenizers
+av                             # audio decoding (bundled FFmpeg)
+soundfile
+numpy
+
+# web app
+starlette>=0.40
+uvicorn[standard]
+python-multipart
+httpx                          # Gemini and Ollama REST clients (slow path only)
+
+# glossary, retrieval
+rapidfuzz
+wordfreq
+pyyaml
+onnxruntime                    # bge-small embeddings
+huggingface_hub
+
+# evaluation / tests
+jiwer
+sacrebleu
+edge-tts                       # only for rendering the scripted test matches to audio
+pytest
